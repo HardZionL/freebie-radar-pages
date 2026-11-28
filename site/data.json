@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:28:13+00:00",
+  "updatedAt": "2026-11-28T20:50:17+00:00",
   "items": [
     {
       "id": "e2f595009885aad35ae135f75bc282bbe1cd9645cc416f9820c1c878418ea606",
@@ -32,6 +32,21 @@
       "firstSeen": "2026-11-28T20:28:13+00:00"
     },
     {
+      "id": "389e6bc401cfa6b8de7e1d17e2e09c9969a24f35fc52fe0f5845a4b5431a1572",
+      "source": "rss-smzdm",
+      "title": "移动端:益节 香港直邮MoveFree益节氨糖软骨素红瓶钙舒缓关节不适200粒*2瓶 338.85元(淘金币可抵24.6元起)",
+      "url": "https://www.smzdm.com/p/186963500",
+      "published": "2026-11-29T02:56:39+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
+    },
+    {
       "id": "d0ad0f1c2f10786db12d31b833dc2680043ff1fcd6d8e1c26eec15df9d4ad32b",
       "source": "rss-smzdm",
       "title": "芝华仕 K9780 科技布单人沙发 烟波蓝 手动躺摇款 1138元(需用券)",
@@ -45,6 +60,21 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-28T19:00:08+00:00"
+    },
+    {
+      "id": "459e131ea9928b34b402be9121168068e03f1f6d8c553ece20eba7ab20786fe7",
+      "source": "rss-smzdm",
+      "title": "米良品 桌面简约多功能数显电子时钟 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/186960479",
+      "published": "2026-11-29T00:54:29+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
     },
     {
       "id": "d343c09895a85e25ba609853ae69f49cdf83181af3cd84bd1883bb694304f1e3",
@@ -197,6 +227,21 @@
       "firstSeen": "2026-11-28T11:02:27+00:00"
     },
     {
+      "id": "8d69e526482135ba5433a03985104c3b99b4cf57f1e62b02e5ea16b99005c2d7",
+      "source": "hn-offers",
+      "title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+      "url": "https://news.ycombinator.com/item?id=50680220",
+      "published": "2026-11-28T17:58:26+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
+    },
+    {
       "id": "5ac3c51fbe0206071e06a5bca5650e91113e91a4c2f3907fd2086a2d045d7125",
       "source": "linuxdo-welfare",
       "title": "有佬友关注过OpenKodo不?注册免费送10美元余额,专业版还打5折对标opencode go",
@@ -244,7 +289,7 @@
     {
       "id": "8efb88e06c14f5df85de34879ef07235fd2c3e35232a8a75842a79ca46901004",
       "source": "rss-smzdm-delivery",
-      "title": "炉鱼 200元代金券|限2张 餐饮美食热度Top5 ¥ 126 美团网 15:27 0 --",
+      "title": "炉鱼 200元代金券|限2张 餐饮美食热度Top6 ¥ 126 美团网 11-28 0 --",
       "url": "https://www.smzdm.com/p/186937820",
       "published": null,
       "expires": null,
@@ -255,6 +300,21 @@
       "offerType": "delivery",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-28T13:32:19+00:00"
+    },
+    {
+      "id": "cc3f0c437989f0af7ac77b4740fdb1478b6971a0d8ce437d65a97d7aceb6f9a3",
+      "source": "rss-ithome",
+      "title": "2990 → 749 元:添可芙万 Stretch Plus 无线洗地机再降价,躺平 0 缠毛 25000Pa",
+      "url": "https://www.ithome.com/1/034/009.htm",
+      "published": "2026-11-28T13:15:24+00:00",
+      "expires": null,
+      "price": 749,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
     },
     {
       "id": "0d8c135a050149b7527c77742f5a0099f1bcc6453fc302a036d7e2c5a02b335f",
@@ -274,7 +334,7 @@
     {
       "id": "301da541813a37a36016b8e5e851bf8262255b327c973f5991d2792efc72bb03",
       "source": "rss-smzdm-delivery",
-      "title": "外婆家 100元代金券|限2张 餐饮美食热度Top8 ¥ 69 美团网 15:26 0 --",
+      "title": "外婆家 100元代金券|限2张 餐饮美食热度Top9 ¥ 69 美团网 11-28 0 --",
       "url": "https://www.smzdm.com/p/186937789",
       "published": null,
       "expires": null,
@@ -842,6 +902,36 @@
       "firstSeen": "2026-11-27T11:02:13+00:00"
     },
     {
+      "id": "ec8e4e92eff4c2f051f68fd2a104b9711a0c3458d0be1f279f0e83cd6f901991",
+      "source": "gamerpower",
+      "title": "Ba Bị (itch.io) Giveaway",
+      "url": "https://www.gamerpower.com/open/n-a",
+      "published": "2026-11-27T18:20:04+00:00",
+      "expires": "2026-12-04T23:59:00+00:00",
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
+    },
+    {
+      "id": "5d6e201dd6b9c76cf134e3cacc4402f51a4d210796a8afc348771203dbc3e15b",
+      "source": "gamerpower",
+      "title": "Rulebound (itch.io) Giveaway",
+      "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+      "published": "2026-11-27T18:10:28+00:00",
+      "expires": "2026-12-31T23:59:00+00:00",
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-28T20:50:17+00:00"
+    },
+    {
       "id": "218a9de4c8927ad33e28456489adc070bad56d44b657529ec77c252dc4b94906",
       "source": "hn-offers",
       "title": "Show HN: Breakpoint – helps manage your breaks so you can focus on your work",
@@ -945,21 +1035,6 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-27T03:14:31+00:00"
-    },
-    {
-      "id": "b39a0e9a8c419df1810cefe748e3d66d876033ff819e34d532b1cbe53a0e71f2",
-      "source": "rss-smzdm-coupon",
-      "title": "京东 实测0.62元红包 京东特价 天天抽红包 实测0.62元红包 11-23 6.9k人已领 免费领取",
-      "url": "https://www.smzdm.com/p/186584842",
-      "published": null,
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "redpacket",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-27T11:02:13+00:00"
     },
     {
       "id": "fbfed1e09ba4888659e9a88225b17a2e4f1e2eafbcc6dcf298a976fa6658e332",
@@ -4425,81 +4500,6 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-23T02:55:50+00:00"
-    },
-    {
-      "id": "9282f91fbab7271e65695bc5c2d388bc1894617f54cd41b638b54943c057d41a",
-      "source": "rss-smzdm",
-      "title": "小米 耳夹式耳机 超长续航 小巧轻盈 优雅百搭 旗舰音质 749元",
-      "url": "https://www.smzdm.com/p/186580746",
-      "published": "2026-11-22T19:54:22+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T16:30:25+00:00"
-    },
-    {
-      "id": "1402ba0660027d639e8e7103345055c880e552465526ad46c3455ab685a9cb54",
-      "source": "rss-smzdm",
-      "title": "红米 Buds 8 青春版 蓝牙降噪耳机适用于安卓苹果手机 139元",
-      "url": "https://www.smzdm.com/p/186580731",
-      "published": "2026-11-22T19:54:08+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T16:30:25+00:00"
-    },
-    {
-      "id": "7635eb05dcb560ce1e5158ee7ea597353b807534304185cdb01a957eae64c9ca",
-      "source": "rss-smzdm",
-      "title": "大象 【重磅新品】绯潮001 水性聚氨酯超薄 玻尿酸安全套 6只 59.9元(需买2件)",
-      "url": "https://www.smzdm.com/p/186579741",
-      "published": "2026-11-22T19:44:04+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T12:00:05+00:00"
-    },
-    {
-      "id": "b8b0294f8ff1dec0a7b18756e8307b4f146d1ca9640784aa05c93f6fd88b7c4c",
-      "source": "rss-smzdm",
-      "title": "88VIP:青岛啤酒 福禧500ml*4听 6.4元",
-      "url": "https://www.smzdm.com/p/186579769",
-      "published": "2026-11-22T19:22:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T12:00:05+00:00"
-    },
-    {
-      "id": "717c590295b358406ecf27fd8ade0c818cf0352237339493da4dcbcf8059deab",
-      "source": "rss-smzdm",
-      "title": "国家补贴、88VIP:荣耀 Power2 智能手机10080mAh青海湖电池 第二代荣耀鸿雁通信 天玑8500 Elite 正品 1894.65元(需用券)",
-      "url": "https://www.smzdm.com/p/186579555",
-      "published": "2026-11-22T19:06:16+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T12:00:05+00:00"
     }
   ],
   "daily": [
@@ -5962,6 +5962,21 @@
   ],
   "shoppingLeads": [
     {
+      "id": "b39a0e9a8c419df1810cefe748e3d66d876033ff819e34d532b1cbe53a0e71f2",
+      "source": "rss-smzdm-coupon",
+      "title": "京东 实测0.62元红包 京东特价 天天抽红包 实测0.62元红包 11-23 7.0k人已领 免费领取",
+      "url": "https://www.smzdm.com/p/186584842",
+      "published": null,
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "redpacket",
+      "price": null,
+      "firstSeen": "2026-11-28T20:50:17+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
       "id": "6ec36bf05a4da57614c31356e4e343dff19df44f7fe4a0b596637416bd3b5ea0",
       "source": "rss-smzdm",
       "title": "沃隆 混合坚果 5种纯坚果仁 500g 买一送一 79.9元(需用券)",
@@ -6114,7 +6129,7 @@
     {
       "id": "f36ecb745630b46cda4526feb4d448f1ca17596c7c4f55dbf36a2d154b4e6d9c",
       "source": "rss-smzdm-coupon",
-      "title": "京东 京东 黑五UGC 每日摸鱼答题 京东 黑五UGC 每日摸鱼答题 瓜分百万超市卡 实测0.25元(每日可领) 11-26 9.0k人已领 免费领取",
+      "title": "京东 京东 黑五UGC 每日摸鱼答题 京东 黑五UGC 每日摸鱼答题 瓜分百万超市卡 实测0.25元(每日可领) 11-26 9.1k人已领 免费领取",
       "url": "https://www.smzdm.com/p/186823844",
       "published": null,
       "expires": null,
@@ -6307,21 +6322,6 @@
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
-      "id": "389e6bc401cfa6b8de7e1d17e2e09c9969a24f35fc52fe0f5845a4b5431a1572",
-      "source": "rss-smzdm",
-      "title": "移动端:益节 香港直邮MoveFree益节氨糖软骨素红瓶钙舒缓关节不适200粒*2瓶 338.85元(淘金币可抵24.6元起)",
-      "url": "https://www.smzdm.com/p/186963500",
-      "published": "2026-11-29T02:56:39+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
       "id": "20766b046b3985106e349f3908500bc3bcab6a53422a0773788ed5a6d6d5ff0d",
       "source": "rss-smzdm",
       "title": "欧姆龙 NE-C900雾化器家用婴幼儿童成人家庭用雾化机医院同款 832.99元(需用券)",
@@ -6457,21 +6457,6 @@
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
-      "id": "459e131ea9928b34b402be9121168068e03f1f6d8c553ece20eba7ab20786fe7",
-      "source": "rss-smzdm",
-      "title": "米良品 桌面简约多功能数显电子时钟 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/186960479",
-      "published": "2026-11-29T00:54:29+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
       "id": "3491a6549bb872d9a11e9c5a3d1337d74ae6995f47fd971531093636f41b472a",
       "source": "rss-smzdm",
       "title": "米良品 中式山水流沙画桌面摆件 19.9元(需用券)",
@@ -6604,6 +6589,21 @@
       "offerType": "product",
       "price": null,
       "firstSeen": "2026-11-28T20:28:13+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "cf63414e3b064f2771188123ec25af8da023a264c056bcd540434aaabec0fccf",
+      "source": "rss-smzdm",
+      "title": "百亿补贴:美的 养生壶家用办公室小型电水壶全自动炖煮一体多功能煮茶壶正品 44.45元(需用券)",
+      "url": "https://www.smzdm.com/p/186958313",
+      "published": "2026-11-29T00:01:25+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-28T20:50:17+00:00",
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
@@ -6874,7 +6874,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-11-28T20:28:11+00:00",
+      "verifiedAt": "2026-11-28T20:50:15+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
