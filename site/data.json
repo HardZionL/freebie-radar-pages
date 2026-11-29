@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-29T01:57:09+00:00",
+  "updatedAt": "2026-11-29T02:36:16+00:00",
   "items": [
+    {
+      "id": "8525837ed2a5651901a8793480517ef095e7e6310093a3cf715368fc396e1206",
+      "source": "rss-smzdm",
+      "title": "88VIP:京运达 正宗山东维纳斯黄金苹果应当季新鲜水果烟台苹果奶油红富士 25.56元",
+      "url": "https://www.smzdm.com/p/186971768",
+      "published": "2026-11-29T09:34:32+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-29T02:36:16+00:00"
+    },
     {
       "id": "99e0d8fa4be6c606993a3176d51d0e3586518d4e1ed9d33a4d7a0ab7e34d193b",
       "source": "rss-smzdm",
@@ -214,7 +229,7 @@
     {
       "id": "1e6f2ab3f04a130ff670b4747420eb6db9f1bdc1a8ef8f44e9040b1d16c6af1e",
       "source": "rss-smzdm-coupon",
-      "title": "美团闪购 今日必买:美团闪购 冰品节 超 今日必买:美团闪购 冰品节 超市便利 领满49-12元/59-30/88-18元神券 11-28 78.9k人已领 免费领取",
+      "title": "美团闪购 今日必买:美团闪购 冰品节 超 今日必买:美团闪购 冰品节 超市便利 领满49-12元/59-30/88-18元神券 10:02 78.9k人已领 免费领取",
       "url": "https://www.smzdm.com/p/178341827",
       "published": null,
       "expires": null,
@@ -304,7 +319,7 @@
     {
       "id": "27ec29eb96d568d3b391eb59e95045d3e65642fd5998e31f4e872d67ce2c7be1",
       "source": "rss-smzdm-coupon",
-      "title": "美团到店 周末堂食半价 每日可领:美团到店 吃喝玩乐 美食团购满300-40/190-27/120-15/80-40等神券 11-28 99k+人已领 免费领取",
+      "title": "美团到店 周末堂食半价 每日可领:美团到店 吃喝玩乐 美食团购满300-40/190-27/120-15/80-40等神券 10:02 99k+人已领 免费领取",
       "url": "https://www.smzdm.com/p/161616968",
       "published": null,
       "expires": null,
@@ -4485,21 +4500,6 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-22T16:30:25+00:00"
-    },
-    {
-      "id": "3a46cb59e3727f77246cafa403857d86cc7d34c3780962a07757c51b8abb0af8",
-      "source": "rss-smzdm",
-      "title": "泸州老窖 浓香老窖饮河山浓香型52度婚宴节日送礼京东自营送礼白酒礼盒 117.52元",
-      "url": "https://www.smzdm.com/p/186593270",
-      "published": "2026-11-23T00:15:28+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-22T16:30:25+00:00"
     }
   ],
   "daily": [
@@ -5994,7 +5994,7 @@
     {
       "id": "225ca9316cbdde52f6a5fca679d11e63fdf9e451e82bfb47ae9313352d363f2c",
       "source": "rss-smzdm-coupon",
-      "title": "京东 抢6-5好友叠加券 必领神券 每日可领:京东外卖 百亿餐补40-20/25-13/17-16券,叠加好运叠4-3券 11-28 99k+人已领 免费领取",
+      "title": "京东 抢6-5好友叠加券 必领神券 每日可领:京东外卖 百亿餐补40-20/25-13/17-16券,叠加好运叠4-3券 10:01 99k+人已领 免费领取",
       "url": "https://www.smzdm.com/p/156784271",
       "published": null,
       "expires": null,
@@ -6274,6 +6274,66 @@
       "offerType": "redpacket",
       "price": null,
       "firstSeen": "2026-11-22T12:00:05+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "bc0c86e72664fb919133638451148afcd1c562f5269878b299f30f3b01238e31",
+      "source": "rss-smzdm",
+      "title": "京东京造 100%纯钛筷子 冰花金属筷中空 6双 79元",
+      "url": "https://www.smzdm.com/p/186971736",
+      "published": "2026-11-29T09:34:27+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T02:36:16+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "28f629572e9dd92dbbfb5e15881acf6f043a153d1633be3e2c8bf5fb44879fe6",
+      "source": "rss-smzdm",
+      "title": "移动端:carhartt 美式工装男士加厚棉夹克秋冬加绒保暖外套 937.01元(淘金币可抵8.5元起)",
+      "url": "https://www.smzdm.com/p/186971720",
+      "published": "2026-11-29T09:34:15+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T02:36:16+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "0a67dfb0eb9946dc3bb5ff9e4edbe480d977d05966fbd4fef64ada0cb3686e68",
+      "source": "rss-smzdm",
+      "title": "卡拉羊 4维减负多隔层双肩包 CX2842 18L 116.56元(需用券)",
+      "url": "https://www.smzdm.com/p/186971667",
+      "published": "2026-11-29T09:33:17+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T02:36:16+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "18914199f8b2f156b6c025f93bc6f39dacd5a1001b0933edb4fb35f3392e8099",
+      "source": "rss-smzdm",
+      "title": "禧天龙 高透加厚3个超大号56.3*42.5*32.3cm 特大号三个 69.93元(需用券)",
+      "url": "https://www.smzdm.com/p/186971626",
+      "published": "2026-11-29T09:32:39+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T02:36:16+00:00",
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
@@ -6800,66 +6860,6 @@
       "price": null,
       "firstSeen": "2026-11-28T20:28:13+00:00",
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
-      "id": "5d27fe6626092e462162fed9482a47f4a9652988471271286e1c4884d7976f65",
-      "source": "rss-smzdm",
-      "title": "米良品 创意蒜了鸭解压桌面摆件 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/186959951",
-      "published": "2026-11-29T00:38:10+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
-      "id": "fb59f9a1ba10c9cda39679dcb1ad4387f6daca4087e12ed180dafb962859dd10",
-      "source": "rss-smzdm",
-      "title": "米良品 复古马上发财旋转解压掌中神器 29.9元(需用券)",
-      "url": "https://www.smzdm.com/p/186959950",
-      "published": "2026-11-29T00:38:10+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
-      "id": "c71375461715dfd59881554f414a23c59d4e5a38b023862d165c4dabbff1e6e2",
-      "source": "rss-smzdm",
-      "title": "米良品 创意黄铜领航舵拆卸解压摆件 29.9元(需用券)",
-      "url": "https://www.smzdm.com/p/186959919",
-      "published": "2026-11-29T00:37:22+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
-      "id": "82657ce8d009c6b5c1d13d93c28e8b044d0abf22410722956280ef64e2cab55a",
-      "source": "rss-smzdm",
-      "title": "米良品 国风刀剑手办合金摆件 7件套 49元(需用券)",
-      "url": "https://www.smzdm.com/p/186959690",
-      "published": "2026-11-29T00:30:10+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-28T20:28:13+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     }
   ],
   "officialBenefits": [
@@ -6874,7 +6874,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-11-29T01:57:07+00:00",
+      "verifiedAt": "2026-11-29T02:36:15+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
