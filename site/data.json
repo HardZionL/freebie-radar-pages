@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-29T19:06:40+00:00",
+  "updatedAt": "2026-11-29T19:32:29+00:00",
   "items": [
+    {
+      "id": "a09aa16555dc7971acbb24242ecba62b834567aca56a69120ac2513eb77d71aa",
+      "source": "rss-smzdm",
+      "title": "维达 棉韧抽纸巾 M码 3层 90抽*48包 52.7元(需用券)",
+      "url": "https://www.smzdm.com/p/187006274",
+      "published": "2026-11-30T02:27:26+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-29T19:32:29+00:00"
+    },
     {
       "id": "70ffb7af43b8ea475c8bb7cf6090534b500c77d876fb3175736bedead67e6a11",
       "source": "rss-smzdm",
@@ -45,6 +60,51 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-29T19:06:40+00:00"
+    },
+    {
+      "id": "0ecba2595265270803775f846bba0e650434c5ef5247d2993f3d2152a6e29f20",
+      "source": "rss-smzdm-coupon",
+      "title": "京东 领1元打5折券 京东 服装真5折 每日20点可领满1元打5折优惠券 11-21 8.9k人已领 免费领取",
+      "url": "https://www.smzdm.com/p/186515411",
+      "published": null,
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "coupon",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-29T19:32:29+00:00"
+    },
+    {
+      "id": "3686d64ff71a32eb3a88b8f7989016d692f49a37bd2f12c38a4edb55abdb2a63",
+      "source": "linuxdo-welfare",
+      "title": "GLM编程计划似乎可以免费调用付费服务了?",
+      "url": "https://linux.do/t/topic/3270447",
+      "published": "2026-11-29T19:23:33+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-29T19:32:29+00:00"
+    },
+    {
+      "id": "0f8225489bed6ca1977b33d76bc67b499c5008ba5d8ba369343e3ea495898eec",
+      "source": "linuxdo-welfare",
+      "title": "Google AI Pro 能用一台2核8G云电脑",
+      "url": "https://linux.do/t/topic/3270442",
+      "published": "2026-11-29T19:16:29+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-11-29T19:32:29+00:00"
     },
     {
       "id": "225ca9316cbdde52f6a5fca679d11e63fdf9e451e82bfb47ae9313352d363f2c",
@@ -589,7 +649,7 @@
     {
       "id": "1e6f2ab3f04a130ff670b4747420eb6db9f1bdc1a8ef8f44e9040b1d16c6af1e",
       "source": "rss-smzdm-coupon",
-      "title": "美团闪购 今日必买:美团闪购 冰品节 超 今日必买:美团闪购 冰品节 超市便利 领满49-12元/59-30/88-18元神券 10:02 79.2k人已领 免费领取",
+      "title": "美团闪购 今日必买:美团闪购 冰品节 超 今日必买:美团闪购 冰品节 超市便利 领满49-12元/59-30/88-18元神券 11-29 79.3k人已领 免费领取",
       "url": "https://www.smzdm.com/p/178341827",
       "published": null,
       "expires": null,
@@ -4440,66 +4500,6 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-23T07:00:11+00:00"
-    },
-    {
-      "id": "8c78e991b32d45c4051dc4af6499a81dd6c54c7dfc245e7ae51ce97339fc9c8f",
-      "source": "rss-smzdm",
-      "title": "金凯撒 深海鱼油95%高纯浓度DHA欧米茄3EPA脂肪酸软胶囊30粒 189元(淘金币到手188元)",
-      "url": "https://www.smzdm.com/p/186620498",
-      "published": "2026-11-23T13:54:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-23T07:00:11+00:00"
-    },
-    {
-      "id": "cc3e4a369d8f94537d14a495991436628a4da018ac7548af36b29e39bfa0f777",
-      "source": "rss-smzdm",
-      "title": "88VIP:虎邦 青椒贡菜辣酱 200g 5.68元(淘金币到手5.53元)",
-      "url": "https://www.smzdm.com/p/186619353",
-      "published": "2026-11-23T13:38:48+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-23T07:00:11+00:00"
-    },
-    {
-      "id": "aa32fc87dbbd9c48bf75185b3569ee11b8b9e343c2b4632d49915ed51ed8aebf",
-      "source": "rss-smzdm",
-      "title": "都市丽人 【中式国风】无痕软支撑内衣 24.5元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/186617365",
-      "published": "2026-11-23T12:50:33+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-24T02:58:44+00:00"
-    },
-    {
-      "id": "81949f4f7a5eb183963131a8408eaccc310d7901ed2ada97345f204a53b4a9d5",
-      "source": "rss-smzdm",
-      "title": "联想 小新Pro14(Ultra5-336H、24GB、1TB、2.8K、120Hz、OLED) 笔记本电脑 7436.01元",
-      "url": "https://www.smzdm.com/p/186610166",
-      "published": "2026-11-23T10:53:32+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-23T02:55:50+00:00"
     }
   ],
   "daily": [
@@ -5962,21 +5962,6 @@
   ],
   "shoppingLeads": [
     {
-      "id": "0ecba2595265270803775f846bba0e650434c5ef5247d2993f3d2152a6e29f20",
-      "source": "rss-smzdm-coupon",
-      "title": "京东 领1元打5折券 京东 服装真5折 每日20点可领满1元打5折优惠券 11-21 8.9k人已领 免费领取",
-      "url": "https://www.smzdm.com/p/186515411",
-      "published": null,
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "coupon",
-      "price": null,
-      "firstSeen": "2026-11-29T19:06:40+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
       "id": "d99b756d020007168887021fa8172f6c14be21dcbd8a053708c2b2ec07b9c26c",
       "source": "rss-smzdm-coupon",
       "title": "天猫超市 13日15点加码3元无门槛赠金 天猫超市 搜索惊喜口令“鸿运当头” 抽大额猫超卡 整点必得红包&赠金 11-13 99k+人已领 免费领取",
@@ -6517,6 +6502,21 @@
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
+      "id": "926f5f51ea1ac34ef91a8bd7ff22e3112a4fda9b60e85c2e29a02858e9ca3003",
+      "source": "rss-smzdm",
+      "title": "斯维诗 Omega-3 1000mg 无腥味野生鱼油软胶囊 400粒 118元(需用券)",
+      "url": "https://www.smzdm.com/p/186998789",
+      "published": "2026-11-29T22:03:29+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T19:32:29+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
       "id": "565a6cf5bfb38f15f8bbc858e08157460d492d03381d7b67d17c0ebad1ad4de1",
       "source": "rss-smzdm",
       "title": "百亿补贴:酷态科 65W氮化镓三口PD快充充电器 61.9元",
@@ -6634,6 +6634,21 @@
       "offerType": "product",
       "price": null,
       "firstSeen": "2026-11-29T19:06:40+00:00",
+      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
+    },
+    {
+      "id": "a24cab2fb8406b23001d950248d2131ed40e303992e10e3f76bef84bce3202c5",
+      "source": "rss-smzdm",
+      "title": "福東海 福东海二十年化橘红60克 29.9元(需用券)",
+      "url": "https://www.smzdm.com/p/186995575",
+      "published": "2026-11-29T20:07:28+00:00",
+      "expires": null,
+      "bucket": "shopping",
+      "reviewStatus": "unverified",
+      "quality": 0,
+      "offerType": "product",
+      "price": null,
+      "firstSeen": "2026-11-29T19:32:29+00:00",
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     },
     {
@@ -6845,21 +6860,6 @@
       "price": null,
       "firstSeen": "2026-11-29T10:08:39+00:00",
       "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
-    },
-    {
-      "id": "cf260fdf8d78e85bea11ca9df1eddaacc0f7924e0d53d695b3a35bb1bb63ebc2",
-      "source": "rss-smzdm",
-      "title": "MZPLOI 巨无霸 四川 特大果 春见耙耙柑 4.5斤装 单果80mm+ 18.99元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/186991064",
-      "published": "2026-11-29T17:02:23+00:00",
-      "expires": null,
-      "bucket": "shopping",
-      "reviewStatus": "unverified",
-      "quality": 0,
-      "offerType": "product",
-      "price": null,
-      "firstSeen": "2026-11-29T10:08:39+00:00",
-      "reason": "来源标题包含价格或优惠条件；但未经 AI 审核，实际价格、券和库存待核实"
     }
   ],
   "officialBenefits": [
@@ -6874,7 +6874,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-11-29T19:06:38+00:00",
+      "verifiedAt": "2026-11-29T19:32:28+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
