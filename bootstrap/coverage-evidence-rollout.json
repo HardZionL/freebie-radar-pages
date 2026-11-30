@@ -15,5 +15,6 @@
   "foodCriteria": "free, BOGO, exceptional low price, no-minimum 5+ yuan or >=50% explicit discount; AI review >=4; no routine coupon, lottery or paid membership",
   "aiWorkers": 6,
   "aiBatchSize": 4,
-  "reviewThroughputVersion": 2
+  "reviewThroughputVersion": 2,
+  "throughputTestRevision": 2
 }

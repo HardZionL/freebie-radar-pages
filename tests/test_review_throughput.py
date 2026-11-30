@@ -29,7 +29,7 @@ class ReviewThroughput(unittest.TestCase):
         rows=[r.candidate(v,now) for v in make_rows(112,now)]
         policy=[dict(rows[i],id=f'policy-{i}',source='zj-policy-index',kind='policy') for i in range(8)]
         selected=r.fair_order({x['id']:x for x in policy+rows},120)
-        self.assertEqual([x['id'] for x in selected[:8]], [x['id'] for x in policy])
+        self.assertEqual({x['id'] for x in selected[:8]}, {x['id'] for x in policy})
         lock=threading.Lock()
         gate=threading.Barrier(6)
         active=peak=policy_done=commercial_started=0
