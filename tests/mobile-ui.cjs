@@ -136,6 +136,7 @@ function testSession(phone){
  assert.equal(api.inspect().mode,'search');
  assert(api.inspect().visible>=1,'policy reference must be searchable');
  node['mobile-query'].value='';node['mobile-query'].handlers.input();
+ const food=modeBtns.find(x=>x.dataset.mode==='food');assert(food,'dining channel missing');food.click();assert.equal(api.inspect().mode,'food');assert.equal(api.inspect().visible,data.items.filter(x=>x.foodDeal&&x.reviewStatus==='ai-screened'&&x.quality>=4&&(!x.expires||Date.parse(x.expires)>Date.now())).length,'food channel should only contain screened food deals');
  const voucher=modeBtns.find(x=>x.dataset.mode==='vouchers');assert(voucher);
  voucher.click();assert.equal(api.inspect().mode,'vouchers','voucher shortcut broken');
  viewBtns.find(x=>x.dataset.view==='two').click();

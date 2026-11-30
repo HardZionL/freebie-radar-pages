@@ -18,5 +18,6 @@
   "reviewThroughputVersion": 2,
   "throughputTestRevision": 2,
   "foodCoreEveryRound": true,
-  "foodPublicArticleEvidence": true
+  "foodPublicArticleEvidence": true,
+  "foodChannelUiRevision": 2
 }

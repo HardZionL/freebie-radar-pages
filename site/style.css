@@ -522,3 +522,5 @@
 .sidebar > .source-details:not([open]) > :not(summary){display:none}
 .sidebar > .source-details[open] .source-list{overflow-y:auto;overscroll-behavior:contain}
 .sidebar > .source-details > summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+.nav-ico[data-icon=coffee]{background-image:url("art/nav-coffee.svg")}
