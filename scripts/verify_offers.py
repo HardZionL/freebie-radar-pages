@@ -11,14 +11,14 @@ from functools import lru_cache
 ISSUERS=('openrouter.ai','steampowered.com','epicgames.com','gog.com',
          'aws.amazon.com','github.com','github.blog','cloud.google.com',
          'developers.google.com','azure.microsoft.com','developer.microsoft.com',
-         'microsoft.com','openai.com','anthropic.com','huggingface.co',
+         'microsoft.com','openai.com','anthropic.com',
          'aliyun.com','cloud.tencent.com','volcengine.com','xiaomimimo.com',
          'deepseek.com','jd.com','tmall.com','taobao.com','meituan.com',
          'ele.me','iqiyi.com','v.qq.com','youku.com','bilibili.com',
          'music.163.com','qqmusic.qq.com','apple.com','adobe.com',
          'jetbrains.com','digitalocean.com','vultr.com','linode.com',
          'hetzner.com','oracle.com','cloudflare.com')
-DIRECT={'openrouter-free','steam-free','epic-free','gog-free','aws-official-ai'}
+DIRECT={'openrouter-free','steam-free','epic-free','gog-free','aws-official-ai','github-official','cloudflare-official','azure-official'}
 OFFER=re.compile(r'免费|限免|优惠|折扣|红包|补贴|试用|赠送|学生|领取|free|trial|discount|coupon|credit|giveaway|promotion|100%\s*off',re.I)
 STOP=re.compile(r'^(?:free|trial|discount|coupon|offer|giveaway|promotion|official|steam|epic|openrouter|aws|new|the|and|for|with|game|games)$',re.I)
 GENERIC=re.compile(r'/(?:login|signin|register|search|redirect|oauth|account|user|users)(?:/|$)',re.I)
@@ -64,6 +64,10 @@ def matching_evidence(title,body):
     # This only supports relevant issuer evidence, not guaranteed redemption.
     tokens=[x for x in re.findall(r'[A-Za-z][A-Za-z0-9.+-]{2,}|[\u4e00-\u9fff]{2,}',title) if not STOP.match(x)]
     body=body.lower()
+    # Numeric advertised prices/percentages must occur in official evidence.
+    claims=re.findall(r'(?:[¥￥$]\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?\s*(?:元|%|折)|满\s*\d+\s*(?:减|-)\s*\d+)',title)
+    norm=lambda s:re.sub(r'\s+','',s).replace('￥','¥')
+    if any(norm(claim) not in norm(body) for claim in claims):return False
     for t in tokens[:25]:
         if re.fullmatch(r'[\u4e00-\u9fff]+',t):
             ts=[t[i:i+4] for i in range(max(0,len(t)-3))] if len(t)>=4 else []
@@ -101,7 +105,7 @@ def verify_offer(row,reader=read_page):
         try:
             page=reader(url)
             if matching_evidence(row['title'],' '.join(page.text)[:100000]):
-                return {'status':'issuer_page','url':url}
+                return {'status':'issuer_page','url':url,'excerpt':' '.join(page.text)[:1500]}
         except Exception:failed+=1
     return {'status':'issuer_unreachable' if failed==min(len(targets),3) else 'issuer_mismatch'}
 
