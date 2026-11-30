@@ -107,10 +107,10 @@ jobs:
       - name: Discover ALL 11 Zhejiang city government policies and official civil-service recruitment
         # Thirteen bounded public index queries per hour: 11 city portals plus 2 provincial sources.
         # A government-domain search hit is NOT proof of an open application or confirmed benefit.
-        if: ${{ github.event.schedule == '07 * * * *' || github.event_name != 'schedule' }}
+        if: ${{ github.event_name == 'schedule' && github.event.schedule == '30 12 * * *' }}
         run: python3 scripts/collect_zhejiang_policy.py "$RUNNER_TEMP/candidates.json"
       - name: Discover official Zhejiang public policy portals and verify original articles
-        if: ${{ github.event.schedule == '07 * * * *' || github.event_name != 'schedule' }}
+        if: ${{ github.event_name == 'schedule' && github.event.schedule == '30 12 * * *' }}
         run: python3 scripts/collect_official_portals.py "$RUNNER_TEMP/candidates.json"
       - name: Monitor first-party GitHub Cloudflare and Azure RSS
         if: ${{ github.event.schedule == '07 * * * *' || github.event.schedule == '30 12 * * *' || github.event_name != 'schedule' }}
