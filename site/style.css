@@ -515,3 +515,10 @@
 .sidebar .source-details .source-hint{font-size:10px;line-height:1.55;color:#66708b;padding:0 11px 10px;margin:2px 0}
 .sidebar .source-details .source-empty{padding:8px;color:#66708b;font-size:11px}
 @media(max-width:760px){.sidebar .source-details .source-list{max-height:38vh}}
+
+/* Prevent vertical flex compression from clipping the native details summary. */
+.sidebar > .source-details{flex:0 0 auto;min-height:45px;align-self:stretch;overflow:visible}
+.sidebar > .source-details > summary{flex:none;min-height:43px;white-space:normal;border-radius:12px;position:relative;z-index:1}
+.sidebar > .source-details:not([open]) > :not(summary){display:none}
+.sidebar > .source-details[open] .source-list{overflow-y:auto;overscroll-behavior:contain}
+.sidebar > .source-details > summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
