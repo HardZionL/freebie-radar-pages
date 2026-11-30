@@ -3,5 +3,6 @@
   "purpose": "Production 15-minute source UX, persistent AI review queue, official Zhejiang publication validation; regular bounded MiMo run",
   "publicPendingExposedOnPages": false,
   "paidThirdParty": false,
-  "credentials": "none"
+  "credentials": "none",
+  "frontendFix": "source disclosure flex minimum size and keyboard focus"
 }
