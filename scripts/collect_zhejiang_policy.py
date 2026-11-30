@@ -24,7 +24,7 @@ MAX_BYTES=350_000
 MAX_PER_RUN=36
 MAX_PER_CITY=3
 EXTRA_ROOTS=("zj.gov.cn","zhejiang.chinatax.gov.cn",
-             "zyshgzb.gov.cn","gwy.zjks.gov.cn","wzdj.gov.cn")
+             "zyshgzb.gov.cn","gwy.zjks.gov.cn","wzdj.gov.cn","yw.gov.cn")
 POLICY_SIGNAL=re.compile(
     r"(?:社会工作师|助理社会工作师|社工证|高级社会工作师|职业资格|职业技能|技能提升|"
     r"技能培训|职称|人才引进|硕士|博士|高校毕业生|应届毕业生|大学生|青年人才|"
@@ -178,13 +178,23 @@ def main(path,now=None,root=ROOT,fetcher=None):
             for record in found:
                 if record["url"] not in seen:
                     seen.add(record["url"]);all_rows.append(record)
-    # An unordered concurrent fetch must not change deterministic output order.
+    # Third-party indexing is DISCOVERY ONLY. Before MiMo/publication,
+    # independently fetch the original official government HTML, verify that
+    # title and body match a relevant policy/recruitment announcement.
+    from collect_official_portals import verify_article
+    verified=[]
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        tasks={pool.submit(verify_article,r["url"],r["policyCity"],r["title"]):r
+               for r in all_rows[:16]}
+        for future in as_completed(tasks):
+            result=future.result()
+            if result:verified.append(result)
     rank={c["name"]:i for i,c in enumerate(city_sources(root))}
-    all_rows.sort(key=lambda x:(rank.get(x["policyCity"],11),x["url"]))
-    raw["items"].extend(all_rows[:MAX_PER_RUN])
+    verified.sort(key=lambda x:(rank.get(x["policyCity"],11),x["url"]))
+    raw["items"].extend(verified[:MAX_PER_RUN])
     path.write_text(json.dumps(raw,ensure_ascii=False),encoding="utf-8")
     print(f"Zhejiang 11-city government search: {len(queries)} official-domain queries;"
-          f" {sum(counts.values())} eligible indexed links; {len(all_rows[:MAX_PER_RUN])} new policy/recruitment candidates;"
+          f" {sum(counts.values())} eligible indexed links; {len(verified)} independently verified government article candidates;"
           " government index is NOT real-time eligibility or open application proof",flush=True)
 
 if __name__=="__main__":

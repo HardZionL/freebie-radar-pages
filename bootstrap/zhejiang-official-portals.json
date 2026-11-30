@@ -1,0 +1,51 @@
+[
+  {
+    "city": "杭州",
+    "domain": "hangzhou.gov.cn",
+    "url": "https://qinqing.hangzhou.gov.cn/mobile/",
+    "kind": "portal",
+    "description": "杭州市亲清在线公开政策服务"
+  },
+  {
+    "city": "宁波",
+    "domain": "ningbo.gov.cn",
+    "url": "https://qf.ningbo.gov.cn/qfpt/fwbk/rcfw/index.html",
+    "kind": "portal",
+    "description": "宁波市亲家园人才补贴服务"
+  },
+  {
+    "city": "宁波",
+    "domain": "ningbo.gov.cn",
+    "url": "https://qf.ningbo.gov.cn/qfpt/fwbk/zcfw/index.html",
+    "kind": "portal",
+    "description": "宁波政策兑现公开索引"
+  },
+  {
+    "city": "湖州",
+    "domain": "huzhou.gov.cn",
+    "url": "https://zhrc.huzhou.gov.cn/zck/zcdx/gccrc/index.html",
+    "kind": "portal",
+    "description": "湖州人才数字大脑政策库"
+  },
+  {
+    "city": "绍兴",
+    "domain": "sx.gov.cn",
+    "url": "https://latc.rsj.sx.gov.cn/",
+    "kind": "portal",
+    "description": "绍兴海智汇人才政策入口"
+  },
+  {
+    "city": "杭州",
+    "domain": "hangzhou.gov.cn",
+    "url": "https://ql.hangzhou.gov.cn/col/col1229597836/art/2026/art_8d62018211ba4915b09c78c7d2a7ca13.html",
+    "kind": "article",
+    "description": "杭州新引进应届大学生租房补贴官方答复"
+  },
+  {
+    "city": "金华",
+    "domain": "yw.gov.cn",
+    "url": "https://www.yw.gov.cn/art/2024/12/30/art_1229420602_1816699.html",
+    "kind": "article",
+    "description": "义乌转发浙江高校毕业生就业创业政策原文"
+  }
+]

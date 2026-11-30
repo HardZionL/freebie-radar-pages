@@ -25,7 +25,7 @@ const policyFixture={id:'test-zj-policy',source:'zj-policy-ningbo',title:'宁波
  conditions:'此处仅为界面测试，不代表真实申领资格。',
  application:'咨询当地有关部门。',
  url:'https://www.zyshgzb.gov.cn/n1/2025/1113/c461303-40602975.html'};
-const needed=['menu','drawer-close','drawer-backdrop','mobile-query','mobile-submit','mobile-update','mobile-page-title','query','sidebar','note','results','policy-intro','policy-region'];
+const needed=['menu','drawer-close','drawer-backdrop','mobile-query','mobile-submit','mobile-update','mobile-page-title','query','sidebar','note','results','policy-intro','policy-region','source-details','source-summary'];
 for(const id of needed)assert(html.includes('id="'+id+'"'),'missing '+id);
 assert(html.includes('特别感谢原作者'),'credit lost');
 assert(css.includes('@media(max-width:760px)'),'responsive missing');
@@ -81,6 +81,9 @@ function testSession(phone){
  const {node,body,api,modeBtns,viewBtns,stored}=testSession(true);
  for(let i=0;i<12;i++)await Promise.resolve();
  assert.equal(api.inspect().mode,'daily','default homepage must be daily');
+ assert(html.includes('<details id="source-details" class="source-details">'),'source list needs native collapsed details');
+ assert(!html.includes('<details id="source-details" class="source-details" open'),'source list must start collapsed');
+ assert(!script.includes("if(mode==='retail')return data.shoppingLeads||[]"),'unreviewed source must not be retail mode');
  assert.equal(api.inspect().view,'list','phone must default to readable list');
  assert(node['mobile-update'].textContent.includes('最近更新'),'mobile timestamp missing');
  node.menu.click();
