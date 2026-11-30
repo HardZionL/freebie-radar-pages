@@ -6,6 +6,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qs
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from zoneinfo import ZoneInfo
 from collect_zhejiang_policy import city_sources
+from verify_offers import verify_batch, official_url
 ROOT=Path(__file__).resolve().parents[1]
 UTC=dt.timezone.utc
 TZ=ZoneInfo('Asia/Shanghai')
@@ -24,6 +25,7 @@ HOSTS={'linuxdo-welfare':('linux.do',),'v2ex-free':('v2ex.com',),'v2ex-deals':('
 'zj-policy-ningbo':('zyshgzb.gov.cn',),'zj-policy-hangzhou':('zyshgzb.gov.cn',),
 'zj-recruit-province':('hhtz.gov.cn',),'zj-recruit-wenzhou':('wzdj.gov.cn',),
 'zj-recruit-huzhou':('huzhou.gov.cn',)}
+HOSTS.update({'rss-deepflood':('deepflood.com',),'rss-nodeloc':('nodeloc.com',),'rss-lowendtalk':('lowendtalk.com',),'rss-lowendspirit':('lowendspirit.com',),'rss-vpsgo':('vpsgo.com',),'rss-vpsjxw':('vpsjxw.com',),'rss-laozuo':('laozuo.org',),'rss-veidc':('veidc.com',),'rss-vpser':('vpser.net',),'rss-banwagong':('banwagong.net',),'steam-free':('steampowered.com',),'gog-free':('gog.com',),'cheapshark-free':('steampowered.com',),'rss-indiegamebundles':('indiegamebundles.com',),'rss-freesteamkeys':('freesteamkeys.com',),'rss-ggdeals':('gg.deals',),'rss-keylol':('keylol.com',),'rss-tickcoupon':('tickcoupon.com',),'rss-ghxi':('ghxi.com',),'rss-yxssp':('yxssp.com',),'rss-reddit-freegames':('reddit.com',),'rss-reddit-freebies':('reddit.com',),'rss-reddit-efreebies':('reddit.com',),'rss-reddit-apphookup':('reddit.com',),'rss-reddit-freeebooks':('reddit.com',),'rss-reddit-freegamesonsteam':('reddit.com',)})
 BUCKETS={'ai':'AI 与开发者','shopping':'电商优惠','media':'影音会员','other':'其他福利'}
 QUOTAS={'ai':4,'shopping':3,'media':3,'other':2}
 REASONS={'free':'有明确免费领取或使用信息','discount':'有明确优惠信息，实际价格及领取资格需核实','membership':'会员活动，资格和续费条件需核实','developer':'有明确开发者福利信息'}
@@ -79,6 +81,7 @@ def safe_url(s,source):
         if source=='zj-policy-index' and re.search(r'/art/[0-9]{4}/art_[0-9a-f]{32}\.html$',p.path,re.I):
             if any(h==x or h.endswith('.'+x) for x in HOSTS.get(source,())):
                 return urlunsplit(('https',h,p.path,'',''))
+        if source in ('gamerpower','gamerpower-loot','rss-isthereanydeal','rss-ggdeals') and official_url(s):return official_url(s)
         if not any(h==x or h.endswith('.'+x) for x in HOSTS.get(source,())): return None
         if h in ('go.smzdm.com','link.ithome.com') or not p.path or p.path=='/' or len(p.path)>600 or SECRET.search(p.path): return None
         if any(c in p.path for c in ('\\','\r','\n','\x00')): return None
@@ -101,7 +104,7 @@ def candidate(r,now):
     title=clean(r.get('title'),180); summary=clean(r.get('summary'),700)
     if not url or not title or BLOCK.search(title) or '[已隐藏]' in title: return None
     pub=date(r.get('published_at')); exp=date(r.get('expires_at'))
-    if exp and exp<=now or pub and (pub<now-dt.timedelta(days=7) or pub>now+dt.timedelta(days=1)): return None
+    if exp and exp<=now or pub and (pub<now-dt.timedelta(days=90 if src=='openrouter-free' else 45 if src=='zj-policy-index' else 7) or pub>now+dt.timedelta(days=1)): return None
     price=r.get('price'); price=round(price,2) if type(price) in (int,float) and math.isfinite(price) and 0<=price<=100000 else None
     row={'id':digest_key(url),'source':src,'title':title,'url':url,'summary':summary,'published':iso(pub) if pub else None,'expires':iso(exp) if exp else None,'price':price,'category':r.get('category'),'kind':r.get('kind')}
     if src=='zj-policy-index':
@@ -184,12 +187,12 @@ def review_with_retry(batch,key,model):
     # MiMo Flash occasionally truncates/misformats a JSON array. Retry once
     # with a larger completion budget; never expose the raw response in logs.
     try:
-        return request_review(batch,key,model,max_tokens=1050)
+        return request_review(batch,key,model,max_tokens=1900)
     except ValueError:
-        return request_review(batch,key,model,max_tokens=1600)
+        return request_review(batch,key,model,max_tokens=3000)
 def active(r,now):
     exp=date(r.get('expires')); start=date(r.get('published')) or date(r.get('firstSeen'))
-    return (not exp or exp>now) and bool(start and start>=now-dt.timedelta(days=7))
+    return (not exp or exp>now) and bool(start and start>=now-dt.timedelta(days=90 if r.get('source')=='openrouter-free' else 7))
 def shortlist(candidates,review_cap):
     # All Zhejiang government policy/recruitment leads precede ALL coupons,
     # AI tools, media and shopping. Screening priority is not auto-approval.
@@ -327,7 +330,7 @@ def load_city_directory(root):
 
 # The repo is public, but this allowlisted public-title backlog is intentionally
 # excluded from GitHub Pages. No PII, login state, cookies or full page bodies.
-MAX_PENDING=650
+MAX_PENDING=1800
 def pending_record(c,now,prior=None):
     return {'source_id':c['source'],'title':c['title'],'url':c['url'],
             'summary':c['summary'],'published_at':c['published'],
@@ -335,7 +338,8 @@ def pending_record(c,now,prior=None):
             'kind':c['kind'],'price':c['price'],'policyCity':c.get('policyCity'),
             'policyType':c.get('policyType'),
             'official_verified':c.get('source')=='zj-policy-index',
-            'queued_at':(prior or {}).get('queued_at') or iso(now)}
+            'queued_at':(prior or {}).get('queued_at') or iso(now),
+            'verify_after':(prior or {}).get('verify_after'), 'verify_status':(prior or {}).get('verify_status')}
 def build_pending(previous,new_items,seen,rows,now):
     records={}
     for entry in (previous or [])[:MAX_PENDING]:
@@ -351,8 +355,30 @@ def build_pending(previous,new_items,seen,rows,now):
         if not c or c['fingerprint'] in seen or c['id'] in rows:continue
         records[c['id']]=pending_record(c,now,records.get(c['id']))
     data=list(records.values())
-    data.sort(key=lambda x:(x['source_id']=='zj-policy-index',x['queued_at']),reverse=True)
+    data.sort(key=lambda x:(x['source_id']!='zj-policy-index',x['queued_at']))
+    if len(data)>MAX_PENDING:print(f'Queue overflow: {len(data)-MAX_PENDING} candidates beyond safety cap',flush=True)
     return data[:MAX_PENDING]
+
+def fair_order(candidates,cap):
+    """Policy first, then round-robin source families; no single merchant feed dominates."""
+    preferred=shortlist(candidates,len(candidates))
+    policy=[x for x in preferred if x['source']=='zj-policy-index']
+    others=[x for x in preferred if x['source']!='zj-policy-index']
+    families={}
+    for x in others:
+        family='smzdm' if x['source'].startswith('rss-smzdm') else x['source']
+        families.setdefault(family,[]).append(x)
+    result=policy[:cap]
+    while len(result)<cap and any(families.values()):
+        for g in families.values():
+            if g and len(result)<cap:result.append(g.pop(0))
+    return result
+
+def review_batches(rows,size=4):
+    # Never mix policy and commercial items in one prompt.
+    groups=[[x for x in rows if x['source']=='zj-policy-index'],
+            [x for x in rows if x['source']!='zj-policy-index']]
+    return [g[i:i+size] for g in groups for i in range(0,len(g),size)]
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('raw',type=Path);ap.add_argument('--daily',action='store_true');ap.add_argument('--bootstrap',action='store_true');ap.add_argument('--retail',action='store_true');ap.add_argument('--leads-only',action='store_true');ap.add_argument('--coupon-boost',action='store_true');ap.add_argument('--budgeted',action='store_true');ap.add_argument('--quick',action='store_true');ap.add_argument('--root',type=Path,default=ROOT);args=ap.parse_args()
@@ -426,8 +452,25 @@ def main():
         if c and (c['fingerprint'] not in seen or (args.coupon_boost and c['offerType']!='product')):
             candidates[c['id']]=c
             eligible_by_source[c['source']]=eligible_by_source.get(c['source'],0)+1
-    review_cap=72 if args.bootstrap else 36 if args.retail or args.coupon_boost else 6 if args.budgeted and args.quick else 12 if args.budgeted else 24
-    pending=shortlist(candidates,review_cap)
+    # Absolute cost guard: at most 18 quick / 36 full / 72 bootstrap decisions.
+    review_cap=72 if args.bootstrap else 36 if args.retail or args.coupon_boost else 18 if args.budgeted and args.quick else 36
+    entries={digest_key(r['url']):r for r in unreviewed}
+    ready={k:v for k,v in candidates.items() if not date(entries[k].get('verify_after')) or date(entries[k]['verify_after'])<=now}
+    selected=fair_order(ready,min(review_cap*2,72))
+    evidence=verify_batch(selected)
+    evidence_by_id={}
+    verified=[]
+    for x,proof in zip(selected,evidence):
+        entry=entries[x['id']]
+        entry['verify_status']=proof['status']
+        if proof.get('url'):
+            evidence_by_id[x['id']]=proof
+            verified.append(dict(x,summary=(x['summary']+' | 官方依据: '+proof['url'])[:900]))
+            entry['verify_after']=None
+        else:
+            entry['verify_after']=iso(now+dt.timedelta(hours=2 if 'unreachable' in proof['status'] else 8))
+    pending=verified[:review_cap]
+    print('Official evidence outcomes: '+json.dumps({s:sum(p['status']==s for p in evidence) for s in set(p['status'] for p in evidence)},ensure_ascii=False),flush=True)
     print("Zhejiang official policy/recruitment PRIORITY: eligible="+str(
         sum(x['source']=='zj-policy-index' for x in candidates.values()))+
         ", first-in-queue="+str(sum(x['source']=='zj-policy-index' for x in pending))+
@@ -440,8 +483,9 @@ def main():
     done=errors=0
     # Two independent 2-item requests in parallel; each retries malformed JSON
     # at most once. The scheduled budget (12 candidates) is still a hard cap.
-    batches=[pending[i:i+2] for i in range(0,len(pending),2)]
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    batches=review_batches(pending)
+    decisions_by_source={}
+    with ThreadPoolExecutor(max_workers=3) as pool:
         futures={pool.submit(review_with_retry,batch,key,model):batch for batch in batches}
         for future in as_completed(futures):
             batch=futures[future]
@@ -453,9 +497,12 @@ def main():
                 continue
             for j,x in enumerate(batch):
                 keep,q,b,reason=verdicts[j];done+=1;seen[x['fingerprint']]=iso(now)
+                stats=decisions_by_source.setdefault(x['source'],{'reviewed':0,'accepted':0,'rejected':0});stats['reviewed']+=1
                 if keep and q>=3:
+                    stats['accepted']+=1
                     t={k:x[k] for k in ('id','source','title','url','published','expires','price')}
                     t.update(bucket=b,quality=q,reason=REASONS[reason],offerType=x['offerType'],reviewStatus='ai-screened',firstSeen=rows.get(x['id'],{}).get('firstSeen',iso(now)))
+                    t.update(officialEvidence=evidence_by_id[x['id']]['url'],evidenceStatus=evidence_by_id[x['id']]['status'],verifiedAt=iso(now))
                     if x['source']=='zj-policy-index':
                         # AI decides relevance only, never identity, registration
                         # status, monetary amounts or personal eligibility.
@@ -479,7 +526,8 @@ def main():
                                  status='AI 已初筛相关性 · 资格及有效期未核',
                                  recruitmentType='公务员/参公岗位性质待职位表核实' if hire else '')
                     rows[x['id']]=t
-                else:rows.pop(x['id'],None)
+                else:
+                    stats['rejected']+=1;rows.pop(x['id'],None)
     handled={x['id'] for x in pending if x['fingerprint'] in seen}
     unreviewed=[r for r in unreviewed if digest_key(r['url']) not in handled]
     save(pending_path,unreviewed)
@@ -499,7 +547,7 @@ def main():
         key=lambda x:x.get('firstSeen',''),reverse=True)[:120]
     items=sorted(
         (x for x in rows.values() if x.get('source')!='zj-policy-index'),
-        key=lambda x:(x.get('published') or x['firstSeen'],x['quality']),reverse=True)[:300]
+        key=lambda x:(x.get('published') or x['firstSeen'],x['quality']),reverse=True)[:900]
     archive=[a for a in old.get('daily',[]) if a['date']>= (now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()]
     # An explicit daily/initial run refreshes today's snapshot, including the
     # earlier accepted picks; the routine two-hour runs do not rewrite it.
@@ -518,6 +566,10 @@ def main():
                                     'policyBenefits':policy_benefits,
                                     'policyNews':policy_news,'policySources':policy_sources})
     save(args.root/'state/reviewed.json',seen)
+    # Aggregated counters only; not in Pages or public snapshot.
+    for s in raw.get('sources',[]):
+        sid=s.get('id');stats=decisions_by_source.get(sid,{})
+        print('SOURCE_HEALTH '+json.dumps(dict(s,eligible=eligible_by_source.get(sid,0),pending=sum(r['source_id']==sid for r in unreviewed),**stats),ensure_ascii=False),flush=True)
     print(f'Persistent safe candidate queue: {len(unreviewed)}; unreviewed public listings: 0',flush=True)
     print(f'Mode={"bootstrap" if args.bootstrap else "retail" if args.retail else "regular"}; reviewed {done}/{len(pending)} shortlisted items; {errors} batch failures; {len(items)} published items; daily={len(archive[0]["items"]) if archive else 0}.')
 if __name__=='__main__':main()
