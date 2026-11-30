@@ -1,9 +1,20 @@
 import unittest, sys, datetime as dt
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from review import candidate,safe_url,select_daily,iso,UTC,clean,bucket_hint,shopping_lead,offer_type,shortlist
+from review import candidate,safe_url,select_daily,iso,UTC,clean,bucket_hint,shopping_lead,offer_type,shortlist,load_policy_references,ROOT
 from collect_coupons import canonical,parse_page
 class TestRadar(unittest.TestCase):
+    def test_policy_references_are_region_bound_not_eligibility_claims(self):
+        at=dt.datetime(2026,11,30,tzinfo=UTC)
+        policies=load_policy_references(ROOT,at)
+        self.assertEqual(len(policies),3)
+        self.assertEqual({x['locality'] for x in policies},{'省级','杭州市','宁波市'})
+        self.assertTrue(all(x['quality']==0 and x['reviewStatus']=='policy-reference' for x in policies))
+        self.assertTrue(all('资格' in x['reason'] or '条件' in x['reason'] for x in policies))
+        self.assertTrue(any('社工证不自动' in x['conditions'] for x in policies))
+        expired=load_policy_references(ROOT,dt.datetime(2027,1,2,tzinfo=UTC))
+        self.assertNotIn('zj-policy-national',{x['source'] for x in expired})
+        self.assertIsNone(safe_url('https://evil.gov.cn.example/art/a.html','zj-policy-index'))
     def test_urls(self):
         self.assertEqual(safe_url('https://www.smzdm.com/p/123/?token=secret#x','rss-smzdm'),'https://www.smzdm.com/p/123/')
         for u in ('javascript:alert(1)','https://smzdm.com.evil.test/a','https://x@smzdm.com/a','https://127.0.0.1/a','https://go.smzdm.com/a'):

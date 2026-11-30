@@ -457,3 +457,34 @@
  .official-info p{font-size:11px}
  .official-spotlight>a{justify-self:start;font-size:11px;min-height:37px}
 }
+
+/* Province pilot: government-policy reference cards, not cash guarantees. */
+.nav-ico[data-icon=landmark]{background-image:url("art/nav-landmark.svg")}
+.policy-intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px;margin:15px 0;padding:18px 20px;border:1px solid #cbd5ed;border-radius:17px;background:linear-gradient(117deg,#f3f6ff,#fbf9f4)}
+.policy-intro[hidden]{display:none}
+.policy-intro .policy-eyebrow{display:block;margin-bottom:6px;color:#3452a1;font:700 10px/1.4 monospace;letter-spacing:.11em}
+.policy-intro strong{display:block;color:#203b7a;font-size:19px;line-height:1.45}
+.policy-intro p{max-width:750px;margin:7px 0 0;color:#585e72;font-size:12px;line-height:1.75}
+.policy-intro p b{color:#273f86}
+.policy-intro label{display:grid;gap:6px;color:#536487;font-size:11px;font-weight:700;white-space:nowrap}
+.policy-intro select{min-height:39px;padding:8px 12px;border-radius:10px;border:1px solid #aebde2;background:#fff;color:#263b75;min-width:135px}
+.item.policy-card{border:1px solid #dbe2f0;border-left:4px solid #3158b4;background:linear-gradient(135deg,#fffefa,#f2f5fc)}
+.item.policy-card .thumb{display:none}
+.item.policy-card .item-content{width:100%;min-width:0}
+.item.policy-card .tag{background:#e6ecff;color:#203d8b;font-weight:700}
+.item.policy-card .quality{color:#815622;font-weight:750;font-size:11px;line-height:1.4}
+.item.policy-card h3{color:#24375c}
+.policy-facts{display:grid;gap:5px;margin:4px 0;padding:10px 12px;background:#f9fbff;border:1px solid #e6eaf4;border-radius:11px}
+.policy-facts p{margin:0;font-size:12px;line-height:1.65;color:#535b70}
+.policy-facts b{color:#294780}
+.policy-facts .policy-validity{color:#8b562c}
+@media(max-width:760px){
+ .policy-intro{grid-template-columns:1fr;gap:12px;padding:15px 14px}
+ .policy-intro strong{font-size:16px}
+ .policy-intro p{font-size:11px}
+ .policy-intro label{display:flex;align-items:center;justify-content:space-between}
+ .policy-intro select{min-width:120px}
+ .item.policy-card .policy-facts{padding:9px}
+ .item.policy-card .policy-facts p{font-size:11px}
+ .item.policy-card .quality{font-size:10px}
+}
