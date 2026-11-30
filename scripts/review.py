@@ -321,6 +321,30 @@ def load_city_directory(root):
              ('id','name','region','officialDomain','url','scope','status')}
             for x in city_sources(root)]
 
+def pending_candidates(raw, stored, now, seen):
+    """Retain sanitized public candidates between runs, never raw payloads or credentials."""
+    result={}
+    for record in list(stored or [])+list(raw or []):
+        if not isinstance(record,dict):continue
+        first=date(record.get('queued_at')) or now
+        if first<now-dt.timedelta(days=45 if record.get('source_id')=='zj-policy-index' else 7):continue
+        x=candidate(record,now)
+        if not x or x['fingerprint'] in seen:continue
+        prior=result.get(x['id'])
+        if prior and prior['fingerprint']==x['fingerprint']:
+            first=min(first,date(prior['queued_at']) or now)
+        result[x['id']]=dict(x,queued_at=iso(first))
+    return result
+
+def queue_snapshot(candidates,seen):
+    rows=[x for x in candidates.values() if x['fingerprint'] not in seen]
+    rows.sort(key=lambda x:(x['source']!='zj-policy-index',x['queued_at'],x['id']))
+    return [dict(source_id=x['source'],url=x['url'],title=x['title'],summary=x['summary'],
+                 published_at=x['published'],expires_at=x['expires'],price=x['price'],
+                 category=x['hint'],kind=x['kind'],policyType=x.get('policyType'),
+                 policyCity=x.get('policyCity'),queued_at=x['queued_at'])
+            for x in rows[:2000]]
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('raw',type=Path);ap.add_argument('--daily',action='store_true');ap.add_argument('--bootstrap',action='store_true');ap.add_argument('--retail',action='store_true');ap.add_argument('--leads-only',action='store_true');ap.add_argument('--coupon-boost',action='store_true');ap.add_argument('--budgeted',action='store_true');ap.add_argument('--quick',action='store_true');ap.add_argument('--root',type=Path,default=ROOT);args=ap.parse_args()
     now=dt.datetime.now(UTC);day=now.astimezone(TZ).date().isoformat()
@@ -328,6 +352,8 @@ def main():
     if not key and not args.leads_only: raise SystemExit('Missing MIMO_API_KEY repository secret; no review performed.')
     old=load(args.root/'site/data.json',{'items':[],'daily':[]}); seen=load(args.root/'state/reviewed.json',{})
     raw=load(args.raw,{})
+    queue_path=Path(os.environ.get('RADAR_PENDING_PATH',str(args.root/'state/pending.json')))
+    candidates=pending_candidates(raw.get('items',[]),load(queue_path,[]),now,seen)
     # Strict editorial whitelist: source-confirmed policy notes are not AI scores.
     official=[]
     for x in raw.get('officialBenefits',old.get('officialBenefits',[])):
@@ -369,7 +395,8 @@ def main():
         available.sort(key=lambda x:(x.get('offerType') in ('coupon','redpacket','delivery'),
                                     x['published'] or x['firstSeen']),reverse=True)
         previous=dict(old)
-        previous['shoppingLeads']=available[:60]
+        previous['shoppingLeads']=[]
+        save(queue_path,queue_snapshot(candidates,seen))
         previous['officialBenefits']=official
         previous['policyBenefits']=policy_benefits
         previous['policySources']=policy_sources
@@ -382,13 +409,9 @@ def main():
               ' safe public shopping leads; no AI request made.',flush=True)
         return
     seen={k:v for k,v in seen.items() if (date(v) or dt.datetime.min.replace(tzinfo=UTC))>=now-dt.timedelta(days=14)}
-    candidates={}
     eligible_by_source={}
-    for r in raw.get('items',[]):
-        c=candidate(r,now)
-        if c and (c['fingerprint'] not in seen or (args.coupon_boost and c['offerType']!='product')):
-            candidates[c['id']]=c
-            eligible_by_source[c['source']]=eligible_by_source.get(c['source'],0)+1
+    for c in candidates.values():
+        eligible_by_source[c['source']]=eligible_by_source.get(c['source'],0)+1
     review_cap=72 if args.bootstrap else 36 if args.retail or args.coupon_boost else 6 if args.budgeted and args.quick else 12 if args.budgeted else 24
     pending=shortlist(candidates,review_cap)
     print("Zhejiang official policy/recruitment PRIORITY: eligible="+str(
@@ -443,6 +466,8 @@ def main():
                                  recruitmentType='公务员/参公岗位性质待职位表核实' if hire else '')
                     rows[x['id']]=t
                 else:rows.pop(x['id'],None)
+    save(queue_path,queue_snapshot(candidates,seen))
+    print('Private-to-Pages pending queue: '+str(len(queue_snapshot(candidates,seen))),flush=True)
     if pending and done==0:raise SystemExit('AI unavailable or response invalid; previous published snapshot kept.')
     policy_news=sorted(
         (x for x in rows.values() if x.get('source')=='zj-policy-index'
@@ -468,10 +493,10 @@ def main():
     # Internal review counts remain in GitHub Actions logs, not public site/data.json.
     save(args.root/'site/data.json',{'updatedAt':iso(now),'items':items,
                                     'daily':sorted(archive,key=lambda x:x['date'],reverse=True),
-                                    'shoppingLeads':leads,'officialBenefits':official,
+                                    'shoppingLeads':[],'officialBenefits':official,
                                     'policyBenefits':policy_benefits,
                                     'policyNews':policy_news,'policySources':policy_sources})
     save(args.root/'state/reviewed.json',seen)
-    print('Public shopping leads (unverified): '+str(len(leads)),flush=True)
+    print('Unreviewed shopping leads are not published.',flush=True)
     print(f'Mode={"bootstrap" if args.bootstrap else "retail" if args.retail else "regular"}; reviewed {done}/{len(pending)} shortlisted items; {errors} batch failures; {len(items)} published items; daily={len(archive[0]["items"]) if archive else 0}.')
 if __name__=='__main__':main()
