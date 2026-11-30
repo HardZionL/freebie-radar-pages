@@ -1,7 +1,8 @@
 """First-party evidence gate. No arbitrary destinations, credentials, or bypasses."""
 import re, html
 from html.parser import HTMLParser
-from urllib.parse import urlsplit,urlunsplit,urljoin
+from urllib.parse import urlsplit,urlunsplit,urljoin,urlencode
+from xml.etree import ElementTree as ET
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from concurrent.futures import ThreadPoolExecutor
 from urllib.error import HTTPError
@@ -78,7 +79,37 @@ def matching_evidence(title,body):
             if m and OFFER.search(body[max(0,m.start()-350):m.end()+350]):return True
     return False
 
-def verify_offer(row,reader=read_page):
+# A second discovery route, never a substitute for fetching issuer evidence.
+ALIASES=(('京东','jd.com'),('淘宝','taobao.com'),('天猫','tmall.com'),('美团','meituan.com'),
+ ('饿了么','ele.me'),('爱奇艺','iqiyi.com'),('腾讯视频','v.qq.com'),('哔哩哔哩','bilibili.com'),
+ ('Steam','steampowered.com'),('Epic','epicgames.com'),('OpenRouter','openrouter.ai'),
+ ('AWS','aws.amazon.com'),('GitHub','github.blog'),('Cloudflare','cloudflare.com'),
+ ('Azure','microsoft.com'),('阿里云','aliyun.com'),('腾讯云','cloud.tencent.com'),
+ ('火山引擎','volcengine.com'),('DeepSeek','deepseek.com'),('Claude','anthropic.com'),
+ ('OpenAI','openai.com'),('JetBrains','jetbrains.com'))
+@lru_cache(maxsize=100)
+def search_issuer(title):
+    for alias,domain in ALIASES:
+        if alias.lower() not in title.lower():continue
+        q='site:'+domain+' '+title[:100]
+        url='https://www.bing.com/search?'+urlencode({'q':q,'format':'rss'})
+        try:
+            req=Request(url,headers={'User-Agent':'ResourceRadar/1.0 (public issuer index)','Accept':'application/rss+xml'})
+            with build_opener(NoRedirect()).open(req,timeout=6) as res:
+                raw=res.read(350001)
+            if len(raw)>350000:return ()
+            root=ET.fromstring(raw)
+            out=[]
+            for item in root.findall('.//item')[:12]:
+                link=official_url(item.findtext('link') or '')
+                h=urlsplit(link).hostname if link else None
+                if h and (h==domain or h.endswith('.'+domain)) and link not in out:out.append(link)
+                if len(out)>=2:break
+            return tuple(out)
+        except Exception:return ()
+    return ()
+
+def verify_offer(row,reader=read_page,searcher=search_issuer):
     # Government candidates have already passed the separate official original gate.
     if row['source']=='zj-policy-index':return {'status':'government_original','url':row['url']}
     original=official_url(row['url'])
@@ -91,6 +122,7 @@ def verify_offer(row,reader=read_page):
         v=official_url(u.rstrip(').,;'))
         if v and v not in targets:targets.append(v)
     # Community source URL is validated by review.safe_url before this call.
+    source_failed=False
     if not targets:
         try:
             source_page=reader(row['url'])
@@ -98,14 +130,19 @@ def verify_offer(row,reader=read_page):
                 v=official_url(urljoin(row['url'],link))
                 if v and v not in targets:targets.append(v)
                 if len(targets)>=3:break
-        except Exception:return {'status':'source_unreachable'}
-    if not targets:return {'status':'no_official_link'}
+        except Exception:source_failed=True
+    if not targets:
+        targets.extend(searcher(row['title']))
+    if not targets:return {'status':'source_unreachable' if source_failed else 'no_official_link'}
     failed=0
     for url in targets[:3]:
         try:
             page=reader(url)
-            if matching_evidence(row['title'],' '.join(page.text)[:100000]):
-                return {'status':'issuer_page','url':url,'excerpt':' '.join(page.text)[:1500]}
+            body=' '.join(page.text)[:100000]
+            if matching_evidence(row['title'],body):
+                signal=OFFER.search(body)
+                start=max(0,signal.start()-250) if signal else 0
+                return {'status':'issuer_page','url':url,'excerpt':body[start:start+1500]}
         except Exception:failed+=1
     return {'status':'issuer_unreachable' if failed==min(len(targets),3) else 'issuer_mismatch'}
 
