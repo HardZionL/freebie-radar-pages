@@ -18,8 +18,8 @@ from collect_zhejiang_policy import canonical_gov,classify_policy,allow_roots,UT
 
 ROOT=Path(__file__).resolve().parents[1]
 MAX_PAGE_BYTES=500_000
-MAX_CHILDREN_PER_PORTAL=4
-MAX_FINAL_PER_RUN=24
+MAX_CHILDREN_PER_PORTAL=2
+MAX_FINAL_PER_RUN=16
 
 class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
@@ -147,7 +147,7 @@ def discover(manifest,fetcher=None):
         except Exception as e:
             print(f"Official Zhejiang portal {city}: {type(e).__name__}; continuing",flush=True)
         return local
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         for local in pool.map(one,manifest):prospects.extend(local)
     return prospects
 
@@ -161,8 +161,8 @@ def main(path,now=None,fetcher=None,root=ROOT):
     for city,url,title in prospects:
         if url not in known and url not in used:unique.append((city,url,title));used.add(url)
     found=[]
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        jobs={pool.submit(verify_article,url,city,title,fetcher):url for city,url,title in unique[:40]}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        jobs={pool.submit(verify_article,url,city,title,fetcher):url for city,url,title in unique[:24]}
         for f in as_completed(jobs):
             r=f.result()
             if r and r["url"] not in known:found.append(r);known.add(r["url"])

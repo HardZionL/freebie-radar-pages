@@ -195,6 +195,56 @@ def review_with_retry(batch,key,model):
 def active(r,now):
     exp=date(r.get('expires')); start=date(r.get('published')) or date(r.get('firstSeen'))
     return (not exp or exp>now) and bool(start and start>=now-dt.timedelta(days=90 if r.get('source')=='openrouter-free' else 7))
+def publishable_reviewed(row):
+    """Preserve accepted community items without implying issuer verification."""
+    if not isinstance(row,dict) or row.get('reviewStatus') not in ('ai-screened','official-confirmed'):
+        return False
+    src=row.get('source')
+    if not isinstance(src,str) or src not in HOSTS or src.startswith('zj-'):
+        return False
+    if safe_url(row.get('url'),src)!=row.get('url') or not row.get('id'):
+        return False
+    if row.get('officialEvidence'):
+        return bool(official_url(row['officialEvidence']))
+    return row.get('reviewStatus')=='ai-screened' and community_source_allowed(src)
+
+def community_source_allowed(src):
+    return isinstance(src,str) and src in HOSTS and src not in DIRECT and not src.startswith(('zj-','aws-')) and not src.endswith('-official')
+
+def label_reviewed(row):
+    row=dict(row)
+    if not row.get('officialEvidence'):
+        row['evidenceStatus']='community_source'
+        row['verificationNote']='已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。'
+        row.pop('verifiedAt',None)
+    return row
+
+def retain_reviewed(items,now):
+    return {x['id']:label_reviewed(x) for x in items if publishable_reviewed(x) and active(x,now)}
+
+def merge_reviewed_days(archives,now):
+    cutoff=(now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()
+    days={}
+    for collection in archives:
+        for day in collection or []:
+            if not isinstance(day,dict) or not isinstance(day.get('date'),str) or day['date']<cutoff:continue
+            rows=days.setdefault(day['date'],{})
+            for x in day.get('items',[]):
+                if publishable_reviewed(x):rows[x['id']]=label_reviewed(x)
+    return [{'date':day,'items':list(rows.values())} for day,rows in sorted(days.items(),reverse=True) if rows]
+
+def recovery_inputs(snapshot,now):
+    """Only previously unreviewed, dated historical leads enter the queue."""
+    out=[]
+    for x in snapshot.get('shoppingLeads',[]):
+        if not isinstance(x,dict) or x.get('reviewStatus')!='unverified':continue
+        stamp=date(x.get('published')) or date(x.get('firstSeen'))
+        if not stamp or stamp<now-dt.timedelta(days=7):continue
+        out.append(dict(source_id=x.get('source'),url=x.get('url'),title=x.get('title'),
+                        summary=x.get('reason',''),published_at=iso(stamp),expires_at=x.get('expires'),
+                        category='goods',kind='deal',price=x.get('price')))
+    return out
+
 def shortlist(candidates,review_cap):
     # All Zhejiang government policy/recruitment leads precede ALL coupons,
     # AI tools, media and shopping. Screening priority is not auto-approval.
@@ -403,11 +453,13 @@ def main():
     official=official[:4]
     policy_benefits=load_policy_references(args.root,now)
     policy_sources=load_city_directory(args.root)
-    # Re-audit legacy community resources without issuer evidence; do not relabel them as verified.
-    legacy=[x for x in old['items'] if active(x,now) and not x.get('officialEvidence')]
-    rows={x['id']:x for x in old['items'] if active(x,now) and x.get('officialEvidence')}
-    legacy_candidates=[dict(source_id=x['source'],url=x['url'],title=x['title'],summary='',published_at=x.get('published'),expires_at=x.get('expires'),category=x.get('bucket'),price=x.get('price')) for x in legacy]
-    print('Legacy resources requiring issuer revalidation: '+str(len(legacy_candidates)),flush=True)
+    # One-time recovery, backed by the immutable historical snapshot in Git.
+    recovery=load(args.root/'state/legacy-public-snapshot.json',{}) if old.get('communityRecoveryVersion')!=1 else {}
+    old_items=list(recovery.get('items',[]))+list(old.get('items',[]))
+    rows=retain_reviewed(old_items,now)
+    archive=merge_reviewed_days([recovery.get('daily',[]),old.get('daily',[])],now)
+    legacy_candidates=recovery_inputs(recovery,now)
+    print('Retained reviewed public items: '+str(len(rows))+'; recovered historical pending leads: '+str(len(legacy_candidates)),flush=True)
     # Policy announcements have a longer, separate public archive from
     # seven-day shopping. Do not treat them as ongoing open registrations.
     for x in old.get('policyNews',[]):
@@ -440,8 +492,9 @@ def main():
                                     x['published'] or x['firstSeen']),reverse=True)
         previous=dict(old)
         # Do not publish any candidate before an AI review.
-        previous['items']=[x for x in previous.get('items',[]) if x.get('officialEvidence')]
-        previous['daily']=[dict(d,items=[x for x in d.get('items',[]) if x.get('officialEvidence')]) for d in previous.get('daily',[])]
+        previous['items']=[x for x in rows.values() if x.get('source')!='zj-policy-index']
+        previous['daily']=archive
+        previous['communityRecoveryVersion']=1
         previous['shoppingLeads']=[]
         previous['officialBenefits']=official
         previous['policyBenefits']=policy_benefits
@@ -465,21 +518,26 @@ def main():
     # Absolute cost guard: at most 18 quick / 36 full / 72 bootstrap decisions.
     review_cap=72 if args.bootstrap else 36 if args.retail or args.coupon_boost else 18 if args.budgeted and args.quick else 36
     entries={digest_key(r['url']):r for r in unreviewed}
-    ready={k:v for k,v in candidates.items() if not date(entries[k].get('verify_after')) or date(entries[k]['verify_after'])<=now}
-    selected=fair_order(ready,min(review_cap*2,72))
+    ready={k:v for k,v in candidates.items() if community_source_allowed(v['source']) or not date(entries[k].get('verify_after')) or date(entries[k]['verify_after'])<=now}
+    selected=fair_order(ready,review_cap)
     evidence=verify_batch(selected)
     evidence_by_id={}
-    verified=[]
+    reviewable=[]
     for x,proof in zip(selected,evidence):
         entry=entries[x['id']]
         entry['verify_status']=proof['status']
         if proof.get('url'):
             evidence_by_id[x['id']]=proof
-            verified.append(dict(x,summary=clean(x['summary']+' | 官方依据: '+proof['url']+' | 官方公开页面节选: '+proof.get('excerpt',''),1600)))
+            reviewable.append(dict(x,summary=clean(x['summary']+' | 官方依据: '+proof['url']+' | 官方公开页面节选: '+proof.get('excerpt',''),1600)))
+            entry['verify_after']=None
+        elif community_source_allowed(x['source']):
+            # A community result is a lead, not an official offer. AI still must accept it.
+            evidence_by_id[x['id']]={'status':'community_source','url':None}
+            reviewable.append(x)
             entry['verify_after']=None
         else:
             entry['verify_after']=iso(now+dt.timedelta(hours=2 if 'unreachable' in proof['status'] else 8))
-    pending=verified[:review_cap]
+    pending=reviewable[:review_cap]
     # Preserve aggregate evidence counters by source in Actions, not on Pages.
     for sid in sorted({x['source'] for x in selected}):
         counts={}
@@ -517,7 +575,11 @@ def main():
                     stats['accepted']+=1
                     t={k:x[k] for k in ('id','source','title','url','published','expires','price')}
                     t.update(bucket=b,quality=q,reason=REASONS[reason],offerType=x['offerType'],reviewStatus='ai-screened',firstSeen=rows.get(x['id'],{}).get('firstSeen',iso(now)))
-                    t.update(officialEvidence=evidence_by_id[x['id']]['url'],evidenceStatus=evidence_by_id[x['id']]['status'],verifiedAt=iso(now))
+                    proof=evidence_by_id[x['id']]
+                    if proof.get('url'):
+                        t.update(officialEvidence=proof['url'],evidenceStatus=proof['status'],verifiedAt=iso(now))
+                    else:
+                        t=label_reviewed(t)
                     if x['source']=='zj-policy-index':
                         # AI decides relevance only, never identity, registration
                         # status, monetary amounts or personal eligibility.
@@ -548,6 +610,9 @@ def main():
     save(pending_path,unreviewed)
     if pending and done==0:
         previous=dict(old)
+        previous['items']=[x for x in rows.values() if x.get('source')!='zj-policy-index']
+        previous['daily']=archive
+        previous['communityRecoveryVersion']=1
         previous['shoppingLeads']=[]
         previous['policyBenefits']=policy_benefits
         previous['policySources']=policy_sources
@@ -563,19 +628,18 @@ def main():
     items=sorted(
         (x for x in rows.values() if x.get('source')!='zj-policy-index'),
         key=lambda x:(x.get('published') or x['firstSeen'],x['quality']),reverse=True)[:900]
-    archive=[dict(a,items=[x for x in a.get('items',[]) if x.get('officialEvidence')]) for a in old.get('daily',[]) if a['date']>= (now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()]
     # An explicit daily/initial run refreshes today's snapshot, including the
     # earlier accepted picks; the routine two-hour runs do not rewrite it.
-    if args.daily or args.bootstrap or args.retail or args.coupon_boost or (legacy and any(a['date']==day for a in archive)):
+    if args.daily or args.bootstrap or args.retail or args.coupon_boost:
         archive=[a for a in archive if a['date']!=day]
-    if (args.daily or args.bootstrap or args.retail or args.coupon_boost or legacy and any(a['date']==day for a in old.get('daily',[])) or now.astimezone(TZ).time()>=dt.time(20,30)) and not any(a['date']==day for a in archive):
+    if (args.daily or args.bootstrap or args.retail or args.coupon_boost or now.astimezone(TZ).time()>=dt.time(20,30)) and not any(a['date']==day for a in archive):
         recent=[a for a in archive if a['date']>=(now.astimezone(TZ).date()-dt.timedelta(days=3)).isoformat()]
         archive.append({'date':day,'items':select_daily(items,recent,day,now)})
     # Unreviewed public promotions are never published as shopping leads.
     leads=[]
     # Public snapshot contains only curated resources and safe source-only deals.
     # Internal review counts remain in GitHub Actions logs, not public site/data.json.
-    save(args.root/'site/data.json',{'updatedAt':iso(now),'items':items,
+    save(args.root/'site/data.json',{'updatedAt':iso(now),'communityRecoveryVersion':1,'items':items,
                                     'daily':sorted(archive,key=lambda x:x['date'],reverse=True),
                                     'shoppingLeads':leads,'officialBenefits':official,
                                     'policyBenefits':policy_benefits,

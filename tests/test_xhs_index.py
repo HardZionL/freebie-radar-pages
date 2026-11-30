@@ -39,7 +39,7 @@ class PublicXhsIndex(unittest.TestCase):
     def test_rejects_html_challenges_and_unapproved_query(self):
         with self.assertRaises(ValueError):parse_feed('<html><body>captcha</body></html>')
         with self.assertRaises(ValueError):public_bing_rss('user controlled query')
-        self.assertEqual(len(QUERIES),4)
+        self.assertEqual(len(QUERIES),8)
     def test_admin_curated_links_are_screened_and_time_bounded(self):
         import datetime as dt
         note='681a0a8b000000002102f720'
@@ -94,6 +94,14 @@ class PublicXhsIndex(unittest.TestCase):
         from collect_xhs_index import GITHUB_ISSUES
         self.assertEqual(GITHUB_ISSUES,'https://api.github.com/repos/HardZionL/freebie-radar-pages/issues?state=open&per_page=30')
         self.assertNotIn('token',GITHUB_ISSUES)
+    def test_bing_wrapper_is_decoded_without_network(self):
+        import base64
+        from collect_xhs_index import indexed_note
+        url='https://www.xiaohongshu.com/explore/681a0a8b000000002102f720'
+        token=base64.urlsafe_b64encode(url.encode()).decode().rstrip('=')
+        self.assertEqual(indexed_note('https://www.bing.com/ck/a?u=a1'+token),url)
+        self.assertIsNone(indexed_note('https://evil.example/ck/a?u=a1'+token))
+        self.assertIsNone(indexed_note('https://www.bing.com/ck/a?u=a1!!!'))
     def test_title_cleanup(self):
         self.assertEqual(clean_title('福利券今晚领取 - 小红书'),'福利券今晚领取')
 if __name__=='__main__':unittest.main()

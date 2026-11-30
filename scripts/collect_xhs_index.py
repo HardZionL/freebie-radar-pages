@@ -5,13 +5,14 @@ Index coverage is partial; indexed dates do not prove note publication dates.
 Only direct canonical public note links and minimal metadata are forwarded to
 the existing MiMo screening pipeline. No cookies, images, authors or tokens.
 """
+import base64
 import datetime as dt
 import html as html_lib
 import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlencode,urlsplit,urlunsplit
+from urllib.parse import urlencode,urlsplit,urlunsplit,parse_qs
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from xml.etree import ElementTree as ET
 
@@ -25,6 +26,10 @@ QUERIES=(
   'site:xiaohongshu.com/explore/ 优惠券 无门槛 领取',
   'site:xiaohongshu.com/explore/ 京东 淘宝 会员 免费',
   'site:xiaohongshu.com/explore/ 试用 免费额度 AI',
+  'site:xiaohongshu.com/discovery/item 外卖 红包',
+  'site:xiaohongshu.com/discovery/item 淘宝 京东 优惠券',
+  'site:xiaohongshu.com 会员折扣 学生优惠',
+  'site:xiaohongshu.com 话费 生活缴费 红包',
 )
 NOTE_RE=re.compile(r'^/(?:explore|discovery/item)/([0-9a-f]{16,32})/?$',re.I)
 OFFER_RE=re.compile(
@@ -51,6 +56,20 @@ def canonical_note(link):
     except (TypeError,ValueError,AttributeError):
         return None
 
+def indexed_note(link):
+    direct=canonical_note(link)
+    if direct:return direct
+    # Decode only a Bing-owned search result wrapper, without following redirects.
+    try:
+        p=urlsplit(link)
+        if p.scheme!='https' or p.hostname!='www.bing.com' or p.path!='/ck/a' or p.username or p.password or p.port:return None
+        values=parse_qs(p.query).get('u',[])
+        if len(values)!=1 or not values[0].startswith('a1') or len(values[0])>4096:return None
+        token=values[0][2:]
+        decoded=base64.urlsafe_b64decode(token+'='*((-len(token))%4)).decode('utf-8')
+        return canonical_note(decoded)
+    except (ValueError,TypeError,UnicodeError):return None
+
 def clean_title(title):
     value=' '.join(html_lib.unescape(re.sub(r'<[^>]*>',' ',title or '')).split())[:160]
     value=re.sub(r'\s*[-|–]\s*(?:小红书|RedNote|Xiaohongshu)\s*$','',value,flags=re.I).strip()
@@ -64,7 +83,7 @@ def parse_feed(xml_body,seen=None):
         raise ValueError('Not a Bing RSS feed')
     out=[]
     for item in items[:25]:
-        url=canonical_note(item.findtext('link') or '')
+        url=indexed_note(item.findtext('link') or '')
         title=clean_title(item.findtext('title') or '')
         if not url or url in seen or len(title)<10 or not OFFER_RE.search(title) or RISK_RE.search(title):
             continue
@@ -73,8 +92,7 @@ def parse_feed(xml_body,seen=None):
             'source_id':'xhs-public-index','title':title,'url':url,
             # No RSS pubDate: search index time is NOT XHS original publication.
             'published_at':None,'expires_at':None,
-            'summary':'公开搜索索引发现的小红书笔记标题；未核实优惠金额、领券资格与时效；'
-                      '原笔记可能需要小红书 App 打开或已删除。',
+            'summary':('公开搜索索引摘要（未经原帖核验）：'+clean_title(item.findtext('description') or '')+'；金额、资格和时效待核实；原帖可能需要App打开。')[:500],
             'category':'goods','kind':'deal','price':None,'is_free':False,'score':0,
         })
         if len(out)>=MAX_PER_ROUND:break
@@ -187,7 +205,7 @@ def main(path):
     seen.discard(None)
     collected=[]
     errors=0
-    # Rotate one fixed public-index query every half hour; all four in two hours.
+    # Rotate one fixed public-index query every half hour; all fixed queries in a four-hour rotation.
     # Polling an index more frequently does not make its content real time.
     now=dt.datetime.now(dt.timezone.utc)
     slot=now.hour*2+(1 if now.minute>=30 else 0)

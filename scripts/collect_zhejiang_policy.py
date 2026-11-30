@@ -166,7 +166,7 @@ def main(path,now=None,root=ROOT,fetcher=None):
     seen={str(x.get("url")) for x in raw.get("items",[])}
     all_rows=[];counts={}
     queries=searches(now,root)
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         futures={pool.submit(fetcher,q):(city,domain) for city,domain,q in queries}
         for f in as_completed(futures):
             city,domain=futures[f];found=[]
@@ -183,7 +183,7 @@ def main(path,now=None,root=ROOT,fetcher=None):
     # title and body match a relevant policy/recruitment announcement.
     from collect_official_portals import verify_article
     verified=[]
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         tasks={pool.submit(verify_article,r["url"],r["policyCity"],r["title"]):r
                for r in all_rows[:16]}
         for future in as_completed(tasks):

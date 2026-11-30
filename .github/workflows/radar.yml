@@ -105,7 +105,7 @@ jobs:
         if: ${{ github.event.schedule == '07 * * * *' || github.event.schedule == '37 * * * *' || github.event.schedule == '30 12 * * *' || github.event_name != 'schedule' }}
         run: python3 scripts/collect_xhs_index.py "$RUNNER_TEMP/candidates.json"
       - name: Discover ALL 11 Zhejiang city government policies and official civil-service recruitment
-        # Thirteen bounded public index queries per hour: 11 city portals plus 2 provincial sources.
+        # Daily only, at 20:30 Asia/Shanghai; no push or manual-triggered government crawl.
         # A government-domain search hit is NOT proof of an open application or confirmed benefit.
         if: ${{ github.event_name == 'schedule' && github.event.schedule == '30 12 * * *' }}
         run: python3 scripts/collect_zhejiang_policy.py "$RUNNER_TEMP/candidates.json"

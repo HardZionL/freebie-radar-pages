@@ -6,6 +6,9 @@
   "quickReviewCap": 18,
   "policyPriority": true,
   "publicUnreviewed": false,
-  "officialEvidenceRequired": true,
-  "restoreCommunityResourcesRecoveryView": true
+  "officialEvidenceRequired": false,
+  "restoreCommunityResourcesRecoveryView": true,
+  "officialEvidenceRequiredFor": "government and first-party sources; community leads require AI screening and explicit unverified conditions",
+  "governmentDailyBeijing": "20:30",
+  "recoveryVersion": 1
 }
