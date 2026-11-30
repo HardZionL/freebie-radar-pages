@@ -1,8 +1,10 @@
 {
-  "date": "2026-11-30",
-  "scope": "All eleven municipal official portals and civil-service/public benefits",
-  "purpose": "One-time real 13-query collection and bounded 12-item MiMo screening",
-  "noPush": true,
-  "noPersonalData": true,
-  "paidX": false
+  "createdAt": "2026-11-30",
+  "attempt": 2,
+  "purpose": "Bing government-index shorter query production validation, source-only mode; no extra MiMo charge",
+  "cities": 11,
+  "publicQueries": 13,
+  "exposure": "search metadata only; strict gov URL whitelist",
+  "paidX": false,
+  "noPush": true
 }

@@ -45,14 +45,17 @@ REJECT=re.compile(
     r"笔试成绩|面试成绩|资格复审名单|评审结果公示|应聘人员名单",re.I)
 NON_CIVIL=re.compile(r"事业单位公开招聘|事业编招聘|编外招聘|劳务派遣|"
                      r"合同制招聘|派遣人员|招聘辅警|招聘专职消防员",re.I)
+# Broad single-word search, STRICT official-domain and title classification.
+# Bing interprets long whitespace-separated queries as AND terms and otherwise
+# hides legitimate subsidy / recruitment notices from public RSS altogether.
 TOPIC_QUERIES=(
-    "社会工作师 社工证 职业技能 职业资格 奖励 补贴 津贴",
-    "高校毕业生 大学生 就业创业 人才引进 租房补贴 创业补贴",
-    "2027 考试录用公务员 参公 选调生 聘任制公务员 招录",
+    "补贴",
+    "人才",
+    "公务员",
 )
 PROVINCE_QUERIES=(
-    ("gwy.zjks.gov.cn","浙江 2027 公务员 考试录用 招考公告"),
-    ("zj.gov.cn","浙江 技能提升 高校毕业生 就业创业 补贴 2026"),
+    ("gwy.zjks.gov.cn","公务员"),
+    ("zj.gov.cn","补贴"),
 )
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
@@ -146,8 +149,9 @@ def fetch_index(query,opener=None):
         return data.decode("utf-8",errors="replace")
 
 def searches(now,root=ROOT):
-    # Scan ALL 11 city portals each hour, rotate across three broad subjects
-    # every hour (each city's three themes checked within 3 hours).
+    # Scan all 11 city official portals every hour with one short query.
+    # Across three hours cover subsidies, talent and public-service recruitment.
+    # Detailed topic relevance is determined AFTER official-domain validation.
     topic=TOPIC_QUERIES[now.hour%len(TOPIC_QUERIES)]
     out=[(c["name"],c["officialDomain"],f"site:{c['officialDomain']} {topic}")
          for c in city_sources(root)]
