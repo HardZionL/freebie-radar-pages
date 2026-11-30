@@ -1,5 +1,5 @@
 """Incremental review; only allowlisted, sanitized fields cross the publishing boundary."""
-import argparse, datetime as dt, hashlib, json, math, os, re, sys, unicodedata
+import argparse, datetime as dt, hashlib, json, math, os, re, sys, unicodedata, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qs
@@ -393,6 +393,10 @@ def load_city_directory(root):
 # The repo is public, but this allowlisted public-title backlog is intentionally
 # excluded from GitHub Pages. No PII, login state, cookies or full page bodies.
 MAX_PENDING=1800
+QUICK_REVIEW_CAP=60
+FULL_REVIEW_CAP=120
+AI_WORKERS=6
+AI_BATCH_SIZE=4
 def pending_record(c,now,prior=None):
     return {'source_id':c['source'],'title':c['title'],'url':c['url'],
             'summary':c['summary'],'published_at':c['published'],
@@ -444,11 +448,35 @@ def fair_order(candidates,cap):
             if g and len(result)<cap:result.append(g.pop(0))
     return result
 
-def review_batches(rows,size=4):
+def review_batches(rows,size=AI_BATCH_SIZE):
     # Never mix policy and commercial items in one prompt.
     groups=[[x for x in rows if x['source']=='zj-policy-index'],
             [x for x in rows if x['source']!='zj-policy-index']]
     return [g[i:i+size] for g in groups for i in range(0,len(g),size)]
+
+def review_limit(quick=False,budgeted=False,bootstrap=False,retail=False,coupon_boost=False):
+    # Bootstrap is also bounded; a full regular run must never be smaller.
+    return FULL_REVIEW_CAP if bootstrap or retail or coupon_boost or not (quick and budgeted) else QUICK_REVIEW_CAP
+
+def run_review_batches(rows,key,model):
+    """Finish policy requests first, then commercial batches; maximum six calls in flight.
+    A failed request yields its exception, not a fabricated rejection.
+    """
+    groups=(
+        [x for x in rows if x['source']=='zj-policy-index'],
+        [x for x in rows if x['source']!='zj-policy-index'],
+    )
+    with ThreadPoolExecutor(max_workers=AI_WORKERS) as pool:
+        for group in groups:
+            futures={pool.submit(review_with_retry,batch,key,model):batch for batch in review_batches(group)}
+            for future in as_completed(futures):
+                batch=futures[future]
+                try:
+                    verdicts=future.result()
+                except Exception as exc:
+                    yield batch,None,exc
+                else:
+                    yield batch,verdicts,None
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('raw',type=Path);ap.add_argument('--daily',action='store_true');ap.add_argument('--bootstrap',action='store_true');ap.add_argument('--retail',action='store_true');ap.add_argument('--leads-only',action='store_true');ap.add_argument('--coupon-boost',action='store_true');ap.add_argument('--budgeted',action='store_true');ap.add_argument('--quick',action='store_true');ap.add_argument('--root',type=Path,default=ROOT);args=ap.parse_args()
@@ -532,12 +560,15 @@ def main():
         if c and (c['fingerprint'] not in seen or (args.coupon_boost and c['offerType']!='product')):
             candidates[c['id']]=c
             eligible_by_source[c['source']]=eligible_by_source.get(c['source'],0)+1
-    # Absolute cost guard: at most 18 quick / 36 full / 72 bootstrap decisions.
-    review_cap=72 if args.bootstrap else 36 if args.retail or args.coupon_boost else 18 if args.budgeted and args.quick else 36
+    # Fixed ceiling: 60 quick / 120 full, including manual or bootstrap runs.
+    review_cap=review_limit(args.quick,args.budgeted,args.bootstrap,args.retail,args.coupon_boost)
+    started=time.monotonic()
+    print('REVIEW_CONFIG '+json.dumps(dict(cap=review_cap,workers=AI_WORKERS,batchSize=AI_BATCH_SIZE,queue=len(unreviewed))),flush=True)
     entries={digest_key(r['url']):r for r in unreviewed}
     ready={k:v for k,v in candidates.items() if community_source_allowed(v['source']) or not date(entries[k].get('verify_after')) or date(entries[k]['verify_after'])<=now}
     selected=fair_order(ready,review_cap)
     evidence=verify_batch(selected)
+    evidence_seconds=time.monotonic()-started
     evidence_by_id={}
     reviewable=[]
     for x,proof in zip(selected,evidence):
@@ -572,58 +603,60 @@ def main():
     print('Shopping shortlist: '+str(sum(x['hint']=='shopping' for x in pending))+'/'+str(len(pending)),flush=True)
     print('SMZDM: eligible='+str(eligible_by_source.get('rss-smzdm',0))+', shortlisted='+str(shortlisted_by_source.get('rss-smzdm',0)),flush=True)
     done=errors=0
-    # Three parallel requests of up to four same-class candidates; format retry bounded.
-    batches=review_batches(pending)
     decisions_by_source={}
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        futures={pool.submit(review_with_retry,batch,key,model):batch for batch in batches}
-        for future in as_completed(futures):
-            batch=futures[future]
-            try:
-                verdicts=future.result()
-            except Exception as e:
-                errors+=1
-                print('Review batch failed after at most one format retry:',type(e).__name__,file=sys.stderr)
-                continue
-            for j,x in enumerate(batch):
-                keep,q,b,reason=verdicts[j];done+=1;seen[x['fingerprint']]=iso(now)
-                stats=decisions_by_source.setdefault(x['source'],{'reviewed':0,'accepted':0,'rejected':0});stats['reviewed']+=1
-                if keep and q>=(4 if x.get('foodDeal') else 3):
-                    stats['accepted']+=1
-                    t={k:x[k] for k in ('id','source','title','url','published','expires','price')}
-                    t.update(bucket=b,quality=q,reason=REASONS[reason],offerType=x['offerType'],reviewStatus='ai-screened',firstSeen=rows.get(x['id'],{}).get('firstSeen',iso(now)))
-                    if x.get('foodDeal'):
-                        t.update(bucket='shopping',foodDeal=x['foodDeal'])
-                    proof=evidence_by_id[x['id']]
-                    if proof.get('url'):
-                        t.update(officialEvidence=proof['url'],evidenceStatus=proof['status'],verifiedAt=iso(now))
-                    else:
-                        t=label_reviewed(t)
-                    if x['source']=='zj-policy-index':
-                        # AI decides relevance only, never identity, registration
-                        # status, monetary amounts or personal eligibility.
-                        city=x.get('policyCity','省级')
-                        hire=x.get('policyType')=='公务员招录'
-                        t.update(reviewStatus='policy-news-screened',bucket='other',
-                                 quality=0,kind='recruitment' if hire else 'policy',
-                                 policyType=x.get('policyType','政策动态'),policyCity=city,
-                                 categoryType='recruitment' if hire else 'subsidy',
-                                 reason=('政府官方域名招录线索；公务员/参公身份、报名状态和待遇请核对职位表。'
-                                         if hire else
-                                         '政府官方域名政策线索；补贴金额、资格、地点和办理期限均尚未核实。'),
-                                 region='浙江省' if city=='省级' else '浙江省·'+city+'市',
-                                 locality='省级' if city=='省级' else city+'市',
-                                 amount='未核实，以政府官方原文为准',
-                                 audience='以具体政策或招录职位的人员条件为准',
-                                 conditions=('仅收录明确提及公务员/参公或等同待遇的招录线索；逐职位核对，不代表合同制享公务员待遇。'
-                                             if hire else '证书类型、参保、学历、地区和申领窗口须向主管部门核实。'),
-                                 application='通过政府官方办事平台或招录系统核对；索引线索不代表正在受理',
-                                 sourceKind='政府原文已访问核对（非实时政务接口）',
-                                 status='AI 已初筛相关性 · 资格及有效期未核',
-                                 recruitmentType='公务员/参公岗位性质待职位表核实' if hire else '')
-                    rows[x['id']]=t
+    ai_started=time.monotonic()
+    batches=review_batches(pending)
+    for batch,verdicts,error in run_review_batches(pending,key,model):
+        if error is not None:
+            errors+=1
+            print('Review batch failed; candidates retained:',type(error).__name__,file=sys.stderr)
+            continue
+        for j,x in enumerate(batch):
+            keep,q,b,reason=verdicts[j];done+=1;seen[x['fingerprint']]=iso(now)
+            stats=decisions_by_source.setdefault(x['source'],{'reviewed':0,'accepted':0,'rejected':0});stats['reviewed']+=1
+            if keep and q>=(4 if x.get('foodDeal') else 3):
+                stats['accepted']+=1
+                t={k:x[k] for k in ('id','source','title','url','published','expires','price')}
+                t.update(bucket=b,quality=q,reason=REASONS[reason],offerType=x['offerType'],reviewStatus='ai-screened',firstSeen=rows.get(x['id'],{}).get('firstSeen',iso(now)))
+                if x.get('foodDeal'):
+                    t.update(bucket='shopping',foodDeal=x['foodDeal'])
+                proof=evidence_by_id[x['id']]
+                if proof.get('url'):
+                    t.update(officialEvidence=proof['url'],evidenceStatus=proof['status'],verifiedAt=iso(now))
                 else:
-                    stats['rejected']+=1;rows.pop(x['id'],None)
+                    t=label_reviewed(t)
+                if x['source']=='zj-policy-index':
+                    # AI decides relevance only, never identity, registration
+                    # status, monetary amounts or personal eligibility.
+                    city=x.get('policyCity','省级')
+                    hire=x.get('policyType')=='公务员招录'
+                    t.update(reviewStatus='policy-news-screened',bucket='other',
+                             quality=0,kind='recruitment' if hire else 'policy',
+                             policyType=x.get('policyType','政策动态'),policyCity=city,
+                             categoryType='recruitment' if hire else 'subsidy',
+                             reason=('政府官方域名招录线索；公务员/参公身份、报名状态和待遇请核对职位表。'
+                                     if hire else
+                                     '政府官方域名政策线索；补贴金额、资格、地点和办理期限均尚未核实。'),
+                             region='浙江省' if city=='省级' else '浙江省·'+city+'市',
+                             locality='省级' if city=='省级' else city+'市',
+                             amount='未核实，以政府官方原文为准',
+                             audience='以具体政策或招录职位的人员条件为准',
+                             conditions=('仅收录明确提及公务员/参公或等同待遇的招录线索；逐职位核对，不代表合同制享公务员待遇。'
+                                         if hire else '证书类型、参保、学历、地区和申领窗口须向主管部门核实。'),
+                             application='通过政府官方办事平台或招录系统核对；索引线索不代表正在受理',
+                             sourceKind='政府原文已访问核对（非实时政务接口）',
+                             status='AI 已初筛相关性 · 资格及有效期未核',
+                             recruitmentType='公务员/参公岗位性质待职位表核实' if hire else '')
+                rows[x['id']]=t
+            else:
+                stats['rejected']+=1;rows.pop(x['id'],None)
+    ai_seconds=time.monotonic()-ai_started
+    print('REVIEW_METRICS '+json.dumps(dict(cap=review_cap,workers=AI_WORKERS,batchSize=AI_BATCH_SIZE,
+        selected=len(selected),shortlisted=len(pending),reviewed=done,batches=len(batches),failedBatches=errors,
+        accepted=sum(s['accepted'] for s in decisions_by_source.values()),
+        rejected=sum(s['rejected'] for s in decisions_by_source.values()),
+        evidenceSeconds=round(evidence_seconds,2),aiSeconds=round(ai_seconds,2),
+        elapsedSeconds=round(time.monotonic()-started,2))),flush=True)
     handled={x['id'] for x in pending if x['fingerprint'] in seen}
     unreviewed=[r for r in unreviewed if digest_key(r['url']) not in handled]
     save(pending_path,unreviewed)

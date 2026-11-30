@@ -34,7 +34,7 @@ on:
   workflow_dispatch:
     inputs:
       bootstrap:
-        description: One-time broader source scan and up to 72 AI decisions
+        description: One-time broader source scan and up to 120 AI decisions
         type: boolean
         default: false
       daily:
@@ -140,7 +140,7 @@ jobs:
           if [[ "$QUICK_REVIEW" == "true" ]]; then args+=(--quick); fi
           set -o pipefail
           python3 scripts/review.py "$RUNNER_TEMP/candidates.json" "${args[@]}" | tee "$RUNNER_TEMP/review-health.log"
-          { echo '### Source health (current run; not published on Pages)'; echo '```'; grep -E '^(SOURCE_HEALTH|EVIDENCE_HEALTH|Official evidence outcomes:|Persistent safe candidate queue:)' "$RUNNER_TEMP/review-health.log" || true; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo '### Source health (current run; not published on Pages)'; echo '```'; grep -E '^(REVIEW_CONFIG|REVIEW_METRICS|SOURCE_HEALTH|EVIDENCE_HEALTH|Official evidence outcomes:|Persistent safe candidate queue:)' "$RUNNER_TEMP/review-health.log" || true; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Upload only sanitized state and public snapshot
         uses: actions/upload-artifact@v4
         with:
