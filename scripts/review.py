@@ -72,6 +72,10 @@ def safe_url(s,source):
             if p.scheme!='https' or h not in ('producthunt.com','www.producthunt.com') or not re.fullmatch(r'/posts/[a-z0-9][a-z0-9-]{1,120}/?',p.path):
                 return None
             return 'https://www.producthunt.com'+p.path.rstrip('/')
+        # One known official article has a 32-character opaque CMS page ID.
+        # This is NOT a token; allow only the exact editor-verified URL.
+        if source=='zj-recruit-province' and s==POLICY_REF_URLS.get(source):
+            return s
         if not any(h==x or h.endswith('.'+x) for x in HOSTS.get(source,())): return None
         if h in ('go.smzdm.com','link.ithome.com') or not p.path or p.path=='/' or len(p.path)>600 or SECRET.search(p.path): return None
         if any(c in p.path for c in ('\\','\r','\n','\x00')): return None

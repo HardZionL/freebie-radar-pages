@@ -110,7 +110,7 @@ def parse_index(xml,now,city=None,expected_domain=None,root=ROOT):
         desc=" ".join(html_lib.unescape(desc).split())[:320]
         kind=classify_policy(title,desc)
         if not url or not title or not kind or url in seen:continue
-        years=[int(n) for n in re.findall(r"\b20(?:1\d|2\d|3\d)\b",title)]
+        years=[int(n) for n in re.findall(r"(?<!\d)20(?:1\d|2\d|3\d)(?!\d)",title)]
         if years and max(years)<now.year-1:continue
         indexed=item.findtext("pubDate","")
         try:
