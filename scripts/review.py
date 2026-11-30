@@ -26,6 +26,7 @@ HOSTS={'linuxdo-welfare':('linux.do',),'v2ex-free':('v2ex.com',),'v2ex-deals':('
 'zj-recruit-province':('hhtz.gov.cn',),'zj-recruit-wenzhou':('wzdj.gov.cn',),
 'zj-recruit-huzhou':('huzhou.gov.cn',)}
 HOSTS.update({'rss-deepflood':('deepflood.com',),'rss-nodeloc':('nodeloc.com',),'rss-lowendtalk':('lowendtalk.com',),'rss-lowendspirit':('lowendspirit.com',),'rss-vpsgo':('vpsgo.com',),'rss-vpsjxw':('vpsjxw.com',),'rss-laozuo':('laozuo.org',),'rss-veidc':('veidc.com',),'rss-vpser':('vpser.net',),'rss-banwagong':('banwagong.net',),'steam-free':('steampowered.com',),'gog-free':('gog.com',),'cheapshark-free':('steampowered.com',),'rss-indiegamebundles':('indiegamebundles.com',),'rss-freesteamkeys':('freesteamkeys.com',),'rss-ggdeals':('gg.deals',),'rss-keylol':('keylol.com',),'rss-tickcoupon':('tickcoupon.com',),'rss-ghxi':('ghxi.com',),'rss-yxssp':('yxssp.com',),'rss-reddit-freegames':('reddit.com',),'rss-reddit-freebies':('reddit.com',),'rss-reddit-efreebies':('reddit.com',),'rss-reddit-apphookup':('reddit.com',),'rss-reddit-freeebooks':('reddit.com',),'rss-reddit-freegamesonsteam':('reddit.com',)})
+HOSTS.update({'github-official':('github.blog',),'cloudflare-official':('cloudflare.com',),'azure-official':('microsoft.com',)})
 BUCKETS={'ai':'AI 与开发者','shopping':'电商优惠','media':'影音会员','other':'其他福利'}
 QUOTAS={'ai':4,'shopping':3,'media':3,'other':2}
 REASONS={'free':'有明确免费领取或使用信息','discount':'有明确优惠信息，实际价格及领取资格需核实','membership':'会员活动，资格和续费条件需核实','developer':'有明确开发者福利信息'}
@@ -398,7 +399,11 @@ def main():
     official=official[:4]
     policy_benefits=load_policy_references(args.root,now)
     policy_sources=load_city_directory(args.root)
-    rows={x['id']:x for x in old['items'] if active(x,now)}
+    # Re-audit legacy community resources without issuer evidence; do not relabel them as verified.
+    legacy=[x for x in old['items'] if active(x,now) and not x.get('officialEvidence')]
+    rows={x['id']:x for x in old['items'] if active(x,now) and x.get('officialEvidence')}
+    legacy_candidates=[dict(source_id=x['source'],url=x['url'],title=x['title'],summary='',published_at=x.get('published'),expires_at=x.get('expires'),category=x.get('bucket'),price=x.get('price')) for x in legacy]
+    print('Legacy resources requiring issuer revalidation: '+str(len(legacy_candidates)),flush=True)
     # Policy announcements have a longer, separate public archive from
     # seven-day shopping. Do not treat them as ongoing open registrations.
     for x in old.get('policyNews',[]):
@@ -422,7 +427,7 @@ def main():
             x['firstSeen']=leads.get(x['id'],{}).get('firstSeen',x['firstSeen'])
             if (date(x['firstSeen']) or now)>=now-dt.timedelta(days=7):leads[x['id']]=x
     pending_path=args.root/'state/pending.json'
-    unreviewed=build_pending(load(pending_path,[]),raw.get('items',[]),seen,rows,now)
+    unreviewed=build_pending(load(pending_path,[]),legacy_candidates+raw.get('items',[]),seen,rows,now)
     if args.leads_only:
         # Rebuild source-only leads without invoking the paid AI API or
         # changing reviewed daily picks and previous AI statistics.
@@ -431,6 +436,8 @@ def main():
                                     x['published'] or x['firstSeen']),reverse=True)
         previous=dict(old)
         # Do not publish any candidate before an AI review.
+        previous['items']=[x for x in previous.get('items',[]) if x.get('officialEvidence')]
+        previous['daily']=[dict(d,items=[x for x in d.get('items',[]) if x.get('officialEvidence')]) for d in previous.get('daily',[])]
         previous['shoppingLeads']=[]
         previous['officialBenefits']=official
         previous['policyBenefits']=policy_benefits
@@ -465,11 +472,17 @@ def main():
         entry['verify_status']=proof['status']
         if proof.get('url'):
             evidence_by_id[x['id']]=proof
-            verified.append(dict(x,summary=(x['summary']+' | 官方依据: '+proof['url'])[:900]))
+            verified.append(dict(x,summary=clean(x['summary']+' | 官方依据: '+proof['url']+' | 官方公开页面节选: '+proof.get('excerpt',''),1600)))
             entry['verify_after']=None
         else:
             entry['verify_after']=iso(now+dt.timedelta(hours=2 if 'unreachable' in proof['status'] else 8))
     pending=verified[:review_cap]
+    # Preserve aggregate evidence counters by source in Actions, not on Pages.
+    for sid in sorted({x['source'] for x in selected}):
+        counts={}
+        for x,p in zip(selected,evidence):
+            if x['source']==sid:counts[p['status']]=counts.get(p['status'],0)+1
+        print('EVIDENCE_HEALTH '+json.dumps({'source':sid,**counts},ensure_ascii=False),flush=True)
     print('Official evidence outcomes: '+json.dumps({s:sum(p['status']==s for p in evidence) for s in set(p['status'] for p in evidence)},ensure_ascii=False),flush=True)
     print("Zhejiang official policy/recruitment PRIORITY: eligible="+str(
         sum(x['source']=='zj-policy-index' for x in candidates.values()))+
@@ -522,7 +535,7 @@ def main():
                                  conditions=('仅收录明确提及公务员/参公或等同待遇的招录线索；逐职位核对，不代表合同制享公务员待遇。'
                                              if hire else '证书类型、参保、学历、地区和申领窗口须向主管部门核实。'),
                                  application='通过政府官方办事平台或招录系统核对；索引线索不代表正在受理',
-                                 sourceKind='政府公开网页搜索索引（非实时政务接口）',
+                                 sourceKind='政府原文已访问核对（非实时政务接口）',
                                  status='AI 已初筛相关性 · 资格及有效期未核',
                                  recruitmentType='公务员/参公岗位性质待职位表核实' if hire else '')
                     rows[x['id']]=t
@@ -548,7 +561,7 @@ def main():
     items=sorted(
         (x for x in rows.values() if x.get('source')!='zj-policy-index'),
         key=lambda x:(x.get('published') or x['firstSeen'],x['quality']),reverse=True)[:900]
-    archive=[a for a in old.get('daily',[]) if a['date']>= (now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()]
+    archive=[dict(a,items=[x for x in a.get('items',[]) if x.get('officialEvidence')]) for a in old.get('daily',[]) if a['date']>= (now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()]
     # An explicit daily/initial run refreshes today's snapshot, including the
     # earlier accepted picks; the routine two-hour runs do not rewrite it.
     if args.daily or args.bootstrap or args.retail or args.coupon_boost:
