@@ -17,7 +17,7 @@ HOSTS={'linuxdo-welfare':('linux.do',),'v2ex-free':('v2ex.com',),'v2ex-deals':('
 'aws-official-ai':('aws.amazon.com',),'aws-quick-official':('docs.aws.amazon.com',),
 'hn-offers':('news.ycombinator.com',),'producthunt-deals':('producthunt.com',),
 'xhs-public-index':('xiaohongshu.com',),'xhs-curated':('xiaohongshu.com',),'xhs-community':('xiaohongshu.com',),
-'zj-policy-index':('zj.gov.cn','hangzhou.gov.cn','ningbo.gov.cn','wenzhou.gov.cn',
+'zj-policy-index':('yw.gov.cn','zj.gov.cn','hangzhou.gov.cn','ningbo.gov.cn','wenzhou.gov.cn',
 'jiaxing.gov.cn','huzhou.gov.cn','sx.gov.cn','jinhua.gov.cn','quzhou.gov.cn',
 'zhoushan.gov.cn','zjtz.gov.cn','lishui.gov.cn','gwy.zjks.gov.cn','wzdj.gov.cn'),
 'zj-policy-national':('zhejiang.chinatax.gov.cn',),

@@ -24,7 +24,7 @@ MAX_BYTES=350_000
 MAX_PER_RUN=36
 MAX_PER_CITY=3
 EXTRA_ROOTS=("zj.gov.cn","zhejiang.chinatax.gov.cn",
-             "zyshgzb.gov.cn","gwy.zjks.gov.cn","wzdj.gov.cn")
+             "zyshgzb.gov.cn","gwy.zjks.gov.cn","wzdj.gov.cn","yw.gov.cn")
 POLICY_SIGNAL=re.compile(
     r"(?:社会工作师|助理社会工作师|社工证|高级社会工作师|职业资格|职业技能|技能提升|"
     r"技能培训|职称|人才引进|硕士|博士|高校毕业生|应届毕业生|大学生|青年人才|"
