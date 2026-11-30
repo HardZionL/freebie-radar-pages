@@ -30,11 +30,15 @@ QUERIES=(
   'site:xiaohongshu.com/discovery/item 淘宝 京东 优惠券',
   'site:xiaohongshu.com 会员折扣 学生优惠',
   'site:xiaohongshu.com 话费 生活缴费 红包',
+  'site:xiaohongshu.com 奶茶 咖啡 免单 免费喝 1元喝',
+  'site:xiaohongshu.com 瑞幸 库迪 沪上阿姨 霸王茶姬 买一送一',
+  'site:xiaohongshu.com 古茗 茶百道 蜜雪冰城 喜茶 免费兑换',
+  'site:xiaohongshu.com 麦当劳 肯德基 塔斯汀 汉堡王 免单 无门槛',
 )
 NOTE_RE=re.compile(r'^/(?:explore|discovery/item)/([0-9a-f]{16,32})/?$',re.I)
 OFFER_RE=re.compile(
     r'红包|优惠券|无门槛|通用券|抵扣券|代金券|折扣券|满\s*\d+\s*(?:减|-|—)\s*\d+|'
-    r'外卖|闪购|立减|免费试用|免费额度|限免|省钱|福利|买一送一|会员折扣',re.I)
+    r'外卖|闪购|立减|免费试用|免费额度|限免|省钱|福利|买一送一|会员折扣|免单|免费喝|免费兑换|买一赠一|(?:0\.01|0\.1|1|2\.9|3\.9|4\.9)元(?:喝|吃|兑)',re.I)
 RISK_RE=re.compile(
     r'账号出售|租号|代充|拼车|合租|私信|加群|扫码|抽奖|返佣|刷单|兼职|'
     r'薅羊毛群|邀请码交易|破解|盗版',re.I)

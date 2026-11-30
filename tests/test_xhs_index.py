@@ -39,7 +39,7 @@ class PublicXhsIndex(unittest.TestCase):
     def test_rejects_html_challenges_and_unapproved_query(self):
         with self.assertRaises(ValueError):parse_feed('<html><body>captcha</body></html>')
         with self.assertRaises(ValueError):public_bing_rss('user controlled query')
-        self.assertEqual(len(QUERIES),8)
+        self.assertEqual(len(QUERIES),12)
     def test_admin_curated_links_are_screened_and_time_bounded(self):
         import datetime as dt
         note='681a0a8b000000002102f720'

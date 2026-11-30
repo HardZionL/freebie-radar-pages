@@ -10,5 +10,7 @@
   "restoreCommunityResourcesRecoveryView": true,
   "officialEvidenceRequiredFor": "government and first-party sources; community leads require AI screening and explicit unverified conditions",
   "governmentDailyBeijing": "20:30",
-  "recoveryVersion": 1
+  "recoveryVersion": 1,
+  "foodOffersVersion": 1,
+  "foodCriteria": "free, BOGO, exceptional low price, no-minimum 5+ yuan or >=50% explicit discount; AI review >=4; no routine coupon, lottery or paid membership"
 }

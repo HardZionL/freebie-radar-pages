@@ -18,7 +18,7 @@ ISSUERS=('openrouter.ai','steampowered.com','epicgames.com','gog.com',
          'ele.me','iqiyi.com','v.qq.com','youku.com','bilibili.com',
          'music.163.com','qqmusic.qq.com','apple.com','adobe.com',
          'jetbrains.com','digitalocean.com','vultr.com','linode.com',
-         'hetzner.com','oracle.com','cloudflare.com')
+         'hetzner.com','oracle.com','cloudflare.com','lkcoffee.com','mcdonalds.com.cn','kfc.com.cn','starbucks.com.cn')
 DIRECT={'openrouter-free','steam-free','epic-free','gog-free','aws-official-ai','github-official','cloudflare-official','azure-official'}
 OFFER=re.compile(r'免费|限免|优惠|折扣|红包|补贴|试用|赠送|学生|领取|free|trial|discount|coupon|credit|giveaway|promotion|100%\s*off',re.I)
 STOP=re.compile(r'^(?:free|trial|discount|coupon|offer|giveaway|promotion|official|steam|epic|openrouter|aws|new|the|and|for|with|game|games)$',re.I)
@@ -86,7 +86,7 @@ ALIASES=(('京东','jd.com'),('淘宝','taobao.com'),('天猫','tmall.com'),('�
  ('AWS','aws.amazon.com'),('GitHub','github.blog'),('Cloudflare','cloudflare.com'),
  ('Azure','microsoft.com'),('阿里云','aliyun.com'),('腾讯云','cloud.tencent.com'),
  ('火山引擎','volcengine.com'),('DeepSeek','deepseek.com'),('Claude','anthropic.com'),
- ('OpenAI','openai.com'),('JetBrains','jetbrains.com'))
+ ('OpenAI','openai.com'),('JetBrains','jetbrains.com'),('瑞幸','lkcoffee.com'),('麦当劳','mcdonalds.com.cn'),('肯德基','kfc.com.cn'),('星巴克','starbucks.com.cn'))
 @lru_cache(maxsize=100)
 def search_issuer(title):
     for alias,domain in ALIASES:
@@ -127,7 +127,7 @@ def verify_offer(row,reader=read_page,searcher=search_issuer):
         if v and v not in targets:targets.append(v)
     # Community source URL is validated by review.safe_url before this call.
     source_failed=False
-    if not targets:
+    if not targets and not row['source'].startswith('xhs-'):
         try:
             source_page=reader(row['url'])
             for link in source_page.links:
