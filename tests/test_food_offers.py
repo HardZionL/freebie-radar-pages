@@ -2,7 +2,7 @@ import datetime as dt,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from food_offers import high_value,BRANDS
-from collect_food_offers import canonical,verify,expired_title
+from collect_food_offers import canonical,verify,expired_title,discovery_queries
 from review import candidate,fair_order,UTC
 class FoodOffers(unittest.TestCase):
     def test_high_value_only(self):
@@ -21,6 +21,22 @@ class FoodOffers(unittest.TestCase):
         self.assertIsNotNone(verify(r,now,lambda _: '<meta property="article:published_time" content="2026-11-30"><p>沪上阿姨活动，1元喝。</p>'))
         self.assertIsNone(verify(r,now,lambda _: '<meta property="article:published_time" content="2025-11-30"><p>沪上阿姨活动。</p>'))
         self.assertTrue(expired_title('11月25日-29日奶茶免费喝',now))
+    def test_core_every_round_and_summary_evidence(self):
+        for h in range(24):
+            for m in (0,30):
+                queries=discovery_queries(dt.datetime(2026,11,30,h,m,tzinfo=UTC))
+                self.assertEqual(sum(k=='core' for k,_ in queries),3)
+                self.assertTrue(any('瑞幸' in q for _,q in queries))
+                self.assertTrue(any('沪上阿姨' in q for _,q in queries))
+        now=dt.datetime(2026,11,30,8,tzinfo=UTC)
+        url='https://feng.ifeng.com/c/8yTHT989sEh'
+        article='<meta property="article:published_time" content="2026-11-30"><p>瑞幸抽奖免单。</p><p>沪上阿姨限时活动1元喝奶茶。</p>'
+        row=verify(('奶茶优惠活动汇总',url,''),now,lambda _:article)
+        self.assertIsNotNone(row)
+        self.assertIn('沪上阿姨',row['title'])
+        self.assertIsNone(verify(('瑞幸免单活动',url,''),now,lambda _: '<meta property="article:published_time" content="2026-11-30"><p>瑞幸抽奖有机会免费喝咖啡。</p>'))
+        self.assertEqual(high_value('沪上阿姨新品活动','沪上阿姨限时1元喝奶茶'), 'low_price')
+        self.assertIsNone(high_value('瑞幸普通8折券','瑞幸抽奖有机会免费喝咖啡'))
     def test_review_gate(self):
         now=dt.datetime(2026,11,30,8,tzinfo=UTC)
         row=dict(source_id='food-local-news',url='https://hz.bendibao.com/youhui/20261130/123456.shtm',title='沪上阿姨1元喝新品奶茶',summary='公开活动',category='goods',published_at=now.isoformat())

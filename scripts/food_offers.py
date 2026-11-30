@@ -3,7 +3,7 @@ import re, unicodedata
 
 BRAND_GROUPS=(
  ('瑞幸','库迪','幸运咖','挪瓦咖啡','Manner','M Stand','Tims','星巴克','肯悦咖啡','皮爷咖啡'),
- ('蜜雪冰城','沪上阿姨','茶百道','古茗','霸王茶姬','喜茶','奈雪','茶颜悦色'),
+ ('蜜雪冰城','沪上阿姨','茶百道','古茗','霸王茶姬','喜茶','奈雪','茶颜悦色','爷爷不泡茶','茉莉奶白'),
  ('CoCo都可','一点点','1点点','益禾堂','书亦烧仙草','甜啦啦','乐乐茶','茉莉奶白'),
  ('7分甜','七分甜','柠季','LINLEE','丘大叔','茉酸奶','阿嬷手作','一只酸奶牛','一鸣真鲜奶吧','新时沏','悸动烧仙草'),
  ('麦当劳','肯德基','汉堡王','塔斯汀','华莱士','德克士','赛百味','必胜客','达美乐'),
@@ -21,7 +21,7 @@ NO_MIN=re.compile(r'(?:(\d+(?:\.\d+)?)\s*元\s*无门槛|无门槛\s*(?:立减|�
 HALF=re.compile(r'满\s*(\d+(?:\.\d+)?)\s*(?:减|立减|-)\s*(\d+(?:\.\d+)?)')
 LOWEST=re.compile(r'起(?:售|步)?|低至|最低|至低|最高')
 PREMIUM=re.compile(r'星巴克|M Stand|Manner|Tims|皮爷咖啡|喜茶|奈雪|霸王茶姬|茉酸奶|阿嬷手作',re.I)
-FOOD_SOURCES=('food-local-news','food-deals-index','food-media-index','food-official')
+FOOD_SOURCES=('food-local-news','food-deals-index','food-media-index','food-wechat-public','food-official')
 
 def normalize(value):
     return unicodedata.normalize('NFKC',str(value or ''))
@@ -31,11 +31,11 @@ def is_food(title):
     # Do not reclassify generic grocery or unrelated technology posts.
     return bool(BRAND_RE.search(t) or re.search(r'奶茶|茶饮|咖啡|饮品|餐饮券|炸鸡|汉堡|冰淇淋',t)) and not re.search(r'咖啡机|咖啡豆|速溶|挂耳|奶茶粉|杯子|吸管|财报|股价|加盟|招聘',t)
 
-def high_value(title,summary=''):
+def _high_value_text(title):
     """Return a rule class or None. Price thresholds are editorial, not claims."""
     t=normalize(title)
     if not is_food(t):return None
-    if RISK.search(t):return None
+    if RISK.search(t) or re.search(r'有机会|机会获得|奖品|付费开卡|储值|积分兑换|积分换购|免单概率|不保证|可能获得',t):return None
     # Deterministic offers only. No "up to", lottery, or random awards.
     if FREE.search(t):return 'free'
     if BOGO.search(t) and not re.search(r'两杯(?:只需|仅需|到手)',t):return 'bogo'
@@ -54,6 +54,19 @@ def high_value(title,summary=''):
         if re.search(r'券后|到手|秒杀|特价|仅需|只需|实付',before) or (PROMO.search(t) or value<=1) and re.search(r'喝|吃|购|兑|抢|一杯|一份|饮品|咖啡|奶茶',m.group(0)+after):
             if value<=5:return 'low_price'
             if value<=9.9 and PREMIUM.search(t) and PROMO.search(t):return 'premium_low_price'
+    return None
+
+def high_value(title,summary=''):
+    # Treat title and bounded evidence as separate claims. Do not join unrelated
+    # amounts and brands, or turn lotteries into guaranteed offers.
+    if not is_food(title) or RISK.search(normalize(title)) or re.search(r'有机会|奖品|付费开卡|储值|积分兑换|积分换购',normalize(title)):
+        return None
+    direct=_high_value_text(title)
+    if direct:return direct
+    for clause in re.split(r'[\n。；;！？]',normalize(summary)):
+        if not clause or len(clause)>350:continue
+        value=_high_value_text(clause)
+        if value:return value
     return None
 
 def is_food_source(source):

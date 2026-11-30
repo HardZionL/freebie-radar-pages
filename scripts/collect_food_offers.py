@@ -1,22 +1,24 @@
 """Discover time-sensitive dining deals via bounded public indexes and local-news listings."""
-import datetime as dt, json, re, sys, html
+import datetime as dt, json, re, sys, html, base64
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit,urlunsplit,urljoin,urlencode
+from urllib.parse import urlsplit,urlunsplit,urljoin,urlencode,parse_qs
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
-from food_offers import BRAND_GROUPS, BRAND_RE, high_value, is_food, normalize
+from food_offers import BRAND_GROUPS, BRAND_RE, high_value, is_food, normalize, RISK
 from collect_xhs_index import indexed_note
 UTC=dt.timezone.utc
 TZ=ZoneInfo('Asia/Shanghai')
 LOCAL=('https://hz.bendibao.com/youhui/type9/','https://m.nb.bendibao.com/xiuxian/')
 OFFICIAL=('lkcoffee.com','mcdonalds.com.cn','kfc.com.cn','starbucks.com.cn')
 DOMAINS={'food-local-news':('bendibao.com',),'food-deals-index':('smzdm.com',),
-         'food-media-index':('ifeng.com','sohu.com'),'food-official':OFFICIAL}
+         'food-media-index':('ifeng.com','sohu.com'),'food-wechat-public':('mp.weixin.qq.com',),'food-official':OFFICIAL}
 MAX_BYTES=650000
-MAX_CHECK=12
+MAX_CHECK=18
+CORE_QUERIES=('瑞幸 库迪 咖啡 优惠','沪上阿姨 古茗 茶百道 奶茶 优惠','喜茶 霸王茶姬 蜜雪冰城 茶饮 优惠')
+ROOT=Path(__file__).resolve().parents[1]
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
@@ -30,16 +32,25 @@ def fetch(url):
 
 def canonical(url):
     try:
+        # Bing sometimes wraps public article links. Decode only the documented
+        # public result wrapper; never follow arbitrary redirect URLs.
+        w=urlsplit(url)
+        if w.scheme=='https' and w.hostname=='www.bing.com' and w.path=='/ck/a' and not w.username and not w.password and not w.port:
+            vals=parse_qs(w.query).get('u',[])
+            if len(vals)!=1 or not vals[0].startswith('a1') or len(vals[0])>4096:return None
+            token=vals[0][2:];url=base64.urlsafe_b64decode(token+'='*((-len(token))%4)).decode('utf-8')
+
         p=urlsplit(url);h=p.hostname or ''
         if p.scheme!='https' or p.username or p.password or p.port or not p.path or p.path=='/' or len(p.path)>300:return None
         for source,roots in DOMAINS.items():
             if any(h==d or h.endswith('.'+d) for d in roots):
                 if source=='food-local-news' and not re.fullmatch(r'/(?:youhui|xiuxian|live|news)/(?:\d+/)?\d+\.(?:html|shtm)',p.path):return None
                 if source=='food-deals-index' and not re.fullmatch(r'/(?:zz/)?p/[a-z0-9]+/?',p.path,re.I):return None
+                if source=='food-wechat-public' and (h!='mp.weixin.qq.com' or not re.fullmatch(r'/s/[A-Za-z0-9_-]{8,64}',p.path)):return None
                 if source=='food-media-index' and not re.fullmatch(r'/(?:c/[a-zA-Z0-9]+|a/\d+_\d+)/?',p.path):return None
                 if re.search(r'login|register|redirect|search|account|[\\\x00-\x20]',p.path,re.I):return None
                 return source,urlunsplit(('https',h,p.path,'',''))
-    except (ValueError,TypeError):pass
+    except (ValueError,TypeError,UnicodeError):pass
     note=indexed_note(url)
     return ('xhs-public-index',note) if note else None
 
@@ -48,10 +59,12 @@ def clean(s):
 
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.links=[];self.anchor=None;self.text=[];self.dates=[];self.skip=0
+        super().__init__(convert_charrefs=True);self.links=[];self.anchor=None;self.text=[];self.dates=[];self.skip=0;self.blocks=[];self.block=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag in ('script','style','noscript'):self.skip+=1
+        if tag in ('p','h1','h2','h3','h4','li','section','br') and self.block:
+            self.blocks.append(' '.join(self.block));self.block=[]
         if tag=='a':self.anchor=[a.get('href',''),[]]
         if tag=='meta' and (a.get('property','')+' '+a.get('name','')).lower().strip() in ('article:published_time','publishdate','pubdate','published_time','date','publish_time','og:release_date'):
             self.dates.append(a.get('content',''))
@@ -64,6 +77,7 @@ class Page(HTMLParser):
         if self.skip:return
         if self.anchor is not None:self.anchor[1].append(data)
         if len(self.text)<3000:self.text.append(data)
+        if len(self.blocks)<1500:self.block.append(data)
 
 def publication(page,url,now):
     body=' '.join(page.text)
@@ -100,10 +114,35 @@ def parse_listing(blob,url):
 def search(query):
     return fetch('https://www.bing.com/search?'+urlencode({'q':query,'format':'rss'}))
 
+def likely_food(title,summary=''):
+    text=normalize(title+' '+summary)
+    return is_food(text) and bool(re.search(r'优惠|特惠|福利|免单|免费|买[一1]送[一1]|买[一1]赠[一1]|无门槛|低价|券|活动|元喝|元吃',text))
+
+def evidence_passage(page, title, now):
+    # Bound claims to one paragraph or a small adjacent block, not the entire
+    # article. Reject lottery/paid membership contexts, expired dates, and
+    # vague amounts. Prefer a direct claim with a named brand in the passage.
+    blocks=[clean(x) for x in page.blocks+[ ' '.join(page.block)] if clean(x)]
+    for i,block in enumerate(blocks):
+        if not re.search(r'免单|免费|买[一1][送赠][一1]|第二杯|无门槛|\d+(?:\.\d+)?元|满\d+',block):continue
+        for start,end in ((i,i+1),(max(0,i-1),i+1),(i,min(len(blocks),i+2))):
+            passage='；'.join(blocks[start:end])[:500]
+            if expired_title(passage,now) or RISK.search(passage) or re.search(r'抽|奖品|有机会|付费开卡|储值|积分换购',passage):continue
+            if not BRAND_RE.search(passage) and not BRAND_RE.search(title):continue
+            value=high_value(passage)
+            if value and is_food(passage):return passage
+            # Titles can identify a brand while a separate paragraph states
+            # the explicit terms, but only for a single-brand article.
+            brands=set(BRAND_RE.findall(normalize(title)))
+            if len(brands)==1 and not re.search(r'汇总|合集|多款|多家',title):
+                joined=next(iter(brands))+' '+passage
+                if high_value(joined):return joined
+    return None
+
 def verify(record,now,reader=fetch):
     title,url,summary=record
     target=canonical(url)
-    if not target or not high_value(title) or expired_title(title,now):return None
+    if not target or not likely_food(title,summary) or expired_title(title,now):return None
     source,url=target
     if source=='xhs-public-index':
         # Indexed note titles alone cannot establish freshness or active terms.
@@ -113,49 +152,64 @@ def verify(record,now,reader=fetch):
         p=Page();p.feed(reader(url))
         date=publication(p,url,now)
         if not date:return None
-        body=' '.join(html.unescape(' '.join(p.text)).split())[:50000]
-        if not is_food(body):return None
-        brands=BRAND_RE.findall(normalize(title))
-        if brands and not any(b.lower() in normalize(body).lower() for b in brands):return None
-        # Select a relevant excerpt, not navigation boilerplate.
-        signal=re.search(r'免单|免费|买一送一|买一赠一|无门槛|\d+(?:\.\d+)?元(?:喝|吃|兑)',body)
-        start=max(0,signal.start()-120) if signal else 0
-        body=body[start:start+550]
+        body=evidence_passage(p,title,now)
+        if not body:return None
+        # Use the verbatim promotion passage as the display title if the
+        # original headline is an aggregate or lacks a concrete benefit.
+        # The source article title remains available to the AI in the summary.
+        display=title if high_value(title) and not re.search(r'汇总|合集|多家',title) else body[:180]
+        if not high_value(display,body):return None
     except Exception:return None
-    return dict(source_id=source,title=title[:180],url=url,
-                summary=('公开文章线索；'+summary+'；原文片段：'+body+'；资格、城市、领取期限以品牌活动页面为准。')[:700],
+    return dict(source_id=source,title=display[:180],url=url,
+                summary=('原文优惠片段：'+body+'；原文标题：'+title+'；领取资格、城市和期限以品牌活动页面为准。')[:700],
                 published_at=date.isoformat(),expires_at=None,category='goods',kind='deal',price=None)
+
+def discovery_queries(now):
+    slot=now.hour*2+now.minute//30
+    day=(now.astimezone(TZ).date()-dt.timedelta(days=3)).isoformat()
+    # Each round always covers coffee and tea; shorter terms avoid giant OR queries.
+    scope='(site:bendibao.com OR site:ifeng.com OR site:sohu.com OR site:smzdm.com)'
+    topic='(免单 OR 免费喝 OR 低价 OR 买一送一 OR 1元 OR 无门槛)'
+    group=BRAND_GROUPS[slot%len(BRAND_GROUPS)]
+    pair=group[(slot//len(BRAND_GROUPS)*2)%len(group):][:2]
+    official=OFFICIAL[slot%len(OFFICIAL)]
+    return [('core',q+' '+scope+' '+topic+' after:'+day) for q in CORE_QUERIES]+[
+      ('round_robin',' '.join(pair)+' '+scope+' '+topic+' after:'+day),
+      ('public_wechat','site:mp.weixin.qq.com/s/ 奶茶 咖啡 '+topic+' after:'+day),
+      ('official','site:'+official+' '+topic+' after:'+day)]
+
 
 def main(path,now=None):
     now=now or dt.datetime.now(UTC)
     raw=json.loads(path.read_text(encoding='utf-8'))
     existing={x.get('url') for x in raw.get('items',[])}
-    group=BRAND_GROUPS[(now.hour*2+now.minute//30)%len(BRAND_GROUPS)]
-    # Two searches per half hour; alternate all six brand groups, with
-    # one regional/public discovery source and one merchant/community source.
-    brand=' OR '.join('"'+s+'"' for s in group)
-    topic='(免单 OR 免费喝 OR 免费领 OR 买一送一 OR 1元喝 OR 无门槛)'
-    target=('site:bendibao.com','site:smzdm.com','site:ifeng.com OR site:sohu.com')[(now.hour//3+now.date().toordinal())%3]
-    official=OFFICIAL[(now.hour*2+now.minute//30)%len(OFFICIAL)]
-    queries=[target+' ('+brand+') '+topic+' after:'+(now.date()-dt.timedelta(days=3)).isoformat(),
-             'site:'+official+' '+topic+' after:'+(now.date()-dt.timedelta(days=3)).isoformat()]
-    tasks=[('search',q) for q in queries]
-    if now.minute<30:tasks.append(('listing',LOCAL[now.hour%len(LOCAL)]))
+    queries=discovery_queries(now)
+    tasks=[('search:'+route,q) for route,q in queries]
+    tasks.append(('listing',LOCAL[now.hour%len(LOCAL)]))
     records=[]
     def run(task):
         typ,value=task
-        try:return (typ,value,parse_search(search(value)) if typ=='search' else parse_listing(fetch(value),value),'ok')
+        try:return (typ,value,parse_search(search(value)) if typ.startswith('search:') else parse_listing(fetch(value),value),'ok')
         except Exception as e:return (typ,value,[],type(e).__name__)
     with ThreadPoolExecutor(max_workers=2) as pool:
         for typ,value,found,status in pool.map(run,tasks):
             records.extend(found)
             print('FOOD_DISCOVERY '+json.dumps(dict(route=typ,status=status,links=len(found)),ensure_ascii=False),flush=True)
-    # Dedup before fetching, then require recent original article publication.
-    selected=[];seen=set(existing)
+    # A small dated editorial input only supplies a real URL to recheck, never
+    # a published offer. It expires automatically; no synthetic deal is added.
+    try:
+        seeds=json.loads((ROOT/'bootstrap/food-public-leads.json').read_text(encoding='utf-8'))
+        for seed in seeds:
+            if dt.date.fromisoformat(seed['date'])>=now.astimezone(TZ).date()-dt.timedelta(days=3):
+                records.insert(0,(seed['title'],seed['url'],''))
+    except (OSError,ValueError,KeyError,TypeError):pass
+    selected=[];seen=set(existing);canonical_count=0;related_count=0
     for r in records:
         target=canonical(r[1])
-        if not target or target[1] in seen or not high_value(r[0]) or expired_title(r[0],now):continue
-        seen.add(target[1]);selected.append(r)
+        if not target or target[1] in seen:continue
+        canonical_count+=1
+        if not likely_food(r[0],r[2]) or expired_title(r[0],now):continue
+        related_count+=1;seen.add(target[1]);selected.append(r)
         if len(selected)>=MAX_CHECK:break
     with ThreadPoolExecutor(max_workers=3) as pool:
         rows=[x for x in pool.map(lambda r:verify(r,now),selected) if x]
@@ -165,5 +219,5 @@ def main(path,now=None):
         n=sum(x['source_id']==source for x in rows)
         if n:raw.setdefault('sources',[]).append(dict(id=source,status='ok',fetched=n,inserted=n))
     path.write_text(json.dumps(raw,ensure_ascii=False),encoding='utf-8')
-    print('FOOD_RESULT '+json.dumps(dict(brand_group=list(group),discovered=len(records),high_value=len(selected),dated_candidates=len(rows)),ensure_ascii=False),flush=True)
+    print('FOOD_RESULT '+json.dumps(dict(core_queries=len(CORE_QUERIES),discovered=len(records),canonical_checked=canonical_count,relevant=related_count,article_checks=len(selected),dated_candidates=len(rows)),ensure_ascii=False),flush=True)
 if __name__=='__main__':main(Path(sys.argv[1]))

@@ -28,7 +28,7 @@ HOSTS={'linuxdo-welfare':('linux.do',),'v2ex-free':('v2ex.com',),'v2ex-deals':('
 'zj-recruit-huzhou':('huzhou.gov.cn',)}
 HOSTS.update({'rss-deepflood':('deepflood.com',),'rss-nodeloc':('nodeloc.com',),'rss-lowendtalk':('lowendtalk.com',),'rss-lowendspirit':('lowendspirit.com',),'rss-vpsgo':('vpsgo.com',),'rss-vpsjxw':('vpsjxw.com',),'rss-laozuo':('laozuo.org',),'rss-veidc':('veidc.com',),'rss-vpser':('vpser.net',),'rss-banwagong':('banwagong.net',),'steam-free':('steampowered.com',),'gog-free':('gog.com',),'cheapshark-free':('steampowered.com',),'rss-indiegamebundles':('indiegamebundles.com',),'rss-freesteamkeys':('freesteamkeys.com',),'rss-ggdeals':('gg.deals',),'rss-keylol':('keylol.com',),'rss-tickcoupon':('tickcoupon.com',),'rss-ghxi':('ghxi.com',),'rss-yxssp':('yxssp.com',),'rss-reddit-freegames':('reddit.com',),'rss-reddit-freebies':('reddit.com',),'rss-reddit-efreebies':('reddit.com',),'rss-reddit-apphookup':('reddit.com',),'rss-reddit-freeebooks':('reddit.com',),'rss-reddit-freegamesonsteam':('reddit.com',)})
 HOSTS.update({'github-official':('github.blog',),'cloudflare-official':('cloudflare.com',),'azure-official':('microsoft.com',)})
-HOSTS.update({'food-local-news':('bendibao.com',),'food-deals-index':('smzdm.com',),'food-media-index':('ifeng.com','sohu.com'),'food-official':('lkcoffee.com','mcdonalds.com.cn','kfc.com.cn','starbucks.com.cn')})
+HOSTS.update({'food-local-news':('bendibao.com',),'food-deals-index':('smzdm.com',),'food-media-index':('ifeng.com','sohu.com'),'food-wechat-public':('mp.weixin.qq.com',),'food-official':('lkcoffee.com','mcdonalds.com.cn','kfc.com.cn','starbucks.com.cn')})
 BUCKETS={'ai':'AI 与开发者','shopping':'电商优惠','media':'影音会员','other':'其他福利'}
 QUOTAS={'ai':4,'shopping':3,'media':3,'other':2}
 REASONS={'free':'有明确免费领取或使用信息','discount':'有明确优惠信息，实际价格及领取资格需核实','membership':'会员活动，资格和续费条件需核实','developer':'有明确开发者福利信息'}
@@ -73,6 +73,9 @@ def safe_url(s,source):
             if p.scheme!='https' or h not in ('xiaohongshu.com','www.xiaohongshu.com') or not re.fullmatch(r'/explore/[0-9a-f]{16,32}/?',p.path,re.I):
                 return None
             return 'https://www.xiaohongshu.com'+p.path.rstrip('/').lower()
+        if source=='food-wechat-public':
+            if p.scheme!='https' or h!='mp.weixin.qq.com' or not re.fullmatch(r'/s/[A-Za-z0-9_-]{8,64}',p.path):return None
+            return 'https://mp.weixin.qq.com'+p.path
         if source=='producthunt-deals':
             if p.scheme!='https' or h not in ('producthunt.com','www.producthunt.com') or not re.fullmatch(r'/posts/[a-z0-9][a-z0-9-]{1,120}/?',p.path):
                 return None
