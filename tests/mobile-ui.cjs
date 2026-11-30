@@ -4,6 +4,19 @@ const html=fs.readFileSync('site/index.html','utf8');
 const script=fs.readFileSync('site/app.js','utf8');
 const css=fs.readFileSync('site/style.css','utf8');
 const data=JSON.parse(fs.readFileSync('site/data.json','utf8'));
+const policyCities=JSON.parse(fs.readFileSync('bootstrap/zhejiang-cities.json','utf8'));
+const recruitmentFixture={
+ id:'test-zj-recruit',source:'zj-recruit-huzhou',title:'湖州2027年度公务员考试录用公告',
+ reviewStatus:'policy-reference',quality:0,bucket:'other',offerType:'product',
+ categoryType:'recruitment',region:'浙江省·湖州市',locality:'湖州市',policyType:'公务员招录',
+ published:'2026-11-05',firstSeen:'2026-11-30',
+ status:'报名已截止 · 官方历史公告',
+ recruitmentType:'公务员及参公人员需按具体职位表区分',
+ audience:'满足官方职位报名条件者',
+ amount:'具体工资按照岗位法定规定执行',
+ conditions:'不代表当前开放报名。',
+ application:'报名已截止，后续考试通知以政府官网为准。',
+ url:'https://zzb.huzhou.gov.cn/gbgz/gwykl/zkgg/20261105/i4154508.html'};
 const policyFixture={id:'test-zj-policy',source:'zj-policy-ningbo',title:'宁波社工证政策补贴测试记录',
  reviewStatus:'policy-reference',quality:0,bucket:'other',offerType:'product',
  region:'浙江省·宁波市',locality:'宁波市',policyType:'社工证',
@@ -57,7 +70,7 @@ function testSession(phone){
  const window={innerWidth:phone?390:1280,
   matchMedia:q=>({matches:phone?q.includes('max-width'):false}),
   addEventListener:()=>{}};
- const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture]})}),
+ const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture,recruitmentFixture],policyNews:[],policySources:policyCities})}),
   URL,Blob,Date,Intl,console,setTimeout};
  const api=vm.runInNewContext(script+
   '\n;({inspect:()=>({mode,view,visible:visible.length}),setMode,showSearchResults})',
@@ -92,7 +105,25 @@ function testSession(phone){
  policy.click();
  assert.equal(api.inspect().mode,'policy');
  assert.equal(node['policy-intro'].hidden,false,'policy guidance must be visible');
- assert.equal(api.inspect().visible,1,'policy reference must appear even at quality=0');
+ assert.equal(node['policy-directory'].hidden,false,'official cities must be accessible');
+ assert.equal(node['policy-source-grid'].children.length,11,'all 11 official city links required');
+ assert.equal(api.inspect().visible,1,'only subsidy reference in policy view');
+ const recruit=modeBtns.find(x=>x.dataset.mode==='civil');
+ assert(recruit,'civil-service separate navigation missing');
+ recruit.click();
+ assert.equal(api.inspect().mode,'civil');
+ assert.equal(api.inspect().visible,1,'civil-service reference must be visible');
+ assert.equal(node['policy-intro'].hidden,false);
+ node['policy-region'].value='杭州';node['policy-region'].handlers.input();
+ assert.equal(api.inspect().visible,0,'wrong city recruitment should be hidden');
+ node['policy-region'].value='湖州';node['policy-region'].handlers.input();
+ assert.equal(api.inspect().visible,1,'Huzhou recruitment missing');
+ node['policy-region'].value='';
+ node['policy-topic'].value='公务员';node['policy-topic'].handlers.input();
+ assert.equal(api.inspect().visible,1,'civil-service type filter failed');
+ node['policy-topic'].value='';node['policy-topic'].handlers.input();
+ policy.click();
+ assert.equal(api.inspect().mode,'policy');
  node['policy-region'].value='宁波';node['policy-region'].handlers.input();
  assert.equal(api.inspect().visible,1,'Ningbo reference missing');
  node['policy-region'].value='杭州';node['policy-region'].handlers.input();

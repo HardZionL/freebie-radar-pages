@@ -41,6 +41,11 @@ jobs:
           assert 'state/x_read_budget.json' not in w
           assert '--budgeted' in w
           assert "collect_zhejiang_policy.py" in w
+          assert "zhejiang-11cities-rollout.json" in w
+          from scripts.collect_zhejiang_policy import city_sources, searches, UTC
+          import datetime as dt
+          assert len(city_sources()) == 11
+          assert len(searches(dt.datetime(2026,11,30,tzinfo=UTC))) == 13
           assert "'bootstrap/policy-pilot-rollout.json'" in w
           assert "policy-pilot-rollout" in w
           print('Cadence, token isolation and conservative caps: PASS')

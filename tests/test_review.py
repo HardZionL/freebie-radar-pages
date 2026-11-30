@@ -4,11 +4,42 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from review import candidate,safe_url,select_daily,iso,UTC,clean,bucket_hint,shopping_lead,offer_type,shortlist,load_policy_references,ROOT
 from collect_coupons import canonical,parse_page
 class TestRadar(unittest.TestCase):
+    def test_official_11_city_policy_and_civil_service_always_precede_coupons(self):
+        now=dt.datetime(2026,11,30,tzinfo=UTC)
+        from review import shortlist
+        candidates={}
+        for i in range(20):
+            u='https://www.smzdm.com/p/'+str(10000+i)+'/'
+            c=candidate(dict(source_id='rss-smzdm',url=u,
+                title='外卖红包优惠券 满30减15 '+str(i),summary='真实领券信息',
+                category='goods',published_at=iso(now)),now)
+            candidates[c['id']]=c
+        for city,kind in [('宁波','policy'),('湖州','recruitment'),('绍兴','policy')]:
+            name='2027年考试录用公务员公告' if kind=='recruitment' else '2026社会工作师技能补贴申领通知'
+            u='https://www.'+{'宁波':'ningbo.gov.cn','湖州':'huzhou.gov.cn','绍兴':'sx.gov.cn'}[city]+'/art/2026/11/'+str(len(candidates))+'.html'
+            c=candidate(dict(source_id='zj-policy-index',url=u,title=name,summary='政府部门官方公告索引，条件以原文为准',
+                kind=kind,policyType='公务员招录' if kind=='recruitment' else '社工证/持证津贴',
+                policyCity=city,published_at=None),now)
+            self.assertIsNotNone(c);candidates[c['id']]=c
+        selected=shortlist(candidates,6)
+        self.assertEqual(len(selected),6)
+        self.assertTrue(all(x['source']=='zj-policy-index' for x in selected[:3]))
+        self.assertEqual(selected[0]['policyType'],'公务员招录')
+        self.assertEqual(len({x['id'] for x in selected}),6)
+        self.assertTrue(any(x['source']=='rss-smzdm' for x in selected[3:]))
+        self.assertEqual(len(shortlist(candidates,2)),2)
+        self.assertTrue(all(x['source']=='zj-policy-index' for x in shortlist(candidates,2)))
+    def test_official_policy_never_comes_from_unapproved_domain(self):
+        now=dt.datetime(2026,11,30,tzinfo=UTC)
+        self.assertIsNone(candidate(dict(source_id='zj-policy-index',
+            url='https://evil.gov.cn/policy/2027',title='2027考试录用公务员公告',
+            summary='政府发布',kind='recruitment',policyCity='杭州',
+            policyType='公务员招录'),now))
     def test_policy_references_are_region_bound_not_eligibility_claims(self):
         at=dt.datetime(2026,11,30,tzinfo=UTC)
         policies=load_policy_references(ROOT,at)
-        self.assertEqual(len(policies),3)
-        self.assertEqual({x['locality'] for x in policies},{'省级','杭州市','宁波市'})
+        self.assertEqual(len(policies),6)
+        self.assertEqual({x['locality'] for x in policies},{'省级','杭州市','宁波市','温州市','湖州市'})
         self.assertTrue(all(x['quality']==0 and x['reviewStatus']=='policy-reference' for x in policies))
         self.assertTrue(all('资格' in x['reason'] or '条件' in x['reason'] for x in policies))
         self.assertTrue(any('社工证不自动' in x['conditions'] for x in policies))
