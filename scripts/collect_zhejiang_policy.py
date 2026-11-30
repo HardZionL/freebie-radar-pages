@@ -1,15 +1,16 @@
-"""Keyless Zhejiang government-policy discovery, official domains only.
+"""Official-domain Zhejiang policy/civil-service discovery for all 11 cities.
 
-Bing RSS is a public index, not a Zhejiang government API. The RSS index date
-is never assumed to be the legal announcement's original publication date.
-Only validated public government URLs and conservative text become candidates;
-the existing MiMo pipeline is a discovery filter, NOT an eligibility decision.
+Search engine RSS is only an index. It cannot prove an application is currently
+open, nor authenticate the exact benefits or civil-service employment status.
+This program never submits government forms, fetches arbitrary sites, or uses
+a login, personal data, tokens or paid APIs.
 """
 import datetime as dt
 import html as html_lib
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor,as_completed
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlencode,urlsplit,urlunsplit
@@ -18,98 +19,169 @@ from xml.etree import ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 BING="https://www.bing.com/search"
-QUERIES=(
-  "site:rlsbt.zj.gov.cn 技能提升补贴 职业资格证书 2026",
-  "site:ningbo.gov.cn 社会工作师 职业资格 奖励 补贴",
-  "site:hangzhou.gov.cn 社会工作者 社工证 津贴 补贴",
-  "site:zj.gov.cn 职业培训补贴 高校毕业生 2026",
-)
-GOV_ROOTS=("zj.gov.cn","ningbo.gov.cn","hangzhou.gov.cn",
- "zhejiang.chinatax.gov.cn","zyshgzb.gov.cn","gov.cn")
-KEYWORDS=re.compile(r"技能提升补贴|职业培训补贴|职业资格.{0,12}(?:补贴|奖励|津贴)|"
-                    r"社工.{0,9}(?:津贴|奖励|补贴)|社会工作.{0,14}(?:津贴|奖励|补贴)|"
-                    r"持证.{0,9}(?:补助|奖励)|紧缺职业.{0,10}补贴|"
-                    r"高校毕业生.{0,12}(?:补贴|资助)|求职创业补贴",re.I)
-RISK=re.compile(r"公示名单|身份证号|人员名单|手机号|个人信息|征求意见稿|问卷调查|"
-                r"被诈骗|非法|骗取|谨防|机构培训招生",re.I)
-MAX_BYTES=350_000
-MAX_PER_RUN=8
 UTC=dt.timezone.utc
-
+MAX_BYTES=350_000
+MAX_PER_RUN=36
+MAX_PER_CITY=3
+EXTRA_ROOTS=("zj.gov.cn","zhejiang.chinatax.gov.cn",
+             "zyshgzb.gov.cn","gwy.zjks.gov.cn","wzdj.gov.cn")
+POLICY_SIGNAL=re.compile(
+    r"(?:社会工作师|助理社会工作师|社工证|高级社会工作师|职业资格|职业技能|技能提升|"
+    r"技能培训|职称|人才引进|硕士|博士|高校毕业生|应届毕业生|大学生|青年人才|"
+    r"毕业生|就业创业|创业担保贷款|租房|购房|人才安家|灵活就业|青年发展).{0,24}"
+    r"(?:补贴|补助|津贴|奖励|减免|资助|贴息|申领|扶持|政策|申请|领取)|"
+    r"(?:补贴|补助|津贴|奖励|减免|资助|贴息).{0,24}"
+    r"(?:社工|技能|培训|人才|毕业生|大学生|求职|创业|就业)|"
+    r"职业培训补贴|求职创业补贴|生活补贴|创业资助",re.I)
+CIVIL_SIGNAL=re.compile(
+    r"考试录用公务员|公务员考试录用|公务员招录|公开招录公务员|"
+    r"面向社会招录公务员|公务员录用公告|聘任制公务员.{0,8}(?:招聘|招录|公告)|"
+    r"选调生.{0,12}(?:招录|选调|公告)|"
+    r"参照公务员法管理.{0,14}(?:招录|考试录用|公告)|"
+    r"(?:参照公务员待遇|公务员同等待遇|按公务员工资待遇)",re.I)
+REJECT=re.compile(
+    r"公示名单|拟录用人员|录用公示|成绩公示|人员名单|身份证|手机号|个人信息|"
+    r"考试作弊|培训机构|辅导培训|诈骗|骗局|征求意见稿|办理情况答复|"
+    r"笔试成绩|面试成绩|资格复审名单|评审结果公示|应聘人员名单",re.I)
+NON_CIVIL=re.compile(r"事业单位公开招聘|事业编招聘|编外招聘|劳务派遣|"
+                     r"合同制招聘|派遣人员|招聘辅警|招聘专职消防员",re.I)
+TOPIC_QUERIES=(
+    "社会工作师 社工证 职业技能 职业资格 奖励 补贴 津贴",
+    "高校毕业生 大学生 就业创业 人才引进 租房补贴 创业补贴",
+    "2027 考试录用公务员 参公 选调生 聘任制公务员 招录",
+)
+PROVINCE_QUERIES=(
+    ("gwy.zjks.gov.cn","浙江 2027 公务员 考试录用 招考公告"),
+    ("zj.gov.cn","浙江 技能提升 高校毕业生 就业创业 补贴 2026"),
+)
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
 
-def canonical_gov(url):
+def city_sources(root=ROOT):
+    raw=json.loads((root/"bootstrap/zhejiang-cities.json").read_text(encoding="utf-8"))
+    names=("杭州","宁波","温州","嘉兴","湖州","绍兴","金华","衢州","舟山","台州","丽水")
+    domains=("hangzhou.gov.cn","ningbo.gov.cn","wenzhou.gov.cn","jiaxing.gov.cn",
+             "huzhou.gov.cn","sx.gov.cn","jinhua.gov.cn","quzhou.gov.cn",
+             "zhoushan.gov.cn","zjtz.gov.cn","lishui.gov.cn")
+    if len(raw)!=11 or [(x.get("name"),x.get("officialDomain")) for x in raw]!=list(zip(names,domains)):
+        raise ValueError("Unexpected Zhejiang city domain registry")
+    return raw
+
+def allow_roots(root=ROOT):
+    return tuple(x["officialDomain"] for x in city_sources(root))+EXTRA_ROOTS
+
+def canonical_gov(url,expected_domain=None,root=ROOT):
     try:
-        p=urlsplit(url.strip())
-        host=(p.hostname or "").lower()
-        allowed=any(host==r or host.endswith("."+r) for r in GOV_ROOTS)
-        if p.scheme!="https" or not allowed or p.username or p.password or p.port:
+        p=urlsplit(url.strip()); host=(p.hostname or "").lower()
+        allowed=allow_roots(root)
+        if p.scheme!="https" or p.username or p.password or p.port:
             return None
-        if not p.path or p.path=="/" or len(p.path)>380 or p.path.lower().endswith((".pdf",".zip",".doc",".docx",".xlsx")):
+        if not any(host==r or host.endswith("."+r) for r in allowed):return None
+        if expected_domain and not (host==expected_domain or host.endswith("."+expected_domain)):
             return None
+        if not p.path or p.path=="/" or len(p.path)>380 or p.path.lower().endswith(
+                (".pdf",".zip",".doc",".docx",".xlsx")):return None
         if re.search(r"[\\\r\n\x00]",p.path):return None
         return urlunsplit(("https",host,p.path,"",""))
     except (TypeError,ValueError,AttributeError):return None
 
-def parse_index(xml,now):
-    root=ET.fromstring(xml)
-    entries=root.findall(".//item")
-    result=[]
-    for item in entries[:40]:
-        url=canonical_gov(item.findtext("link",""))
+def classify_policy(title,description=""):
+    # Recruitment eligibility must be evident in the government result TITLE;
+    # references to "公务员" merely within the summary do not count.
+    if CIVIL_SIGNAL.search(title) and not REJECT.search(title):
+        if NON_CIVIL.search(title) and not re.search(r"聘任制公务员|参照公务员待遇",title):
+            return None
+        return "公务员招录"
+    if REJECT.search(title):return None
+    text=title+" "+description[:220]
+    if not POLICY_SIGNAL.search(text):return None
+    if re.search(r"社工证|社会工作师|持证社区工作者|社会工作人才",text):return "社工证/持证津贴"
+    if re.search(r"技能|职业资格|职业培训|职称",text):return "职业资格/技能"
+    if re.search(r"创业|就业创业|大学生|高校毕业生|应届毕业生",text):return "大学生就业创业"
+    return "人才引进/其他补贴"
+
+def parse_index(xml,now,city=None,expected_domain=None,root=ROOT):
+    parsed=ET.fromstring(xml)
+    found=[];seen=set()
+    for item in parsed.findall(".//item")[:40]:
+        url=canonical_gov(item.findtext("link",""),expected_domain,root)
         title=" ".join(html_lib.unescape(item.findtext("title","") or "").split())[:180]
         desc=re.sub(r"<[^>]{0,900}>"," ",item.findtext("description","") or "")
-        desc=" ".join(html_lib.unescape(desc).split())[:300]
-        if not url or not title or not KEYWORDS.search(title+" "+desc):
-            continue
-        if RISK.search(title):continue
-        years=[int(y) for y in re.findall(r"20(?:1\d|2\d)",title)]
+        desc=" ".join(html_lib.unescape(desc).split())[:320]
+        kind=classify_policy(title,desc)
+        if not url or not title or not kind or url in seen:continue
+        years=[int(n) for n in re.findall(r"\b20(?:1\d|2\d|3\d)\b",title)]
         if years and max(years)<now.year-1:continue
-        pub=item.findtext("pubDate","")
+        indexed=item.findtext("pubDate","")
         try:
-            indexed=parsedate_to_datetime(pub).astimezone(UTC)
-            if indexed<now-dt.timedelta(days=30) or indexed>now+dt.timedelta(days=1):
-                continue
-        except (ValueError,TypeError,OverflowError,IndexError):
-            pass
-        result.append({"source_id":"zj-policy-index","title":title,"url":url,
-          "summary":"浙江政府公开网页索引的政策动态候选；仅供线索发现，"
-                    "搜索引擎索引时间并非政策发布时间。具体适用城市、证书目录、金额、资格和申领日期均以政府原文为准。",
-          "published_at":None,"expires_at":None,"category":"other","kind":"policy",
-          "is_free":False,"price":None,"score":0})
-        if len(result)>=MAX_PER_RUN:break
-    return result
+            stamp=parsedate_to_datetime(indexed).astimezone(UTC)
+            if stamp<now-dt.timedelta(days=30) or stamp>now+dt.timedelta(days=1):continue
+        except (TypeError,ValueError,IndexError,OverflowError):pass
+        # Do not use RSS index timestamps as legislative or recruitment dates.
+        found.append({
+          "source_id":"zj-policy-index","title":title,"url":url,
+          "summary":("政府域名公开索引的公务员/参公等招录线索；职位表、编制身份、待遇和报名期限必须以招录机关官方公告核对。"
+                     if kind=="公务员招录" else
+                     "浙江政府域名公开索引的政策补贴线索；金额、地区、证书目录、适用资格和受理期限均未自动核验，须以政府原文为准。"),
+          "policyCity":city or "省级","policyType":kind,
+          "kind":"recruitment" if kind=="公务员招录" else "policy",
+          "published_at":None,"expires_at":None,"category":"other",
+          "price":None,"is_free":False,"score":0,
+        })
+        seen.add(url)
+        if len(found)>=MAX_PER_CITY:break
+    return found
 
 def fetch_index(query,opener=None):
-    u=BING+"?"+urlencode({"q":query,"format":"rss"})
-    req=Request(u,headers={"Accept":"application/rss+xml,application/xml",
-     "User-Agent":"ResourceRadar/1.0 (public policy index; GitHub Pages)"})
-    with (opener or build_opener(NoRedirect())).open(req,timeout=12) as res:
-        p=urlsplit(res.geturl())
-        if p.scheme!="https" or p.hostname not in ("bing.com","www.bing.com"):
-            raise ValueError("Unexpected search endpoint")
-        raw=res.read(MAX_BYTES+1)
-        if len(raw)>MAX_BYTES:raise ValueError("Government search RSS exceeds limit")
-        return raw.decode("utf-8",errors="replace")
+    url=BING+"?"+urlencode({"q":query,"format":"rss"})
+    req=Request(url,headers={
+       "Accept":"application/rss+xml,application/xml",
+       "User-Agent":"ResourceRadar/1.0 (Zhejiang official policy index; no login)"})
+    with (opener or build_opener(NoRedirect())).open(req,timeout=12) as r:
+        host=urlsplit(r.geturl())
+        if host.scheme!="https" or host.hostname not in ("www.bing.com","bing.com"):
+            raise ValueError("Unexpected search RSS host")
+        data=r.read(MAX_BYTES+1)
+        if len(data)>MAX_BYTES:raise ValueError("Oversized search RSS")
+        return data.decode("utf-8",errors="replace")
 
-def main(path,now=None):
-    now=now or dt.datetime.now(UTC)
+def searches(now,root=ROOT):
+    # Scan ALL 11 city portals each hour, rotate across three broad subjects
+    # every hour (each city's three themes checked within 3 hours).
+    topic=TOPIC_QUERIES[now.hour%len(TOPIC_QUERIES)]
+    out=[(c["name"],c["officialDomain"],f"site:{c['officialDomain']} {topic}")
+         for c in city_sources(root)]
+    # Provincial civil-service and subsidies checked at least every hour too.
+    out.extend(("省级",domain,"site:"+domain+" "+q)
+               for domain,q in PROVINCE_QUERIES)
+    return out
+
+def main(path,now=None,root=ROOT,fetcher=None):
+    now=now or dt.datetime.now(UTC);fetcher=fetcher or fetch_index
     raw=json.loads(path.read_text(encoding="utf-8"))
-    known={str(x.get("url")) for x in raw.get("items",[])}
-    new=[]
-    # One query every six-hour cycle, covers all four topics over 24 hours.
-    query=QUERIES[(now.hour//6)%len(QUERIES)]
-    try:
-        rows=parse_index(fetch_index(query),now)
-        for row in rows:
-            if row["url"] in known:continue
-            known.add(row["url"]);new.append(row)
-        print(f"Zhejiang public government index: {len(rows)} eligible index links, {len(new)} new candidates",flush=True)
-    except Exception as e:
-        print("Zhejiang policy index unavailable ("+type(e).__name__+"); official reference cards remain available",flush=True)
-    raw["items"].extend(new[:MAX_PER_RUN])
+    seen={str(x.get("url")) for x in raw.get("items",[])}
+    all_rows=[];counts={}
+    queries=searches(now,root)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures={pool.submit(fetcher,q):(city,domain) for city,domain,q in queries}
+        for f in as_completed(futures):
+            city,domain=futures[f];found=[]
+            try:
+                found=parse_index(f.result(),now,city,domain,root)
+            except Exception as e:
+                print(f"Zhejiang official index {city}: {type(e).__name__} (skipped)",flush=True)
+            counts[city]=counts.get(city,0)+len(found)
+            for record in found:
+                if record["url"] not in seen:
+                    seen.add(record["url"]);all_rows.append(record)
+    # An unordered concurrent fetch must not change deterministic output order.
+    rank={c["name"]:i for i,c in enumerate(city_sources(root))}
+    all_rows.sort(key=lambda x:(rank.get(x["policyCity"],11),x["url"]))
+    raw["items"].extend(all_rows[:MAX_PER_RUN])
     path.write_text(json.dumps(raw,ensure_ascii=False),encoding="utf-8")
+    print(f"Zhejiang 11-city government search: {len(queries)} official-domain queries;"
+          f" {sum(counts.values())} eligible indexed links; {len(all_rows[:MAX_PER_RUN])} new policy/recruitment candidates;"
+          " government index is NOT real-time eligibility or open application proof",flush=True)
 
 if __name__=="__main__":
     if len(sys.argv)!=2:raise SystemExit("usage: collect_zhejiang_policy.py candidates.json")

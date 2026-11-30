@@ -1,13 +1,13 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const groups={ai:['AI 与开发者','AI & Dev'],shopping:['电商优惠','E-commerce Deals'],media:['影音会员','Media Membership'],other:['其他福利','More Benefits']};
-const sources={'linuxdo-welfare':'LINUX DO','v2ex-free':'V2EX 免费赠送','v2ex-deals':'V2EX 优惠','rss-smzdm':'什么值得买','rss-smzdm-coupon':'值得买·领券频道','rss-smzdm-delivery':'值得买·外卖频道','aws-official-ai':'AWS 官方 AI 公告','aws-quick-official':'AWS Quick 官方文档','hn-offers':'Hacker News 社区优惠','producthunt-deals':'Product Hunt 新品优惠','xhs-public-index':'小红书公开索引 · 未核实','xhs-curated':'小红书公开链接 · 站长整理','xhs-community':'小红书公开笔记 · 读者提供','zj-policy-index':'浙江政府政策索引 · AI 初筛','zj-policy-national':'国家部门政策（浙江税务）','zj-policy-ningbo':'中央社会工作部 · 宁波政策','zj-policy-hangzhou':'中央社会工作部 · 杭州政策','rss-fuliba':'福利吧','rss-ithome':'IT之家','openrouter-free':'OpenRouter','rss-nodeseek':'NodeSeek','epic-free':'Epic','gamerpower':'GamerPower'};
-const modes={all:'资源流',hot:'今日热点',daily:'每日精选',retail:'购物线索 · 待核实',vouchers:'红包与优惠券',policy:'浙江政策补贴',search:'全站搜索',deadline:'今日截止',favorites:'我的收藏',hidden:'已关闭'};
+const sources={'linuxdo-welfare':'LINUX DO','v2ex-free':'V2EX 免费赠送','v2ex-deals':'V2EX 优惠','rss-smzdm':'什么值得买','rss-smzdm-coupon':'值得买·领券频道','rss-smzdm-delivery':'值得买·外卖频道','aws-official-ai':'AWS 官方 AI 公告','aws-quick-official':'AWS Quick 官方文档','hn-offers':'Hacker News 社区优惠','producthunt-deals':'Product Hunt 新品优惠','xhs-public-index':'小红书公开索引 · 未核实','xhs-curated':'小红书公开链接 · 站长整理','xhs-community':'小红书公开笔记 · 读者提供','zj-policy-index':'浙江11市政府政策索引 · AI 初筛','zj-recruit-province':'浙江省考 · 官方公告','zj-recruit-wenzhou':'温州市公务员局 · 招录公告','zj-recruit-huzhou':'湖州组织工作 · 招录公告','zj-policy-national':'国家部门政策（浙江税务）','zj-policy-ningbo':'中央社会工作部 · 宁波政策','zj-policy-hangzhou':'中央社会工作部 · 杭州政策','rss-fuliba':'福利吧','rss-ithome':'IT之家','openrouter-free':'OpenRouter','rss-nodeseek':'NodeSeek','epic-free':'Epic','gamerpower':'GamerPower'};
+const modes={all:'资源流',hot:'今日热点',daily:'每日精选',retail:'购物线索 · 待核实',vouchers:'红包与优惠券',policy:'浙江政策补贴',civil:'公务员／参公招录',search:'全站搜索',deadline:'今日截止',favorites:'我的收藏',hidden:'已关闭'};
 function loadLocal(key,fallback){try{return JSON.parse(localStorage.getItem('radar.editorial.'+key))??fallback}catch{return fallback}}
 function store(key,value){try{localStorage.setItem('radar.editorial.'+key,JSON.stringify(value))}catch{}}
 const setLocal=key=>{const v=loadLocal(key,[]);return new Set(Array.isArray(v)?v:[])};
 const fav=setLocal('favorites'),read=setLocal('read'),closed=setLocal('closed');
-let data={items:[],daily:[],shoppingLeads:[],officialBenefits:[],policyBenefits:[]},mode='daily',returnMode='daily',bucket='',view=loadLocal('view','two'),visible=[];
+let data={items:[],daily:[],shoppingLeads:[],officialBenefits:[],policyBenefits:[],policyNews:[],policySources:[]},mode='daily',returnMode='daily',bucket='',view=loadLocal('view','two'),visible=[];
 if(!['list','two','three'].includes(view))view='two';
 if(window.matchMedia('(max-width: 760px)').matches){
  const mobileChoice=loadLocal('mobileView','list');
@@ -27,9 +27,12 @@ function offerType(x){
  if(/红包|赠金/.test(t))return 'redpacket';
  return 'coupon'
 }
-function union(){return Array.from(new Map([...(data.shoppingLeads||[]),...data.daily.flatMap(d=>d.items||[]),...data.items,...(data.officialBenefits||[]),...(data.policyBenefits||[])].map(x=>[x.id,x])).values())}
+function union(){return Array.from(new Map([...(data.shoppingLeads||[]),...data.daily.flatMap(d=>d.items||[]),...data.items,...(data.officialBenefits||[]),...(data.policyBenefits||[]),...(data.policyNews||[])].map(x=>[x.id,x])).values())}
 function todayDue(x){return dateKey(x.expires)===dateKey(Date.now())&&Date.parse(x.expires)>Date.now()}
-function getBase(){if(mode==='search')return union();if(mode==='vouchers')return union().filter(x=>offerType(x)!=='product');if(mode==='retail')return data.shoppingLeads||[];if(mode==='policy')return [...(data.policyBenefits||[]),...data.items.filter(x=>x.source==='zj-policy-index')];if(mode==='daily')return data.daily.find(d=>d.date===$('date').value)?.items||[];if(mode==='favorites')return union().filter(x=>fav.has(x.id));if(mode==='hidden')return union().filter(x=>closed.has(x.id));if(mode==='hot')return data.items.filter(x=>stamp(x)>Date.now()-86400000&&x.quality>=4);if(mode==='deadline')return data.items.filter(todayDue);return [...(data.policyBenefits||[]),...(data.officialBenefits||[]),...data.items]}
+function getBase(){if(mode==='search')return union();if(mode==='vouchers')return union().filter(x=>offerType(x)!=='product');if(mode==='retail')return data.shoppingLeads||[];if(mode==='policy'||mode==='civil'){
+ const all=[...(data.policyBenefits||[]),...(data.policyNews||[])];
+ return all.filter(x=>mode==='civil'?x.policyType==='公务员招录':x.policyType!=='公务员招录');
+}if(mode==='daily')return data.daily.find(d=>d.date===$('date').value)?.items||[];if(mode==='favorites')return union().filter(x=>fav.has(x.id));if(mode==='hidden')return union().filter(x=>closed.has(x.id));if(mode==='hot')return data.items.filter(x=>stamp(x)>Date.now()-86400000&&x.quality>=4);if(mode==='deadline')return data.items.filter(todayDue);return [...(data.policyBenefits||[]),...(data.policyNews||[]),...(data.officialBenefits||[]),...data.items]}
 function closeMenu(restoreFocus=false){
  $('sidebar').classList.remove('open');
  $('drawer-backdrop').hidden=true;
@@ -55,11 +58,11 @@ function setMode(next){
 function toggle(set,k,id){if(set.has(id))set.delete(id);else set.add(id);store(k,[...set]);render()}
 function card(x){
  const isPolicy=x.reviewStatus==='policy-reference'||x.reviewStatus==='policy-news-screened';const kind=offerType(x),unverified=x.reviewStatus==='unverified';const a=el('article',null,'item'+(read.has(x.id)?' read':'')+(kind!=='product'?' voucher-card':'')+(unverified?' unverified':'')+(isPolicy?' policy-card':'')), art=el('div',null,'thumb');a.dataset.offer=kind;art.dataset.art=groups[x.bucket]?x.bucket:'other';art.setAttribute('aria-hidden','true');a.append(art);
- const body=el('div',null,'item-content'),head=el('div',null,'item-top');const score=el('span',isPolicy?(x.reviewStatus==='policy-reference'?'官方出处 · 条件待核':'政策线索 · 待核实'):x.reviewStatus==='official-confirmed'?'官方条款已核验':x.reviewStatus==='unverified'?'尚未核实':'★ '+x.quality+'/5','quality');score.dataset.score=x.quality;head.append(el('span',isPolicy?(x.locality||'浙江省')+' · '+(x.policyType||'政策动态'):kind!=='product'?(couponNames[kind]||'优惠信息'):(groups[x.bucket]||groups.other)[0],'tag'),score);const headline=el('h3',x.title);headline.title=x.title;body.append(head,headline);
+ const body=el('div',null,'item-content'),head=el('div',null,'item-top');const score=el('span',isPolicy?(x.policyType==='公务员招录'?(x.status||'').includes('截止')?'官方历史公告 · 报名已截止':'招录线索 · 资格待核':x.reviewStatus==='policy-reference'?'官方出处 · 条件待核':'政策线索 · 待核实'):x.reviewStatus==='official-confirmed'?'官方条款已核验':x.reviewStatus==='unverified'?'尚未核实':'★ '+x.quality+'/5','quality');score.dataset.score=x.quality;head.append(el('span',isPolicy?(x.locality||'浙江省')+' · '+(x.policyType||'政策动态'):kind!=='product'?(couponNames[kind]||'优惠信息'):(groups[x.bucket]||groups.other)[0],'tag'),score);const headline=el('h3',x.title);headline.title=x.title;body.append(head,headline);
  if($('show-summary').checked)body.append(el('p',isPolicy?(x.conditions||x.reason||'以官方公告为准'):x.reason||'活动信息以原平台为准','reason'));
  if(isPolicy){
    const facts=el('div',null,'policy-facts');
-   for(const [label,value] of [['适用对象',x.audience],['补贴标准',x.amount],['办理提示',x.application]]){
+   for(const [label,value] of (x.policyType==='公务员招录'?[['招录性质',x.recruitmentType],['工资待遇',x.amount],['岗位要求',x.audience],['报名说明',x.application]]:[['适用对象',x.audience],['补贴标准',x.amount],['办理提示',x.application]])){
      if(value){const line=el('p');line.append(el('b',label+'：'),el('span',value));facts.append(line)}
    }
    if(x.validity)facts.append(el('p','期限：'+x.validity,'policy-validity'));
@@ -72,7 +75,7 @@ function card(x){
  const seen=button('',()=>toggle(read,'read',x.id),read.has(x.id));seen.className='action-button action-read';seen.title=read.has(x.id)?'标记未读':'标记已读';seen.setAttribute('aria-label',seen.title);
  const hide=button('',()=>toggle(closed,'closed',x.id),closed.has(x.id));hide.className='action-button action-hide';hide.title=closed.has(x.id)?'恢复资源':'关闭资源';hide.setAttribute('aria-label',hide.title);links.append(star,seen,hide);body.append(links);a.append(body);return a
 }
-function sourceMenu(){const list=$('source-list');list.replaceChildren();const selected=$('source').value;for(const [id,name] of [['','全部来源'],...Object.entries(sources)]){const countPool=mode==='retail'?(data.shoppingLeads||[]):mode==='search'||mode==='vouchers'||mode==='favorites'?union():mode==='policy'?getBase():[...(data.policyBenefits||[]),...(data.officialBenefits||[]),...data.items];const n=countPool.filter(x=>!id||x.source===id).length;const b=button(name,()=>{$('source').value=id;render()},id===selected);b.append(el('b',n));list.append(b)}}
+function sourceMenu(){const list=$('source-list');list.replaceChildren();const selected=$('source').value;for(const [id,name] of [['','全部来源'],...Object.entries(sources)]){const countPool=mode==='retail'?(data.shoppingLeads||[]):mode==='search'||mode==='vouchers'||mode==='favorites'?union():(mode==='policy'||mode==='civil')?getBase():[...(data.policyBenefits||[]),...(data.policyNews||[]),...(data.officialBenefits||[]),...data.items];const n=countPool.filter(x=>!id||x.source===id).length;const b=button(name,()=>{$('source').value=id;render()},id===selected);b.append(el('b',n));list.append(b)}}
 function renderInsights(){
  const aside=$('insights'),list=$('insight-list');
  aside.hidden=mode!=='daily';
@@ -101,20 +104,37 @@ function renderOfficial(){
  $('official-verified').textContent='来源：AWS 官方文档 · 官方核验日期：'+(item.verifiedAt||'以原文为准')+' · 非 Claude API 额度';
  $('official-link').href=item.url;
 }
+
+function renderPolicyDirectory(){
+ const grid=$('policy-source-grid');
+ grid.replaceChildren();
+ if(!['policy','civil'].includes(mode))return;
+ $('policy-heading').textContent=mode==='civil'?'公务员／参公招录 · 11 市官方来源':'浙江 11 市 · 持证、毕业生与人才政策';
+ $('policy-guidance').textContent=mode==='civil'
+  ?'仅显示政府网站明确涉及公务员/参公或公务员待遇的招录。普通事业编、编外、劳务派遣不冒充公务员；历史公告不等于开放报名。'
+  :'已覆盖全部11个设区市的官方政府域名，政策类别含社工证、职业资格、大学生就业创业、人才引进和其他补贴。具体金额与申请资格以原文为准。';
+ for(const c of data.policySources||[]){
+   const a=el('a');
+   a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';
+   const name=el('b',c.name+'市');
+   const caption=el('small','官方门户 · 可核实本地细则');
+   a.append(name,caption);grid.append(a);
+ }
+}
 function render(){
- $('crumb').textContent=modes[mode];$('mobile-page-title').textContent=modes[mode];document.body.classList.toggle('search-active',mode==='search');$('heading').replaceChildren(document.createTextNode(mode==='all'?'资源雷达':modes[mode]),el('span','.'));$('subtitle').textContent=mode==='daily'?'每日甄选公开福利 · 把值得关注的好东西一次看完':mode==='hot'?'近 24 小时 AI 评分较高的资源 · 非社区热度排名':mode==='retail'?'公开商品优惠线索，尚未经过 AI 审核':mode==='vouchers'?'集中展示平台抵扣券、无门槛红包和外卖优惠，审核状态分别标注':mode==='search'?'全站搜索：AI 初筛、政策补贴及未审核购物线索':mode==='policy'?'浙江省试点 · 社工证奖励、职业技能补贴与官方政策动态':'寻找真正有价值的资源，让信息有序浮现。';
+ $('crumb').textContent=modes[mode];$('mobile-page-title').textContent=modes[mode];document.body.classList.toggle('search-active',mode==='search');$('heading').replaceChildren(document.createTextNode(mode==='all'?'资源雷达':modes[mode]),el('span','.'));$('subtitle').textContent=mode==='daily'?'每日甄选公开福利 · 把值得关注的好东西一次看完':mode==='hot'?'近 24 小时 AI 评分较高的资源 · 非社区热度排名':mode==='retail'?'公开商品优惠线索，尚未经过 AI 审核':mode==='vouchers'?'集中展示平台抵扣券、无门槛红包和外卖优惠，审核状态分别标注':mode==='search'?'全站搜索：AI 初筛、政策补贴及未审核购物线索':mode==='policy'?'浙江 11 市 · 社工证、职业技能、高校毕业生与人才补贴官方信息':mode==='civil'?'仅收录政府网站明确载明公务员／参公或公务员待遇的招录线索；报名截止与岗位性质须核实':'寻找真正有价值的资源，让信息有序浮现。';
  document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
- $('nav-count').textContent=data.items.length;$('overview').hidden=mode!=='daily';$('retail-banner').hidden=mode!=='daily';$('policy-intro').hidden=mode!=='policy';$('retail-count').textContent=(data.shoppingLeads||[]).length;$('coupon-count').textContent=union().filter(x=>offerType(x)!=='product').length;$('controls').hidden=false;$('export').disabled=false;$('content-shell').classList.toggle('daily-layout',mode==='daily');sourceMenu();renderInsights();renderOfficial();
+ $('nav-count').textContent=data.items.length;$('overview').hidden=mode!=='daily';$('retail-banner').hidden=mode!=='daily';$('policy-intro').hidden=!['policy','civil'].includes(mode);$('policy-directory').hidden=!['policy','civil'].includes(mode);$('retail-count').textContent=(data.shoppingLeads||[]).length;$('coupon-count').textContent=union().filter(x=>offerType(x)!=='product').length;$('controls').hidden=false;$('export').disabled=false;$('content-shell').classList.toggle('daily-layout',mode==='daily');sourceMenu();renderInsights();renderOfficial();renderPolicyDirectory();
  const target=$('results');target.replaceChildren();target.className='';
  let base=getBase();if(mode!=='hidden')base=base.filter(x=>!closed.has(x.id));
  if(mode==='daily'){$('total').textContent=base.length;$('deals').textContent=base.filter(x=>x.reason?.includes('优惠')||x.reason?.includes('会员')).length;$('due').textContent=base.filter(todayDue).length;$('high').textContent=base.filter(x=>x.quality===5).length;$('summary').textContent=base.length?'本期共 '+base.length+' 条精选，涵盖 '+Object.keys(groups).filter(k=>base.some(x=>x.bucket===k)).map(k=>groups[k][0]).join('、')+'。不凑数，活动细节以原平台为准。':'暂无符合精选标准的资源，晚间云端更新后可查看。'}
- const channel=$('channels');channel.replaceChildren();for(const [key,label] of (mode==='policy'?[['','全部政策']]:[['','全部分类'],...Object.entries(groups).map(([k,v])=>[k,v[0]])])){const n=base.filter(x=>!key||x.bucket===key).length;const pill=button('',()=>{bucket=key;render()},bucket===key);pill.className='channel-pill';pill.append(el('span',label,'channel-name'),el('span',n,'channel-count'));channel.append(pill)}
+ const channel=$('channels');channel.replaceChildren();for(const [key,label] of (['policy','civil'].includes(mode)?[['','全部官方信息']]:[['','全部分类'],...Object.entries(groups).map(([k,v])=>[k,v[0]])])){const n=base.filter(x=>!key||x.bucket===key).length;const pill=button('',()=>{bucket=key;render()},bucket===key);pill.className='channel-pill';pill.append(el('span',label,'channel-name'),el('span',n,'channel-count'));channel.append(pill)}
  const query=$('query').value.trim().toLowerCase(),src=$('source').value,period=Number($('period').value),minQuality=Number($('quality').value),price=$('price').value,expiry=$('expiry').value;
- let rows=base.filter(x=>(!bucket||x.bucket===bucket)&&(!src||x.source===src)&&(mode!=='policy'||!$('policy-region').value||x.locality==='省级'||(x.region||'').includes($('policy-region').value))&&(!query||[x.title,x.reason,x.region,x.audience,x.amount,x.conditions,x.application,sources[x.source],(groups[x.bucket]||groups.other)[0]].join(' ').toLowerCase().includes(query))&&(mode==='policy'||!period||stamp(x)>=Date.now()-period*3600000)&&(mode==='retail'||mode==='policy'||x.reviewStatus==='policy-reference'||x.quality>=minQuality)&&(!$('unread').checked||!read.has(x.id))&&(!price||(price==='free'&&x.price===0)||(price==='paid'&&typeof x.price==='number'&&x.price>0)||(price==='unknown'&&x.price==null))&&(!expiry||(expiry==='known'&&x.expires)||(expiry==='unknown'&&!x.expires)));
- const sort=$('sort').value;rows.sort((a,b)=>sort==='coupon'?((offerType(a)==='product')-(offerType(b)==='product')||((a.reviewStatus==='unverified')-(b.reviewStatus==='unverified'))||stamp(b)-stamp(a)):sort==='quality'?b.quality-a.quality||stamp(b)-stamp(a):sort==='expiry'?(Date.parse(a.expires)||Infinity)-(Date.parse(b.expires)||Infinity)||stamp(b)-stamp(a):stamp(b)-stamp(a));visible=rows;$('count').textContent='共 '+rows.length+' 条';$('note').textContent=(mode==='daily'?$('date').value||'等待晚间日报':mode==='all'?'近 7 天已审核资源':modes[mode])+' · '+rows.length+(mode==='retail'?' 条 · 公开购物线索，未经 AI 审核':mode==='policy'?' 条 · 政府公开来源不代表本人符合条件；按所在地和证书类别核实':mode==='vouchers'||mode==='search'?' 条 · 包含政策参考、AI 初筛和未审核线索，请按标签区分':' 条 · 插画为类别装饰，非商品实拍');
- if(!rows.length){target.append(el('div','◇  暂无符合当前条件的资源。可以调整筛选；云端按计划更新，政策官方索引可能延迟。','empty'));return}
+ let rows=base.filter(x=>(!bucket||x.bucket===bucket)&&(!src||x.source===src)&&(!['policy','civil'].includes(mode)||!$('policy-region').value||x.locality==='省级'||(x.region||'').includes($('policy-region').value))&&(!['policy','civil'].includes(mode)||!$('policy-topic').value||(x.policyType||'').includes($('policy-topic').value)||( $('policy-topic').value==='就业创业'&&/大学生|高校毕业生|创业|就业/.test(x.policyType||'')))&&(!query||[x.title,x.reason,x.region,x.audience,x.amount,x.conditions,x.application,sources[x.source],(groups[x.bucket]||groups.other)[0]].join(' ').toLowerCase().includes(query))&&(['policy','civil'].includes(mode)||!period||stamp(x)>=Date.now()-period*3600000)&&(mode==='retail'||mode==='policy'||mode==='civil'||x.reviewStatus==='policy-reference'||x.reviewStatus==='policy-news-screened'||x.quality>=minQuality)&&(!$('unread').checked||!read.has(x.id))&&(!price||(price==='free'&&x.price===0)||(price==='paid'&&typeof x.price==='number'&&x.price>0)||(price==='unknown'&&x.price==null))&&(!expiry||(expiry==='known'&&x.expires)||(expiry==='unknown'&&!x.expires)));
+ const sort=$('sort').value;rows.sort((a,b)=>sort==='coupon'?((offerType(a)==='product')-(offerType(b)==='product')||((a.reviewStatus==='unverified')-(b.reviewStatus==='unverified'))||stamp(b)-stamp(a)):sort==='quality'?b.quality-a.quality||stamp(b)-stamp(a):sort==='expiry'?(Date.parse(a.expires)||Infinity)-(Date.parse(b.expires)||Infinity)||stamp(b)-stamp(a):stamp(b)-stamp(a));visible=rows;$('count').textContent='共 '+rows.length+' 条';$('note').textContent=(mode==='daily'?$('date').value||'等待晚间日报':mode==='all'?'近 7 天已审核资源':modes[mode])+' · '+rows.length+(mode==='retail'?' 条 · 公开购物线索，未经 AI 审核':mode==='policy'||mode==='civil'?' 条 · 政府网站信息不代表可申领、开放报名或享受统一公务员待遇':mode==='vouchers'||mode==='search'?' 条 · 包含政策参考、AI 初筛和未审核线索，请按标签区分':' 条 · 插画为类别装饰，非商品实拍');
+ if(!rows.length){target.append(el('div','◇  当前筛选没有经核对的政府政策或招录线索。11市监测仍在运行；可通过下方政府门户核查最新公告。','empty'));return}
  if(mode==='daily'&&!bucket&&view==='two')target.className='group-grid';
- for(const [key,[originalName,originalEn]] of Object.entries(groups)){const name=mode==='policy'?'浙江政策补贴':originalName,en=mode==='policy'?'PUBLIC POLICY':originalEn;const list=rows.filter(x=>x.bucket===key);if(!list.length)continue;const group=el('section',null,'group'),head=el('div',null,'group-head');const pixel=el('span',null,'pix');pixel.dataset.bucket=key;head.append(pixel,el('h2',name),el('em',en));if(!bucket)head.append(button('查看本类 →',()=>{bucket=key;render()}));group.append(head);const cards=el('div',null,'cards '+view);for(const x of list)cards.append(card(x));group.append(cards);target.append(group)}
+ for(const [key,[originalName,originalEn]] of Object.entries(groups)){const name=mode==='policy'?'浙江政策补贴':mode==='civil'?'公务员／参公招录':originalName,en=mode==='policy'?'PUBLIC POLICY':mode==='civil'?'CIVIL SERVICE':originalEn;const list=rows.filter(x=>x.bucket===key);if(!list.length)continue;const group=el('section',null,'group'),head=el('div',null,'group-head');const pixel=el('span',null,'pix');pixel.dataset.bucket=key;head.append(pixel,el('h2',name),el('em',en));if(!bucket)head.append(button('查看本类 →',()=>{bucket=key;render()}));group.append(head);const cards=el('div',null,'cards '+view);for(const x of list)cards.append(card(x));group.append(cards);target.append(group)}
 }
 for(const b of document.querySelectorAll('[data-mode]'))b.addEventListener('click',()=>setMode(b.dataset.mode));
 for(const b of document.querySelectorAll('[data-view]'))b.addEventListener('click',()=>{view=b.dataset.view;store(window.matchMedia('(max-width: 760px)').matches?'mobileView':'view',view);render()});
@@ -140,7 +160,7 @@ function showSearchResults(){
 $('mobile-submit').addEventListener('click',showSearchResults);
 $('mobile-query').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();showSearchResults()}});
 
-for(const k of ['date','source','period','sort','unread','show-summary','quality','price','expiry','policy-region'])$(k).addEventListener('input',render);
+for(const k of ['date','source','period','sort','unread','show-summary','quality','price','expiry','policy-region','policy-topic'])$(k).addEventListener('input',render);
 $('advanced').addEventListener('click',()=>{const open=$('advanced-panel').hidden;$('advanced-panel').hidden=!open;$('advanced').setAttribute('aria-expanded',String(open))});
 $('reset').addEventListener('click',()=>{for(const id of ['query','mobile-query','source','period','price','expiry'])$(id).value='';$('quality').value='0';$('unread').checked=false;bucket='';if(mode==='search'){mode=returnMode;$('sort').value='latest'}render()});
 $('menu').addEventListener('click',()=>$('sidebar').classList.contains('open')?closeMenu(true):openMenu());

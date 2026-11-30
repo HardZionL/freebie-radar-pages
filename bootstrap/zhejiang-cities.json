@@ -1,0 +1,101 @@
+[
+  {
+    "id": "zj-01",
+    "name": "杭州",
+    "region": "浙江省·杭州市",
+    "officialDomain": "hangzhou.gov.cn",
+    "url": "https://www.hangzhou.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-02",
+    "name": "宁波",
+    "region": "浙江省·宁波市",
+    "officialDomain": "ningbo.gov.cn",
+    "url": "https://www.ningbo.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-03",
+    "name": "温州",
+    "region": "浙江省·温州市",
+    "officialDomain": "wenzhou.gov.cn",
+    "url": "https://www.wenzhou.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-04",
+    "name": "嘉兴",
+    "region": "浙江省·嘉兴市",
+    "officialDomain": "jiaxing.gov.cn",
+    "url": "https://www.jiaxing.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-05",
+    "name": "湖州",
+    "region": "浙江省·湖州市",
+    "officialDomain": "huzhou.gov.cn",
+    "url": "https://www.huzhou.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-06",
+    "name": "绍兴",
+    "region": "浙江省·绍兴市",
+    "officialDomain": "sx.gov.cn",
+    "url": "https://www.sx.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-07",
+    "name": "金华",
+    "region": "浙江省·金华市",
+    "officialDomain": "jinhua.gov.cn",
+    "url": "https://www.jinhua.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-08",
+    "name": "衢州",
+    "region": "浙江省·衢州市",
+    "officialDomain": "quzhou.gov.cn",
+    "url": "https://www.quzhou.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-09",
+    "name": "舟山",
+    "region": "浙江省·舟山市",
+    "officialDomain": "zhoushan.gov.cn",
+    "url": "https://www.zhoushan.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-10",
+    "name": "台州",
+    "region": "浙江省·台州市",
+    "officialDomain": "zjtz.gov.cn",
+    "url": "https://www.zjtz.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  },
+  {
+    "id": "zj-11",
+    "name": "丽水",
+    "region": "浙江省·丽水市",
+    "officialDomain": "lishui.gov.cn",
+    "url": "https://www.lishui.gov.cn/",
+    "scope": "市级及其辖区政策来源",
+    "status": "官方入口 · 动态检索不保证本市已有可申领项目"
+  }
+]
