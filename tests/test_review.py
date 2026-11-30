@@ -180,7 +180,7 @@ class TestRadar(unittest.TestCase):
             return {0:(True,4,'ai','free')}
         with patch.object(review,'request_review',side_effect=fake):
             self.assertEqual(review.review_with_retry(batch,'dummy','mimo'),{0:(True,4,'ai','free')})
-        self.assertEqual(calls,[1050,1600])
+        self.assertEqual(calls,[1900,3000])
     def test_quota(self):
         now=dt.datetime.now(UTC); items=[]
         for b in ['ai','shopping','media','other']:
