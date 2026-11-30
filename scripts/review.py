@@ -452,8 +452,7 @@ def main():
         previous.pop('review',None)
         save(args.root/'site/data.json',previous)
         save(pending_path,unreviewed)
-        print('Source-only update: '+str(len(previous['shoppingLeads']))+
-              ' safe public shopping leads; no AI request made.',flush=True)
+        print('Source-only update: queue preserved; no AI request made.',flush=True)
         return
     seen={k:v for k,v in seen.items() if (date(v) or dt.datetime.min.replace(tzinfo=UTC))>=now-dt.timedelta(days=14)}
     candidates={}
@@ -567,9 +566,9 @@ def main():
     archive=[dict(a,items=[x for x in a.get('items',[]) if x.get('officialEvidence')]) for a in old.get('daily',[]) if a['date']>= (now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()]
     # An explicit daily/initial run refreshes today's snapshot, including the
     # earlier accepted picks; the routine two-hour runs do not rewrite it.
-    if args.daily or args.bootstrap or args.retail or args.coupon_boost:
+    if args.daily or args.bootstrap or args.retail or args.coupon_boost or (legacy and any(a['date']==day for a in archive)):
         archive=[a for a in archive if a['date']!=day]
-    if (args.daily or args.bootstrap or args.retail or args.coupon_boost or now.astimezone(TZ).time()>=dt.time(20,30)) and not any(a['date']==day for a in archive):
+    if (args.daily or args.bootstrap or args.retail or args.coupon_boost or legacy and any(a['date']==day for a in old.get('daily',[])) or now.astimezone(TZ).time()>=dt.time(20,30)) and not any(a['date']==day for a in archive):
         recent=[a for a in archive if a['date']>=(now.astimezone(TZ).date()-dt.timedelta(days=3)).isoformat()]
         archive.append({'date':day,'items':select_daily(items,recent,day,now)})
     # Unreviewed public promotions are never published as shopping leads.
