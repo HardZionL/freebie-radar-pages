@@ -19,7 +19,7 @@ class TestRadar(unittest.TestCase):
             u='https://www.'+{'宁波':'ningbo.gov.cn','湖州':'huzhou.gov.cn','绍兴':'sx.gov.cn'}[city]+'/art/2026/11/'+str(len(candidates))+'.html'
             c=candidate(dict(source_id='zj-policy-index',url=u,title=name,summary='政府部门官方公告索引，条件以原文为准',
                 kind=kind,policyType='公务员招录' if kind=='recruitment' else '社工证/持证津贴',
-                policyCity=city,published_at=None),now)
+                policyCity=city,published_at=None,official_verified=True),now)
             self.assertIsNotNone(c);candidates[c['id']]=c
         selected=shortlist(candidates,6)
         self.assertEqual(len(selected),6)

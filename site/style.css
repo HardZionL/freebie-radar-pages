@@ -502,3 +502,16 @@
 .policy-source-grid a small{font-size:9px;color:#7b8499}
 @media(max-width:1100px){.policy-source-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:760px){.policy-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.policy-directory{padding:11px}.policy-selects{width:100%}.policy-selects label{min-width:0}.policy-selects select{min-width:120px}}
+
+/* Collapsed by default, truthful public item counts; zero-value sources hidden. */
+.sidebar .source-details{margin:1px 3px 8px;border:1px solid #dfe5f1;border-radius:13px;background:#fffaf4a8;overflow:hidden}
+.sidebar .source-details>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:43px;padding:9px 12px;cursor:pointer;font-size:12px;font-weight:650;color:#243d82;list-style:none}
+.sidebar .source-details>summary::-webkit-details-marker{display:none}
+.sidebar .source-details>summary:after{content:"⌄";font-size:17px;transition:transform .2s}
+.sidebar .source-details[open]>summary:after{transform:rotate(180deg)}
+.sidebar .source-details[open]>summary{border-bottom:1px solid #e9ebf3}
+.sidebar .source-details .source-list{padding:6px 5px;max-height:246px;overflow-y:auto}
+.sidebar .source-details .source-list button{font-size:11px;padding:6px 9px;min-height:32px}
+.sidebar .source-details .source-hint{font-size:10px;line-height:1.55;color:#66708b;padding:0 11px 10px;margin:2px 0}
+.sidebar .source-details .source-empty{padding:8px;color:#66708b;font-size:11px}
+@media(max-width:760px){.sidebar .source-details .source-list{max-height:38vh}}

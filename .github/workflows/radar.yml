@@ -20,6 +20,8 @@ on:
       - 'bootstrap/zhejiang-cities.json'
       - 'bootstrap/zhejiang-policies.json'
       - 'bootstrap/zhejiang-11cities-rollout.json'
+      - 'bootstrap/zhejiang-official-portals.json'
+      - 'bootstrap/source-queue-rollout.json'
   schedule:
     # Full hourly scan, plus flash scans every 15 minutes, off peak minute zero.
     - cron: '07 * * * *'
@@ -83,7 +85,7 @@ jobs:
           FETCH_TIMEOUT_MS: '15000'
           MAX_ITEMS_PER_RUN: '40'
           RADAR_BOOTSTRAP: ${{ (github.event_name == 'push' && contains(github.event.head_commit.added, 'bootstrap/initial-seed.json')) || inputs.bootstrap == true }}
-          RADAR_RETAIL: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') }}
+          RADAR_RETAIL: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') && !contains(github.event.head_commit.message, 'source-queue-rollout') }}
           RADAR_QUICK: ${{ github.event.schedule == '22,52 * * * *' || github.event.schedule == '37 * * * *' || (github.event_name == 'push' && contains(github.event.head_commit.message, 'fast-cadence-rollout')) || (github.event_name == 'push' && contains(github.event.head_commit.message, 'policy-pilot-rollout')) }}
           DATABASE_PATH: ${{ runner.temp }}/radar.db
         run: |
@@ -106,16 +108,19 @@ jobs:
         # A government-domain search hit is NOT proof of an open application or confirmed benefit.
         if: ${{ github.event.schedule == '07 * * * *' || github.event_name != 'schedule' }}
         run: python3 scripts/collect_zhejiang_policy.py "$RUNNER_TEMP/candidates.json"
+      - name: Discover official Zhejiang public policy portals and verify original articles
+        if: ${{ github.event.schedule == '07 * * * *' || github.event_name != 'schedule' }}
+        run: python3 scripts/collect_official_portals.py "$RUNNER_TEMP/candidates.json"
       - name: Review only new candidates and generate safe public snapshot
         env:
           MIMO_API_KEY: ${{ secrets.MIMO_API_KEY }}
           MIMO_MODEL: ${{ vars.MIMO_MODEL }}
           DAILY: ${{ github.event.schedule == '30 12 * * *' || inputs.daily == true }}
           BOOTSTRAP: ${{ (github.event_name == 'push' && contains(github.event.head_commit.added, 'bootstrap/initial-seed.json')) || inputs.bootstrap == true }}
-          RETAIL: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') }}
+          RETAIL: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') && !contains(github.event.head_commit.message, 'source-queue-rollout') }}
           COUPON_BOOST: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, 'coupon-ai-audit-2') }}
-          LEADS_ONLY: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'coupon-ai-audit-2') && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') }}
-          BUDGETED: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && (contains(github.event.head_commit.message, '30min-rollout') || contains(github.event.head_commit.message, 'free-community-rollout') || contains(github.event.head_commit.message, 'xhs-index-rollout') || contains(github.event.head_commit.message, 'fast-cadence-rollout') || contains(github.event.head_commit.message, 'policy-pilot-rollout') || contains(github.event.head_commit.message, 'zhejiang-11cities-rollout'))) }}
+          LEADS_ONLY: ${{ github.event_name == 'push' && !contains(github.event.head_commit.message, 'coupon-ai-audit-2') && !contains(github.event.head_commit.message, 'aws-official-now') && !contains(github.event.head_commit.message, '30min-rollout') && !contains(github.event.head_commit.message, 'free-community-rollout') && !contains(github.event.head_commit.message, 'xhs-index-rollout') && !contains(github.event.head_commit.message, 'fast-cadence-rollout') && !contains(github.event.head_commit.message, 'policy-pilot-rollout') && !contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') && !contains(github.event.head_commit.message, 'source-queue-rollout') }}
+          BUDGETED: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && (contains(github.event.head_commit.message, '30min-rollout') || contains(github.event.head_commit.message, 'free-community-rollout') || contains(github.event.head_commit.message, 'xhs-index-rollout') || contains(github.event.head_commit.message, 'fast-cadence-rollout') || contains(github.event.head_commit.message, 'policy-pilot-rollout') || contains(github.event.head_commit.message, 'zhejiang-11cities-rollout') || contains(github.event.head_commit.message, 'source-queue-rollout'))) }}
           QUICK_REVIEW: ${{ github.event.schedule == '22,52 * * * *' || github.event.schedule == '37 * * * *' || (github.event_name == 'push' && contains(github.event.head_commit.message, 'fast-cadence-rollout')) || (github.event_name == 'push' && contains(github.event.head_commit.message, 'policy-pilot-rollout')) }}
         run: |
           args=()
@@ -134,6 +139,7 @@ jobs:
           path: |
             site/data.json
             state/reviewed.json
+            state/pending.json
           retention-days: 1
           if-no-files-found: error
   publish:
@@ -154,9 +160,10 @@ jobs:
         run: |
           cp snapshot/site/data.json site/data.json
           cp snapshot/state/reviewed.json state/reviewed.json
+          cp snapshot/state/pending.json state/pending.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/data.json state/reviewed.json
+          git add site/data.json state/reviewed.json state/pending.json
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh public resource radar'
             git push
