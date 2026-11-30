@@ -4,7 +4,15 @@ const html=fs.readFileSync('site/index.html','utf8');
 const script=fs.readFileSync('site/app.js','utf8');
 const css=fs.readFileSync('site/style.css','utf8');
 const data=JSON.parse(fs.readFileSync('site/data.json','utf8'));
-const needed=['menu','drawer-close','drawer-backdrop','mobile-query','mobile-submit','mobile-update','mobile-page-title','query','sidebar','note','results'];
+const policyFixture={id:'test-zj-policy',source:'zj-policy-ningbo',title:'宁波社工证政策补贴测试记录',
+ reviewStatus:'policy-reference',quality:0,bucket:'other',offerType:'product',
+ region:'浙江省·宁波市',locality:'宁波市',policyType:'社工证',
+ published:'2025-11-13',firstSeen:'2026-11-30',validity:'本期办理时间待核实',
+ amount:'按当地实际文件核实',audience:'符合任职条件的社工',
+ conditions:'此处仅为界面测试，不代表真实申领资格。',
+ application:'咨询当地有关部门。',
+ url:'https://www.zyshgzb.gov.cn/n1/2025/1113/c461303-40602975.html'};
+const needed=['menu','drawer-close','drawer-backdrop','mobile-query','mobile-submit','mobile-update','mobile-page-title','query','sidebar','note','results','policy-intro','policy-region'];
 for(const id of needed)assert(html.includes('id="'+id+'"'),'missing '+id);
 assert(html.includes('特别感谢原作者'),'credit lost');
 assert(css.includes('@media(max-width:760px)'),'responsive missing');
@@ -49,7 +57,7 @@ function testSession(phone){
  const window={innerWidth:phone?390:1280,
   matchMedia:q=>({matches:phone?q.includes('max-width'):false}),
   addEventListener:()=>{}};
- const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve(data)}),
+ const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture]})}),
   URL,Blob,Date,Intl,console,setTimeout};
  const api=vm.runInNewContext(script+
   '\n;({inspect:()=>({mode,view,visible:visible.length}),setMode,showSearchResults})',
@@ -79,6 +87,20 @@ function testSession(phone){
  assert.equal(api.inspect().mode,'daily','clearing search should restore previous mode');
  node.query.value='京东';node.query.handlers.input();
  assert.equal(node['mobile-query'].value,'京东','sidebar search sync to mobile');
+ node['mobile-query'].value='';node['mobile-query'].handlers.input();
+ const policy=modeBtns.find(x=>x.dataset.mode==='policy');assert(policy,'Zhejiang policy navigation missing');
+ policy.click();
+ assert.equal(api.inspect().mode,'policy');
+ assert.equal(node['policy-intro'].hidden,false,'policy guidance must be visible');
+ assert.equal(api.inspect().visible,1,'policy reference must appear even at quality=0');
+ node['policy-region'].value='宁波';node['policy-region'].handlers.input();
+ assert.equal(api.inspect().visible,1,'Ningbo reference missing');
+ node['policy-region'].value='杭州';node['policy-region'].handlers.input();
+ assert.equal(api.inspect().visible,0,'region filter should not show other cities');
+ node['policy-region'].value='';node['policy-region'].handlers.input();
+ node['mobile-query'].value='社工证';node['mobile-query'].handlers.input();
+ assert.equal(api.inspect().mode,'search');
+ assert(api.inspect().visible>=1,'policy reference must be searchable');
  node['mobile-query'].value='';node['mobile-query'].handlers.input();
  const voucher=modeBtns.find(x=>x.dataset.mode==='vouchers');assert(voucher);
  voucher.click();assert.equal(api.inspect().mode,'vouchers','voucher shortcut broken');

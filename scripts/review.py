@@ -15,7 +15,10 @@ HOSTS={'linuxdo-welfare':('linux.do',),'v2ex-free':('v2ex.com',),'v2ex-deals':('
 'rss-smzdm-coupon':('smzdm.com',),'rss-smzdm-delivery':('smzdm.com',),
 'aws-official-ai':('aws.amazon.com',),'aws-quick-official':('docs.aws.amazon.com',),
 'hn-offers':('news.ycombinator.com',),'producthunt-deals':('producthunt.com',),
-'xhs-public-index':('xiaohongshu.com',),'xhs-curated':('xiaohongshu.com',),'xhs-community':('xiaohongshu.com',)}
+'xhs-public-index':('xiaohongshu.com',),'xhs-curated':('xiaohongshu.com',),'xhs-community':('xiaohongshu.com',),
+'zj-policy-index':('zj.gov.cn','ningbo.gov.cn','hangzhou.gov.cn','zhejiang.chinatax.gov.cn','zyshgzb.gov.cn'),
+'zj-policy-national':('zhejiang.chinatax.gov.cn',),
+'zj-policy-ningbo':('zyshgzb.gov.cn',),'zj-policy-hangzhou':('zyshgzb.gov.cn',)}
 BUCKETS={'ai':'AI 与开发者','shopping':'电商优惠','media':'影音会员','other':'其他福利'}
 QUOTAS={'ai':4,'shopping':3,'media':3,'other':2}
 REASONS={'free':'有明确免费领取或使用信息','discount':'有明确优惠信息，实际价格及领取资格需核实','membership':'会员活动，资格和续费条件需核实','developer':'有明确开发者福利信息'}
@@ -226,6 +229,42 @@ def select_daily(items,archive,day,now):
 def load(p,default):return json.loads(p.read_text(encoding='utf-8')) if p.exists() else default
 def save(p,data):
     p.parent.mkdir(parents=True,exist_ok=True);tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(p)
+
+# Only these editorially checked public references may skip the AI scoring path.
+# A reference means "this source discusses the policy", never "user is eligible".
+POLICY_REF_URLS={
+ 'zj-policy-national':'https://zhejiang.chinatax.gov.cn/art/2026/7/6/art_8409_84553.html',
+ 'zj-policy-ningbo':'https://www.zyshgzb.gov.cn/n1/2025/1113/c461303-40602975.html',
+ 'zj-policy-hangzhou':'https://www.zyshgzb.gov.cn/n1/2025/0529/c460527-40490428.html',
+}
+POLICY_FIELDS=('id','source','title','url','region','locality','policyType',
+               'amount','audience','conditions','application','validity','validThrough',
+               'published','verifiedAt','status','sourceKind','bucket','offerType',
+               'firstSeen','reviewStatus','quality')
+def load_policy_references(root,now):
+    seed=load(root/'bootstrap/zhejiang-policies.json',[])
+    if not isinstance(seed,list):return []
+    out=[]; used=set()
+    for raw in seed[:16]:
+        if not isinstance(raw,dict):continue
+        src=raw.get('source'); url=raw.get('url')
+        if src not in POLICY_REF_URLS or url!=POLICY_REF_URLS[src]:continue
+        if url in used or safe_url(url,src)!=url:continue
+        deadline=raw.get('validThrough')
+        try:
+            if deadline and dt.date.fromisoformat(deadline)<now.date():continue
+        except (TypeError,ValueError):continue
+        # Never allow editorial content to imply an applicant was preapproved.
+        row={k:clean(raw.get(k),650 if k in ('conditions','application') else 200)
+             for k in POLICY_FIELDS if k in raw and k not in
+             ('quality','bucket','reviewStatus','offerType','validThrough')}
+        row.update(source=src,url=url,quality=0,bucket='other',offerType='product',
+                   reviewStatus='policy-reference',validThrough=deadline)
+        row['reason']='政策参考，非申领资格核验。'+row.get('conditions','')[:300]
+        if not row.get('title') or not row.get('region') or not row.get('audience'):continue
+        used.add(url);out.append(row)
+    return out[:8]
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('raw',type=Path);ap.add_argument('--daily',action='store_true');ap.add_argument('--bootstrap',action='store_true');ap.add_argument('--retail',action='store_true');ap.add_argument('--leads-only',action='store_true');ap.add_argument('--coupon-boost',action='store_true');ap.add_argument('--budgeted',action='store_true');ap.add_argument('--quick',action='store_true');ap.add_argument('--root',type=Path,default=ROOT);args=ap.parse_args()
     now=dt.datetime.now(UTC);day=now.astimezone(TZ).date().isoformat()
@@ -242,6 +281,7 @@ def main():
         official.append({k:x[k] for k in ('id','source','bucket','title','url','reason','reviewStatus',
                  'quality','published','firstSeen','verifiedAt','expires','price','offerType') if k in x})
     official=official[:4]
+    policy_benefits=load_policy_references(args.root,now)
     rows={x['id']:x for x in old['items'] if active(x,now)}
     # Source-only leads are deliberately separate from AI-accepted public items.
     # They are never counted toward the daily digest or AI star scores.
@@ -266,6 +306,7 @@ def main():
         previous=dict(old)
         previous['shoppingLeads']=available[:60]
         previous['officialBenefits']=official
+        previous['policyBenefits']=policy_benefits
         previous['updatedAt']=iso(now)
         # Never ship operational telemetry or collector health to GitHub Pages.
         previous.pop('sources',None)
@@ -308,6 +349,15 @@ def main():
                 if keep and q>=3:
                     t={k:x[k] for k in ('id','source','title','url','published','expires','price')}
                     t.update(bucket=b,quality=q,reason=REASONS[reason],offerType=x['offerType'],reviewStatus='ai-screened',firstSeen=rows.get(x['id'],{}).get('firstSeen',iso(now)))
+                    if x['source']=='zj-policy-index':
+                        # AI checks topical relevance only, not legality, eligibility,
+                        # allocation, amount or whether the scheme remains open.
+                        t.update(reviewStatus='policy-news-screened',bucket='other',
+                                 reason='浙江政府网页索引的政策动态线索：具体申领资格、金额和期限尚未经核实，请查政府原文。',
+                                 region='浙江省（具体市县以官方公告为准）',
+                                 locality='待核实',amount='以官方公告为准',
+                                 audience='以官方公告为准',conditions='请核对是否仍在受理及证书类别。',
+                                 application='请前往官方公告查询或咨询当地主管部门。')
                     rows[x['id']]=t
                 else:rows.pop(x['id'],None)
     if pending and done==0:raise SystemExit('AI unavailable or response invalid; previous published snapshot kept.')
@@ -328,7 +378,8 @@ def main():
     # Internal review counts remain in GitHub Actions logs, not public site/data.json.
     save(args.root/'site/data.json',{'updatedAt':iso(now),'items':items,
                                     'daily':sorted(archive,key=lambda x:x['date'],reverse=True),
-                                    'shoppingLeads':leads,'officialBenefits':official})
+                                    'shoppingLeads':leads,'officialBenefits':official,
+                                    'policyBenefits':policy_benefits})
     save(args.root/'state/reviewed.json',seen)
     print('Public shopping leads (unverified): '+str(len(leads)),flush=True)
     print(f'Mode={"bootstrap" if args.bootstrap else "retail" if args.retail else "regular"}; reviewed {done}/{len(pending)} shortlisted items; {errors} batch failures; {len(items)} published items; daily={len(archive[0]["items"]) if archive else 0}.')
