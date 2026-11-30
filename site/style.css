@@ -502,3 +502,5 @@
 .policy-source-grid a small{font-size:9px;color:#7b8499}
 @media(max-width:1100px){.policy-source-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:760px){.policy-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.policy-directory{padding:11px}.policy-selects{width:100%}.policy-selects label{min-width:0}.policy-selects select{min-width:120px}}
+
+.source-fold{margin-top:12px}.source-fold summary,.policy-directory summary{cursor:pointer}.source-fold summary{padding:8px 10px}.source-fold .source-list{max-height:42vh;overflow-y:auto}.policy-directory[open] .policy-source-grid{margin-top:12px}.policy-directory summary small{display:block;margin-top:4px}
