@@ -1,0 +1,10 @@
+{
+  "purpose": "coverage-evidence-rollout",
+  "newUpstreamAdapters": 28,
+  "vendorFeeds": 3,
+  "fullReviewCap": 36,
+  "quickReviewCap": 18,
+  "policyPriority": true,
+  "publicUnreviewed": false,
+  "officialEvidenceRequired": true
+}
