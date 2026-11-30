@@ -29,11 +29,11 @@ EXTRA_ROOTS=("zj.gov.cn","zhejiang.chinatax.gov.cn",
 POLICY_SIGNAL=re.compile(
     r"(?:社会工作师|助理社会工作师|社工证|高级社会工作师|职业资格|职业技能|技能提升|"
     r"技能培训|职称|人才引进|硕士|博士|高校毕业生|应届毕业生|大学生|青年人才|"
-    r"毕业生|就业创业|创业担保贷款|租房|购房|人才安家|灵活就业|青年发展).{0,24}"
+    r"毕业生|就业创业|创业担保贷款|租房|购房|人才安家|灵活就业|青年发展|社保|医疗|育儿|生育|养老|残疾|困难群体|消费|住房|技能人才).{0,24}"
     r"(?:补贴|补助|津贴|奖励|减免|资助|贴息|申领|扶持|政策|申请|领取)|"
     r"(?:补贴|补助|津贴|奖励|减免|资助|贴息).{0,24}"
-    r"(?:社工|技能|培训|人才|毕业生|大学生|求职|创业|就业)|"
-    r"职业培训补贴|求职创业补贴|生活补贴|创业资助",re.I)
+    r"(?:社工|技能|培训|人才|毕业生|大学生|求职|创业|就业|社保|育儿|养老|住房|医疗|消费)|"
+    r"职业培训补贴|求职创业补贴|生活补贴|创业资助|消费补贴|育儿补贴|社保补贴|财政补贴|培训消费券",re.I)
 CIVIL_SIGNAL=re.compile(
     r"考试录用公务员|公务员考试录用|公务员招录|公开招录公务员|"
     r"面向社会招录公务员|公务员录用公告|聘任制公务员.{0,8}(?:招聘|招录|公告)|"
@@ -174,15 +174,18 @@ DIRECT_PORTALS=(
 )
 class PublicHTML(HTMLParser):
     def __init__(self):
-        super().__init__(convert_charrefs=True);self.links=[];self.href=None;self.parts=[];self.title=[];self.in_title=False
+        super().__init__(convert_charrefs=True);self.links=[];self.href=None;self.parts=[];self.title=[];self.in_title=False;self.body=[];self.skip=0
     def handle_starttag(self,tag,attrs):
+        if tag in ("script","style","noscript"):self.skip+=1
         if tag=="a":
             self.href=dict(attrs).get("href");self.parts=[dict(attrs).get("title") or ""]
         if tag in ("title","h1"):self.in_title=True
     def handle_data(self,data):
         if self.href:self.parts.append(data)
         if self.in_title:self.title.append(data)
+        if not self.skip and len(self.body)<10000:self.body.append(data)
     def handle_endtag(self,tag):
+        if tag in ("script","style","noscript"):self.skip=max(0,self.skip-1)
         if tag=="a" and self.href:
             self.links.append((self.href," ".join(" ".join(self.parts).split())))
             self.href=None;self.parts=[]
@@ -224,9 +227,11 @@ def verify_original(record,root=ROOT,fetcher=fetch_public_html):
     title=" ".join(" ".join(page.title).split())[:220]
     topic=classify_policy(title)
     if not topic or topic!=record["policyType"] or REJECT.search(title):return None
+    body=" ".join(" ".join(page.body).split())
+    if len(body)<200 or (not CIVIL_SIGNAL.search(body) if topic=="公务员招录" else not POLICY_SIGNAL.search(body)):return None
     # A title match is source authentication, not a finding of eligibility or current application status.
     r=dict(record);r["title"]=title[:180]
-    r["summary"]="已访问官方原网页并核对标题主题；金额、申领资格、报名状态和待遇仍须以官方正文和职位表为准。"
+    r["summary"]="已访问官方原网页并核对标题及页面主题；金额、申领资格、报名状态和待遇仍须以官方正文和职位表为准。"
     return r
 
 def main(path,now=None,root=ROOT,fetcher=None):
@@ -248,6 +253,17 @@ def main(path,now=None,root=ROOT,fetcher=None):
                 if record["url"] not in seen:
                     seen.add(record["url"]);all_rows.append(record)
     if live:
+        # Initial public official leads found during real source research. They
+        # still pass the exact same live verification and AI gate, never seed
+        # the public site directly.
+        for city,title,url in (
+            ("杭州","2026年杭州重点群体社保补贴申领指南","https://www.hhtz.gov.cn/col/col1229244342/shbx/sbblfw/art/2026/art_46562e95263d4cf59c580645d8d8d25a.html"),
+            ("省级","浙江：启动人工智能专项培训行动","https://chinajob.mohrss.gov.cn/h5/c/2026-11-26/650855.shtml"),
+        ):
+            topic=classify_policy(title) or "职业资格/技能"
+            if url not in seen:
+                all_rows.append(dict(source_id="zj-policy-index",title=title,url=url,summary="",policyCity=city,policyType=topic,kind="policy",published_at=None,expires_at=None,category="other",price=None))
+                seen.add(url)
         portals=[(c["name"],c["url"]) for c in city_sources(root)]+list(DIRECT_PORTALS)
         direct_ok=direct_fail=0
         with ThreadPoolExecutor(max_workers=4) as pool:
