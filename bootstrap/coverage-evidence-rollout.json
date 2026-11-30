@@ -6,5 +6,6 @@
   "quickReviewCap": 18,
   "policyPriority": true,
   "publicUnreviewed": false,
-  "officialEvidenceRequired": true
+  "officialEvidenceRequired": true,
+  "restoreCommunityResourcesRecoveryView": true
 }
