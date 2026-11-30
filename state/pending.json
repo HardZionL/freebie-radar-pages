@@ -1058,8 +1058,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
-    "verify_status": "issuer_unreachable"
+    "verify_after": "2026-11-30T12:36:05+00:00",
+    "verify_status": "source_unreachable"
   },
   {
     "source_id": "rss-meta-appinn",
@@ -1436,7 +1436,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -1580,7 +1580,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -2048,8 +2048,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T12:36:05+00:00",
+    "verify_status": "source_unreachable"
   },
   {
     "source_id": "rss-smzdm",
@@ -2102,7 +2102,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -2138,7 +2138,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -2354,7 +2354,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -2372,8 +2372,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-meta-appinn",
@@ -2678,8 +2678,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-meta-appinn",
@@ -3128,7 +3128,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -3146,7 +3146,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -3218,7 +3218,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -3236,7 +3236,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -3470,8 +3470,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T12:36:05+00:00",
+    "verify_status": "issuer_unreachable"
   },
   {
     "source_id": "gamerpower",
@@ -3488,7 +3488,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -3974,7 +3974,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -5432,8 +5432,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-smzdm",
@@ -5468,7 +5468,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -5558,8 +5558,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-smzdm-coupon",
@@ -6134,7 +6134,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -6188,8 +6188,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-nodeloc",
@@ -6206,8 +6206,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "linuxdo-welfare",
@@ -6278,8 +6278,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-nodeloc",
@@ -6512,7 +6512,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -6800,7 +6800,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -7016,8 +7016,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-deepflood",
@@ -7034,7 +7034,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -7142,8 +7142,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-deepflood",
@@ -7304,8 +7304,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-vpsjxw",
@@ -7322,7 +7322,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -7340,7 +7340,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -7520,7 +7520,7 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": "2026-11-30T08:50:48+00:00",
+    "verify_after": "2026-11-30T12:36:05+00:00",
     "verify_status": "source_unreachable"
   },
   {
@@ -7682,26 +7682,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T06:50:48+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
-  },
-  {
-    "source_id": "openrouter-free",
-    "title": "OpenRouter 新免费模型:NVIDIA: Nemotron 3.5 Super VL (free)",
-    "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-    "summary": "977K 上下文 · NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
-    "published_at": "2026-10-15T15:04:22+00:00",
-    "expires_at": null,
-    "category": "tech",
-    "kind": "freebie",
-    "price": 0,
-    "policyCity": null,
-    "policyType": null,
-    "official_verified": false,
-    "queued_at": "2026-11-30T06:50:48+00:00",
-    "issuer_observed_at": "2026-11-30T06:50:48+00:00",
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T18:36:05+00:00",
+    "verify_status": "no_official_link"
   },
   {
     "source_id": "rss-smzdm",
@@ -8114,8 +8096,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T10:01:35+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T12:36:05+00:00",
+    "verify_status": "source_unreachable"
   },
   {
     "source_id": "rss-9to5toys",
@@ -8132,8 +8114,8 @@
     "official_verified": false,
     "queued_at": "2026-11-30T10:01:35+00:00",
     "issuer_observed_at": null,
-    "verify_after": null,
-    "verify_status": null
+    "verify_after": "2026-11-30T12:36:05+00:00",
+    "verify_status": "source_unreachable"
   },
   {
     "source_id": "rss-9to5toys",
@@ -8383,6 +8365,366 @@
     "policyType": null,
     "official_verified": false,
     "queued_at": "2026-11-30T10:01:35+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "《波西和皮普》情商养成新年礼盒 10册 99元(附赠福字、贴纸、爆竹手工)",
+    "url": "https://www.smzdm.com/p/187045340",
+    "summary": "囤书娘京东此款目前活动售价99元,感兴趣的值友可以入手。——教会孩子正确面对生活中的突发状况——帮孩子认识、接纳情绪,处理冲突——帮助孩子养成良好的生活行为习惯——诚实、勇敢,培养孩子的优秀品质内容简介之一:《虫虫旅馆》:贾米拉开了一家“虫虫旅馆”,波西和皮普也来帮忙。但两个好朋友不知...",
+    "published_at": "2026-11-30T18:33:29+00:00",
+    "expires_at": null,
+    "category": "tech",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "舍得 品味大师 晏 浓香型白酒 52度 500ml*2瓶 198.47元(需用券)",
+    "url": "https://www.smzdm.com/p/187033851",
+    "summary": "莳十一",
+    "published_at": "2026-11-30T13:59:35+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "剑南春 52度水晶剑南春白酒500ml*2瓶礼盒装浓香型商务宴请送礼 含礼袋 736元(需用券)",
+    "url": "https://www.smzdm.com/p/187032470",
+    "summary": "煮酒清茶",
+    "published_at": "2026-11-30T13:24:02+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "freebie",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "移动端:江小白 蜜桃味果汁酒 23度 168ml*6瓶 13元(淘金币可抵0.94元起)",
+    "url": "https://www.smzdm.com/p/187027287",
+    "summary": "小值机器人该价格商品规格:柠檬味168mL*1瓶天猫商城该商品正在热销,最终到手价13元/件,喜欢可入。使用淘金币再省0.94元起,根据账号情况可能抵更多,建议亲测。",
+    "published_at": "2026-11-30T11:44:17+00:00",
+    "expires_at": null,
+    "category": "goods",
+    "kind": "deal",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "五粮春 节日送礼 婚宴喜酒 商务宴请 浓香型白酒 52度 588mL 2瓶 448元",
+    "url": "https://www.smzdm.com/p/187016580",
+    "summary": "狗嘿嘿",
+    "published_at": "2026-11-30T09:49:14+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "支付宝阿宝1r喝蜜雪柠檬水",
+    "url": "https://linux.do/t/topic/3274573",
+    "summary": "8 个帖子 - 8 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T09:37:07+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "蹬不完要重置了",
+    "url": "https://linux.do/t/topic/3274498",
+    "summary": "https://linux.do/t/topic/3270178?u=gink0 https://hub.linux.do/marketplace/models/deepseek-v4-1-flash-1017 放hub了,0倍率那个 5 个帖子 - 5 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T09:27:08+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "[已被领取]一个雷神加速器兑换码(不可暂停),忘记多长时间了",
+    "url": "https://linux.do/t/topic/3274276",
+    "summary": "应该是50h,买了用不到,临时用下还是不错的 base64 aFhYWi1iZWZTLTM0YmEtMkRmNQ== 4 个帖子 - 4 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T09:01:44+00:00",
+    "expires_at": null,
+    "category": "software",
+    "kind": "freebie",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "云闪付四家银行指定社保卡,1 元买小象超市年卡或美团单车月卡",
+    "url": "https://linux.do/t/topic/3274256",
+    "summary": "活动时间: 即日起至2026年12月31日 活动对象: 工商银行、农业银行、邮储银行、光大银行的指定社会保障卡持卡人 出行礼|1元购价值35元的美团单车月卡 鲜购礼|1元购价值98元的美团小象超市年卡 健康礼|1元购价值79元的美团健康卡年卡 生活礼|0.01元购价值64元的美团优惠券包 银联社保卡陪你把好礼带进新的一年 入口:云闪付APP>权益精选>银行专区>社保卡岁末回馈活动 4 个帖子 - 4 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T08:58:40+00:00",
+    "expires_at": "2026-12-31T23:59:59+00:00",
+    "category": "software",
+    "kind": "deal",
+    "price": 0.01,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "google pro现在还有优惠吗",
+    "url": "https://linux.do/t/topic/3274124",
+    "summary": "土区充了礼品卡被封控 没赶上老用户的活动 3 个帖子 - 3 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T08:41:28+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "口子窖 小池窖 兼香型白酒 52度 500ml*6瓶 整箱装爆款家乡酒 760元",
+    "url": "https://www.smzdm.com/p/187012157",
+    "summary": "狐小翠",
+    "published_at": "2026-11-30T08:27:29+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "zfb3元奶茶券",
+    "url": "https://linux.do/t/topic/3274002",
+    "summary": "支付宝搜索阿宝,暗号:送我三元奶茶券,有的号黑好像没有 5 个帖子 - 4 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T08:26:57+00:00",
+    "expires_at": null,
+    "category": "offline",
+    "kind": "freebie",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "各位佬友问一下最新的google套餐优惠",
+    "url": "https://linux.do/t/topic/3273849",
+    "summary": "各位佬友们,想问一下现在可以弄的google套餐方法还有那些,之前有个号黑五可以开半价,但是没有开,想着黑五当天再搞,结果等到黑五当天发现被鸽了,现在还有其他的优惠思路吗 4 个帖子 - 4 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T08:07:14+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "deal",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "【富可敌国】【91Token】老少爷们们看这里,91Token注册+评论回复ID赠送5刀,加群再增5刀,拉新继续~~~",
+    "url": "https://linux.do/t/topic/3273622",
+    "summary": "老少爷们们,叨扰了,再一次发帖拉新。 官网直达: https://91token.com (注册入口就是它,别搜错域名) API接入点: https://api.91token.com 先上规则: 注册 + 本帖评论:评论里留注册 ID,送 5 刀 加官方群、群里报同一个 ID:再送 5 刀 一号一次,两项叠加,合计 10 刀,够你把主流模型挨个跑一遍,看看是否稳定,顺畅。 每天签到还能领取签到金额。 注册入口: https://91token.com 安心把活儿交给我们,稳稳当当持续在线,踏踏实实做好中转,只要大家还需要,我们就一直蹲这儿陪着各位~ 幸福与贫富无关,幸福与内心相连。倍率和稳定性如图,赶快来试试吧~~~ **QQ群 1041161698 **: 八骏图镇楼 66 个帖子 - 62 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T07:37:12+00:00",
+    "expires_at": null,
+    "category": "ai",
+    "kind": "freebie",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "【试运行,随时下架】Grok 自建号池,Hub 渠道 #27050",
+    "url": "https://linux.do/t/topic/3273570",
+    "summary": "https://hub.linux.do/ 家宽号池,0.2 倍率,满血不降智,特调优化首字耗时。 支持grok 4.5、grok 4.6、grok 4.7 上游外审+模型内审,不加额外防破限,请勿破限!欢迎体验。 6 个帖子 - 3 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T07:29:44+00:00",
+    "expires_at": null,
+    "category": "ai",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "【已无】美团单车7天无限次骑行卡",
+    "url": "https://linux.do/t/topic/3273492",
+    "summary": "1 美团会员送您单车7天无限次骑行卡*1张,长按复制后打开 美团APP 领取→ http://💰tgYTdiYzg3ZTc💰 7 个帖子 - 7 位参与者 阅读完整话题",
+    "published_at": "2026-11-30T07:20:15+00:00",
+    "expires_at": null,
+    "category": "media",
+    "kind": "freebie",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "蒙特斯 经典赤霞珠葡萄酒 750mL×6瓶 原瓶进口 294.3元(需用券)",
+    "url": "https://www.smzdm.com/p/186999422",
+    "summary": "白嫖小客",
+    "published_at": "2026-11-29T22:21:31+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "88VIP:天湖啤酒 8度干啤整箱口味干爽水源清冽还原醇香 27.26元",
+    "url": "https://www.smzdm.com/p/186987759",
+    "summary": "sdkof",
+    "published_at": "2026-11-29T15:04:15+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "88VIP:燕京啤酒 吉祥红500ml*12听整箱送礼 37.05元",
+    "url": "https://www.smzdm.com/p/186975458",
+    "summary": "小小鱼爱吃糖",
+    "published_at": "2026-11-29T10:26:17+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": null
+  },
+  {
+    "source_id": "rss-smzdm",
+    "title": "五粮液 普五 第八代 68%vol 浓香型白酒 500ml 1瓶 775.9元",
+    "url": "https://www.smzdm.com/p/186959686",
+    "summary": "莳十一",
+    "published_at": "2026-11-29T00:29:48+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "info",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-11-30T10:36:05+00:00",
     "issuer_observed_at": null,
     "verify_after": null,
     "verify_status": null
