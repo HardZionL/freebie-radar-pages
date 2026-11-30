@@ -19,7 +19,7 @@ from collect_zhejiang_policy import canonical_gov,classify_policy,allow_roots,UT
 ROOT=Path(__file__).resolve().parents[1]
 MAX_PAGE_BYTES=500_000
 MAX_CHILDREN_PER_PORTAL=4
-MAX_FINAL_PER_RUN=18
+MAX_FINAL_PER_RUN=24
 
 class SafeRedirect(HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
@@ -86,7 +86,7 @@ class Document(HTMLParser):
 
 def portal_manifest(root=ROOT):
     info=json.loads((root/"bootstrap/zhejiang-official-portals.json").read_text(encoding="utf-8"))
-    if not isinstance(info,list) or len(info)>12:raise ValueError("Unsafe portal manifest")
+    if not isinstance(info,list) or len(info)>24:raise ValueError("Unsafe portal manifest")
     for item in info:
         if item.get("kind") not in ("portal","article") or not public_gov_page(item.get("url","")):
             raise ValueError("Untrusted official portal entry")
@@ -129,11 +129,12 @@ def verify_article(url,city,title="",getter=None):
 def discover(manifest,fetcher=None):
     fetcher=fetcher or get_html
     prospects=[]
-    for index,entry in enumerate(manifest):
+    def one(entry):
+        local=[]
         url=entry["url"];city=entry["city"]
         if entry["kind"]=="article":
-            prospects.append((city,url,entry["description"]))
-            continue
+            local.append((city,url,entry["description"]))
+            return local
         try:
             page=Document.parse(fetcher(url))
             links=0
@@ -141,10 +142,13 @@ def discover(manifest,fetcher=None):
                 if not classify_policy(title):continue
                 dest=canonical_gov(urljoin(url,raw),entry["domain"])
                 if not dest or dest==url:continue
-                prospects.append((city,dest,title));links+=1
+                local.append((city,dest,title));links+=1
                 if links>=MAX_CHILDREN_PER_PORTAL:break
         except Exception as e:
             print(f"Official Zhejiang portal {city}: {type(e).__name__}; continuing",flush=True)
+        return local
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for local in pool.map(one,manifest):prospects.extend(local)
     return prospects
 
 def main(path,now=None,fetcher=None,root=ROOT):
@@ -158,7 +162,7 @@ def main(path,now=None,fetcher=None,root=ROOT):
         if url not in known and url not in used:unique.append((city,url,title));used.add(url)
     found=[]
     with ThreadPoolExecutor(max_workers=4) as pool:
-        jobs={pool.submit(verify_article,url,city,title,fetcher):url for city,url,title in unique[:24]}
+        jobs={pool.submit(verify_article,url,city,title,fetcher):url for city,url,title in unique[:40]}
         for f in as_completed(jobs):
             r=f.result()
             if r and r["url"] not in known:found.append(r);known.add(r["url"])
