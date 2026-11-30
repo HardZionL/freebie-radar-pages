@@ -47,5 +47,82 @@
     "url": "https://www.yw.gov.cn/art/2024/12/30/art_1229420602_1816699.html",
     "kind": "article",
     "description": "义乌转发浙江高校毕业生就业创业政策原文"
+  },
+  {
+    "city": "杭州",
+    "domain": "hangzhou.gov.cn",
+    "url": "https://www.hangzhou.gov.cn/",
+    "kind": "portal",
+    "description": "杭州市政府门户公开政策"
+  },
+  {
+    "city": "宁波",
+    "domain": "ningbo.gov.cn",
+    "url": "https://www.ningbo.gov.cn/",
+    "kind": "portal",
+    "description": "宁波市政府门户公开政策"
+  },
+  {
+    "city": "温州",
+    "domain": "wenzhou.gov.cn",
+    "url": "https://www.wenzhou.gov.cn/",
+    "kind": "portal",
+    "description": "温州市政府门户公开政策"
+  },
+  {
+    "city": "嘉兴",
+    "domain": "jiaxing.gov.cn",
+    "url": "https://www.jiaxing.gov.cn/",
+    "kind": "portal",
+    "description": "嘉兴市政府门户公开政策"
+  },
+  {
+    "city": "湖州",
+    "domain": "huzhou.gov.cn",
+    "url": "https://www.huzhou.gov.cn/",
+    "kind": "portal",
+    "description": "湖州市政府门户公开政策"
+  },
+  {
+    "city": "绍兴",
+    "domain": "sx.gov.cn",
+    "url": "https://www.sx.gov.cn/",
+    "kind": "portal",
+    "description": "绍兴市政府门户公开政策"
+  },
+  {
+    "city": "金华",
+    "domain": "jinhua.gov.cn",
+    "url": "https://www.jinhua.gov.cn/",
+    "kind": "portal",
+    "description": "金华市政府门户公开政策"
+  },
+  {
+    "city": "衢州",
+    "domain": "quzhou.gov.cn",
+    "url": "https://www.quzhou.gov.cn/",
+    "kind": "portal",
+    "description": "衢州市政府门户公开政策"
+  },
+  {
+    "city": "舟山",
+    "domain": "zhoushan.gov.cn",
+    "url": "https://www.zhoushan.gov.cn/",
+    "kind": "portal",
+    "description": "舟山市政府门户公开政策"
+  },
+  {
+    "city": "台州",
+    "domain": "zjtz.gov.cn",
+    "url": "https://www.zjtz.gov.cn/",
+    "kind": "portal",
+    "description": "台州市政府门户公开政策"
+  },
+  {
+    "city": "丽水",
+    "domain": "lishui.gov.cn",
+    "url": "https://www.lishui.gov.cn/",
+    "kind": "portal",
+    "description": "丽水市政府门户公开政策"
   }
 ]
