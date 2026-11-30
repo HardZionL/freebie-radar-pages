@@ -1,5 +1,5 @@
 """First-party evidence gate. No arbitrary destinations, credentials, or bypasses."""
-import re, html
+import re, html, datetime as dt
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,urlunsplit,urljoin,urlencode
 from xml.etree import ElementTree as ET
@@ -113,7 +113,11 @@ def verify_offer(row,reader=read_page,searcher=search_issuer):
     # Government candidates have already passed the separate official original gate.
     if row['source']=='zj-policy-index':return {'status':'government_original','url':row['url']}
     original=official_url(row['url'])
-    if row['source'] in DIRECT and original:
+    observed=row.get('issuer_observed_at')
+    try:
+        fresh=dt.datetime.now(dt.timezone.utc)-dt.timedelta(hours=24)<=dt.datetime.fromisoformat(observed)<=dt.datetime.now(dt.timezone.utc)+dt.timedelta(minutes=5)
+    except (ValueError,TypeError):fresh=False
+    if row['source'] in DIRECT and original and fresh:
         # These adapters directly query the issuer's own feed/API. No inference of eligibility.
         return {'status':'issuer_feed','url':original}
     targets=[]
