@@ -42,7 +42,7 @@ jobs:
           assert '--budgeted' in w
           assert "collect_zhejiang_policy.py" in w
           assert "zhejiang-11cities-rollout.json" in w
-          from collect_zhejiang_policy import city_sources, searches, UTC
+          from scripts.collect_zhejiang_policy import city_sources, searches, UTC
           import datetime as dt
           assert len(city_sources()) == 11
           assert len(searches(dt.datetime(2026,11,30,tzinfo=UTC))) == 13
