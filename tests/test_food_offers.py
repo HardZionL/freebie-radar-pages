@@ -33,8 +33,10 @@ class FoodOffers(unittest.TestCase):
         article='<meta property="article:published_time" content="2026-11-30"><p>瑞幸抽奖免单。</p><p>沪上阿姨限时活动1元喝奶茶。</p>'
         row=verify(('奶茶优惠活动汇总',url,''),now,lambda _:article)
         self.assertIsNotNone(row)
-        self.assertIn('沪上阿姨',row['title'])
-        self.assertIsNone(verify(('瑞幸免单活动',url,''),now,lambda _: '<meta property="article:published_time" content="2026-11-30"><p>瑞幸抽奖有机会免费喝咖啡。</p>'))
+        self.assertIn('沪上阿姨',row['summary'])
+        chance=verify(('瑞幸免单活动',url,''),now,lambda _: '<meta property="article:published_time" content="2026-11-30"><p>瑞幸抽奖有机会免费喝咖啡。</p>')
+        self.assertIsNotNone(chance)
+        self.assertEqual(candidate(chance,now)['foodDeal'],'needs_review')
         self.assertEqual(high_value('沪上阿姨新品活动','沪上阿姨限时1元喝奶茶'), 'low_price')
         self.assertIsNone(high_value('瑞幸普通8折券','瑞幸抽奖有机会免费喝咖啡'))
     def test_review_gate(self):
@@ -44,4 +46,6 @@ class FoodOffers(unittest.TestCase):
         self.assertEqual(c['foodDeal'],'low_price')
         self.assertIsNone(candidate(dict(row,title='沪上阿姨普通8折券'),now))
         self.assertEqual(fair_order({c['id']:c},6)[0]['id'],c['id'])
+        self.assertEqual(candidate(dict(row,title='沪上阿姨福利汇总',summary='活动期间免费兑换奶茶，抽奖中奖后到账'),now)['foodDeal'],'needs_review')
+        self.assertIsNotNone(candidate(dict(row,title='新品活动资讯',summary='沪上阿姨限时1元喝奶茶'),now))
 if __name__=='__main__':unittest.main()

@@ -48,11 +48,7 @@ NON_CIVIL=re.compile(r"事业单位公开招聘|事业编招聘|编外招聘|劳
 # Broad single-word search, STRICT official-domain and title classification.
 # Bing interprets long whitespace-separated queries as AND terms and otherwise
 # hides legitimate subsidy / recruitment notices from public RSS altogether.
-TOPIC_QUERIES=(
-    "补贴",
-    "人才",
-    "公务员",
-)
+TOPIC_QUERIES=("补贴","人才","公务员","消费券","育儿补贴","住房补贴","助学","医保","以旧换新","交通补贴","文旅惠民","困难救助")
 PROVINCE_QUERIES=(
     ("gwy.zjks.gov.cn","公务员"),
     ("zj.gov.cn","补贴"),
@@ -97,10 +93,13 @@ def classify_policy(title,description=""):
         return "公务员招录"
     if REJECT.search(title):return None
     text=title+" "+description[:220]
-    if not POLICY_SIGNAL.search(text):return None
+    public_benefit=re.search(r'补贴|补助|消费券|惠民券|以旧换新|助学金|救助金|税费减免|免费乘车|免费开放|惠民政策',text)
+    if not POLICY_SIGNAL.search(text) and not public_benefit:return None
     if re.search(r"社工证|社会工作师|持证社区工作者|社会工作人才",text):return "社工证/持证津贴"
     if re.search(r"技能|职业资格|职业培训|职称",text):return "职业资格/技能"
     if re.search(r"创业|就业创业|大学生|高校毕业生|应届毕业生",text):return "大学生就业创业"
+    for label,pattern in (("育儿生育/托育",r"育儿|生育|托育|孕产"),("教育助学",r"助学|学生资助|教育补贴"),("住房安居",r"住房|租房|购房|公租房"),("消费券/以旧换新",r"消费券|以旧换新|家电|数码|汽车补贴"),("交通文旅惠民",r"交通|公交|地铁|文旅|旅游|景区"),("医疗医保/养老",r"医疗|医保|养老|老年"),("困难救助/民生",r"救助|低保|残疾|困难|农业|惠农|税费减免")):
+        if re.search(pattern,text):return label
     return "人才引进/其他补贴"
 
 def parse_index(xml,now,city=None,expected_domain=None,root=ROOT):
@@ -149,13 +148,13 @@ def fetch_index(query,opener=None):
         return data.decode("utf-8",errors="replace")
 
 def searches(now,root=ROOT):
-    # Scan all 11 city official portals every hour with one short query.
-    # Across three hours cover subsidies, talent and public-service recruitment.
+    # Scan all 11 city official portals once per scheduled day.
+    # Rotate the policy topic across days and cities.
     # Detailed topic relevance is determined AFTER official-domain validation.
-    topic=TOPIC_QUERIES[now.hour%len(TOPIC_QUERIES)]
-    out=[(c["name"],c["officialDomain"],f"site:{c['officialDomain']} {topic}")
-         for c in city_sources(root)]
-    # Provincial civil-service and subsidies checked at least every hour too.
+    # Daily collection: rotate by date and city, never by fixed hour.
+    out=[(c["name"],c["officialDomain"],f"site:{c['officialDomain']} {TOPIC_QUERIES[(now.date().toordinal()+i)%len(TOPIC_QUERIES)]}")
+         for i,c in enumerate(city_sources(root))]
+    # Provincial civil-service and subsidies checked daily too.
     out.extend(("省级",domain,"site:"+domain+" "+q)
                for domain,q in PROVINCE_QUERIES)
     return out

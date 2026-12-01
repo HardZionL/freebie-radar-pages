@@ -23,7 +23,7 @@ class TestZhejiangElevenCities(unittest.TestCase):
         self.assertEqual(sum(q[0]=='省级' for q in queries),2)
         self.assertTrue(all(q[1] in q[2] for q in queries))
         self.assertEqual(len(searches(now+dt.timedelta(hours=1))),13)
-        self.assertNotEqual(queries[0][2],searches(now+dt.timedelta(hours=1))[0][2])
+        self.assertNotEqual(queries[0][2],searches(now+dt.timedelta(days=1))[0][2])
     def test_strict_official_urls(self):
         self.assertEqual(canonical_gov('https://www.ningbo.gov.cn/art/2026/11/2/abc.html?tracking=1'),
                          'https://www.ningbo.gov.cn/art/2026/11/2/abc.html')
@@ -46,6 +46,9 @@ class TestZhejiangElevenCities(unittest.TestCase):
                       '公务员考试拟录用人员名单','招聘辅警待遇高于普通公务员',
                       '某招聘公告公务员考试辅导培训'):
             self.assertIsNone(classify_policy(title),title)
+    def test_broad_benefit_categories(self):
+        for title,kind in (('浙江育儿补贴申领公告','育儿生育/托育'),('杭州消费券发放公告','消费券/以旧换新'),('宁波医保补助申领','医疗医保/养老'),('金华学生助学金申领','教育助学')):
+            self.assertEqual(classify_policy(title),kind)
     def test_external_search_index_is_only_a_lead(self):
         now=dt.datetime(2026,11,30,tzinfo=UTC)
         rss='''<rss><channel>

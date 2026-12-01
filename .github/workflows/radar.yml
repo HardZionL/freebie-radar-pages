@@ -95,7 +95,7 @@ jobs:
       - name: Enrich public coupon and delivery candidates without credentials
         run: python3 scripts/collect_coupons.py "$RUNNER_TEMP/candidates.json"
       - name: Discover high-value coffee tea and restaurant offers
-        if: ${{ github.event.schedule == '07 * * * *' || github.event.schedule == '37 * * * *' || github.event_name != 'schedule' }}
+        # All scheduled scans, with bounded public searches and article reads.
         run: python3 scripts/collect_food_offers.py "$RUNNER_TEMP/candidates.json"
       - name: Monitor official AWS AI announcements and current Quick trial terms
         if: ${{ github.event.schedule == '07 * * * *' || github.event.schedule == '37 * * * *' || github.event.schedule == '30 12 * * *' || github.event_name != 'schedule' }}

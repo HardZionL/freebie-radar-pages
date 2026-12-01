@@ -11,7 +11,7 @@
   "officialEvidenceRequiredFor": "government and first-party sources; community leads require AI screening and explicit unverified conditions",
   "governmentDailyBeijing": "20:30",
   "recoveryVersion": 1,
-  "foodOffersVersion": 2,
+  "foodOffersVersion": 3,
   "foodCriteria": "free, BOGO, exceptional low price, no-minimum 5+ yuan or >=50% explicit discount; AI review >=4; no routine coupon, lottery or paid membership",
   "aiWorkers": 6,
   "aiBatchSize": 4,
@@ -19,5 +19,9 @@
   "throughputTestRevision": 2,
   "foodCoreEveryRound": true,
   "foodPublicArticleEvidence": true,
-  "foodChannelUiRevision": 2
+  "foodChannelUiRevision": 2,
+  "foodDiscoveryBroader": true,
+  "foodChancePublication": false,
+  "policyTopicExpansion": true,
+  "policyUserLeadPending": true
 }

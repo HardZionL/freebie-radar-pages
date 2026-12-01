@@ -71,3 +71,23 @@ def high_value(title,summary=''):
 
 def is_food_source(source):
     return source in FOOD_SOURCES
+
+# Discovery signals are intentionally broader than publication rules.
+DISCOVERY_SIGNAL=re.compile(r'免单|免费(?:领|喝|吃|兑|兑换|赠送|派发)|(?<![\d.])0\s*元|买\s*[一1]\s*[送赠]\s*[一1]|第二(?:杯|份)免费|无门槛|(?:券后|到手|限时|秒杀|特价|实付|兑换).{0,12}\d+(?:\.\d+)?\s*元|(?:0\.01|0\.1|1|2\.9|3\.9|4\.9)\s*元(?:喝|吃|兑|购)')
+CHANCE_SIGNAL=re.compile(r'抽奖|抽中|中奖|抽取|抽免单|随机|概率|猜拳|有机会|奖池|奖品|开奖|获胜')
+PAY_SIGNAL=re.compile(r'付费抽|消费后抽|下单抽|储值|充值|付费开卡|积分换购|积分兑换')
+def food_review_signal(title,summary=''):
+    text=normalize(title+' '+summary)
+    return bool((BRAND_RE.search(text) or GENERIC.search(text)) and DISCOVERY_SIGNAL.search(text)
+                and not re.search(r'咖啡机|咖啡豆|奶茶粉|加盟|股价|财报|招聘|账号出售|代充',normalize(title)))
+def food_public_gate(title,summary=''):
+    text=normalize(title+' '+summary)
+    if CHANCE_SIGNAL.search(text) or PAY_SIGNAL.search(text):return None
+    direct=high_value(title,summary)
+    if direct:return direct
+    # A generic headline is allowed when the body itself names a brand and a qualifying offer.
+    for clause in re.split(r'[\n。；;！？]',normalize(summary)):
+        if len(clause)<=350:
+            value=_high_value_text(clause)
+            if value:return value
+    return None

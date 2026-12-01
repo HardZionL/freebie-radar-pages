@@ -109,7 +109,7 @@ def verify_article(url,city,title="",getter=None):
         if len(body)<90:return None
         category=classify_policy(heading,body[:300]) or classify_policy(title,body[:300])
         if not category:return None
-        if not any(word in body for word in ("补贴","申领","资助","奖励","津贴","人才","考录","公务员","招聘")):
+        if not any(word in body for word in ("补贴","申领","资助","奖励","津贴","人才","考录","公务员","招聘","消费券","以旧换新","救助","减免","惠民","免费")):
             return None
         if category=="公务员招录" and not __import__("collect_zhejiang_policy").CIVIL_SIGNAL.search(heading):
             # A generic institution mentioning civil-service work in its body
@@ -151,12 +151,41 @@ def discover(manifest,fetcher=None):
         for local in pool.map(one,manifest):prospects.extend(local)
     return prospects
 
+def submitted_public_links(root,now,reader=None):
+    """Unverified public submissions are discovery only. No login or bypass.
+    Read once during daily policy collection, follow only allowlisted original
+    Zhejiang government article links; never publish a WeChat claim itself."""
+    from collect_zhejiang_policy import city_sources
+    from collect_food_offers import fetch as public_fetch
+    reader=reader or public_fetch
+    try: seeds=json.loads((root/"bootstrap/policy-public-leads.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):return []
+    out=[]
+    for entry in seeds[:5]:
+        try:
+            day=dt.date.fromisoformat(entry["submitted"])
+            url=entry["url"];p=urlsplit(url)
+            if (now.date()-day).days not in range(0,8):continue
+            if p.scheme!="https" or p.hostname!="mp.weixin.qq.com" or p.username or p.password or p.port or p.query or p.fragment or not re.fullmatch(r"/s/[A-Za-z0-9_-]{8,64}",p.path):continue
+            page=Document.parse(reader(url))
+            for label,href in page.anchors[:300]:
+                dest=canonical_gov(urljoin(url,href))
+                if not dest:continue
+                host=urlsplit(dest).hostname
+                city=next((c["name"] for c in city_sources(root) if host==c["officialDomain"] or host.endswith("."+c["officialDomain"])),"省级")
+                out.append((city,dest,label))
+                if len(out)>=4:break
+            print("POLICY_SUBMISSION "+json.dumps({"status":"official_links_found" if out else "no_official_links","links":len(out)}),flush=True)
+        except Exception as exc:
+            print("POLICY_SUBMISSION "+json.dumps({"status":"source_unavailable","reason":type(exc).__name__}),flush=True)
+    return out[:4]
+
 def main(path,now=None,fetcher=None,root=ROOT):
     now=now or dt.datetime.now(UTC)
     raw=json.loads(path.read_text(encoding="utf-8"))
     known={x.get("url") for x in raw.get("items",[])}
     entries=portal_manifest(root)
-    prospects=discover(entries,fetcher)
+    prospects=submitted_public_links(root,now)+discover(entries,fetcher)
     unique=[];used=set()
     for city,url,title in prospects:
         if url not in known and url not in used:unique.append((city,url,title));used.add(url)
