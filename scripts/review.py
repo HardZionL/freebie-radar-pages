@@ -7,6 +7,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 from zoneinfo import ZoneInfo
 from collect_zhejiang_policy import city_sources
 from verify_offers import verify_batch, official_url, DIRECT
+from expiry import deadline as offer_deadline, is_expired, annotate
 from food_offers import high_value, is_food, is_food_source, food_review_signal, food_public_gate, CHANCE_SIGNAL, PAY_SIGNAL
 ROOT=Path(__file__).resolve().parents[1]
 UTC=dt.timezone.utc
@@ -111,7 +112,7 @@ def candidate(r,now):
     food_context=is_food_source(src) or is_food(title) or food_review_signal(title,summary)
     if not url or not title or '[已隐藏]' in title: return None
     if BLOCK.search(title) and not (src!='zj-policy-index' and food_context and not BLOCK.search(re.sub(r'抽奖|抽选','',title))):return None
-    pub=date(r.get('published_at')); exp=date(r.get('expires_at'))
+    pub=date(r.get('published_at')); exp=offer_deadline(dict(r,title=title,summary=summary),now)
     if exp and exp<=now or pub and (pub<now-dt.timedelta(days=90 if src=='openrouter-free' else 45 if src=='zj-policy-index' else 7) or pub>now+dt.timedelta(days=1)): return None
     price=r.get('price'); price=round(price,2) if type(price) in (int,float) and math.isfinite(price) and 0<=price<=100000 else None
     row={'id':digest_key(url),'source':src,'title':title,'url':url,'summary':summary,'published':iso(pub) if pub else None,'expires':iso(exp) if exp else None,'price':price,'category':r.get('category'),'kind':r.get('kind')}
@@ -208,7 +209,7 @@ def review_with_retry(batch,key,model):
     except ValueError:
         return request_review(batch,key,model,max_tokens=3000)
 def active(r,now):
-    exp=date(r.get('expires')); start=date(r.get('published')) or date(r.get('firstSeen'))
+    exp=offer_deadline(r,now); start=date(r.get('published')) or date(r.get('firstSeen'))
     return (not exp or exp>now) and bool(start and start>=now-dt.timedelta(days=90 if r.get('source')=='openrouter-free' else 7))
 def publishable_reviewed(row):
     """Preserve accepted community items without implying issuer verification."""
@@ -235,7 +236,7 @@ def label_reviewed(row):
     return row
 
 def retain_reviewed(items,now):
-    return {x['id']:label_reviewed(x) for x in items if publishable_reviewed(x) and active(x,now)}
+    return {x['id']:annotate(label_reviewed(x),now) for x in items if publishable_reviewed(x) and active(x,now) and not is_expired(x,now)}
 
 def merge_reviewed_days(archives,now):
     cutoff=(now.astimezone(TZ).date()-dt.timedelta(days=14)).isoformat()
@@ -245,7 +246,7 @@ def merge_reviewed_days(archives,now):
             if not isinstance(day,dict) or not isinstance(day.get('date'),str) or day['date']<cutoff:continue
             rows=days.setdefault(day['date'],{})
             for x in day.get('items',[]):
-                if publishable_reviewed(x):rows[x['id']]=label_reviewed(x)
+                if publishable_reviewed(x):rows[x['id']]=annotate(label_reviewed(x),now)
     return [{'date':day,'items':list(rows.values())} for day,rows in sorted(days.items(),reverse=True) if rows]
 
 def recovery_inputs(snapshot,now):
@@ -376,7 +377,7 @@ def load_policy_references(root,now):
         if url in used or safe_url(url,src)!=url:continue
         deadline=raw.get('validThrough')
         try:
-            if deadline and dt.date.fromisoformat(deadline)<now.date():continue
+            if deadline and dt.date.fromisoformat(deadline)<now.astimezone(TZ).date():continue
         except (TypeError,ValueError):continue
         # Never allow editorial content to imply an applicant was preapproved.
         row={k:clean(raw.get(k),650 if k in ('conditions','application') else 200)
@@ -386,7 +387,8 @@ def load_policy_references(root,now):
                    reviewStatus='policy-reference',validThrough=deadline)
         row['reason']='政策参考，非申领资格核验。'+row.get('conditions','')[:300]
         if not row.get('title') or not row.get('region') or not row.get('audience'):continue
-        used.add(url);out.append(row)
+        if is_expired(row,now):continue
+        used.add(url);out.append(annotate(row,now))
     return out[:12]
 
 def load_city_directory(root):
@@ -498,6 +500,8 @@ def main():
         if not isinstance(x,dict) or x.get('reviewStatus')!='official-confirmed':continue
         if x.get('source')!='aws-quick-official' or safe_url(x.get('url'),'aws-quick-official')!=x.get('url'):continue
         if not date(x.get('verifiedAt')) or date(x.get('verifiedAt'))<now-dt.timedelta(days=14):continue
+        if is_expired(x,now):continue
+        x=annotate(x,now)
         official.append({k:x[k] for k in ('id','source','bucket','title','url','reason','reviewStatus',
                  'quality','published','firstSeen','verifiedAt','expires','price','offerType') if k in x})
     official=official[:4]
@@ -516,8 +520,9 @@ def main():
         if (x.get('source')=='zj-policy-index'
             and x.get('reviewStatus')=='policy-news-screened'
             and safe_url(x.get('url'),x.get('source'))==x.get('url')
-            and date(x.get('firstSeen')) and date(x['firstSeen'])>=now-dt.timedelta(days=45)):
-            rows[x['id']]=x
+            and date(x.get('firstSeen')) and date(x['firstSeen'])>=now-dt.timedelta(days=45)
+            and not is_expired(x,now)):
+            rows[x['id']]=annotate(x,now)
     # Source-only leads are deliberately separate from AI-accepted public items.
     # They are never counted toward the daily digest or AI star scores.
     leads={x['id']:x for x in old.get('shoppingLeads',[])
@@ -544,6 +549,7 @@ def main():
         # Do not publish any candidate before an AI review.
         previous['items']=[x for x in rows.values() if x.get('source')!='zj-policy-index']
         previous['daily']=archive
+        previous['policyNews']=[x for x in rows.values() if x.get('source')=='zj-policy-index' and not is_expired(x,now)]
         previous['communityRecoveryVersion']=1
         previous['shoppingLeads']=[]
         previous['officialBenefits']=official
@@ -676,6 +682,7 @@ def main():
         previous=dict(old)
         previous['items']=[x for x in rows.values() if x.get('source')!='zj-policy-index']
         previous['daily']=archive
+        previous['policyNews']=[x for x in rows.values() if x.get('source')=='zj-policy-index' and not is_expired(x,now)]
         previous['communityRecoveryVersion']=1
         previous['shoppingLeads']=[]
         previous['policyBenefits']=policy_benefits
@@ -687,10 +694,10 @@ def main():
     policy_news=sorted(
         (x for x in rows.values() if x.get('source')=='zj-policy-index'
          and x.get('reviewStatus')=='policy-news-screened'
-         and date(x.get('firstSeen')) and date(x['firstSeen'])>=now-dt.timedelta(days=45)),
+         and date(x.get('firstSeen')) and date(x['firstSeen'])>=now-dt.timedelta(days=45) and not is_expired(x,now)),
         key=lambda x:x.get('firstSeen',''),reverse=True)[:120]
     items=sorted(
-        (x for x in rows.values() if x.get('source')!='zj-policy-index'),
+        (x for x in rows.values() if x.get('source')!='zj-policy-index' and not is_expired(x,now)),
         key=lambda x:(x.get('published') or x['firstSeen'],x['quality']),reverse=True)[:900]
     # An explicit daily/initial run refreshes today's snapshot, including the
     # earlier accepted picks; the routine two-hour runs do not rewrite it.

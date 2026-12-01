@@ -38,8 +38,8 @@ class TestRadar(unittest.TestCase):
     def test_policy_references_are_region_bound_not_eligibility_claims(self):
         at=dt.datetime(2026,11,30,tzinfo=UTC)
         policies=load_policy_references(ROOT,at)
-        self.assertEqual(len(policies),6)
-        self.assertEqual({x['locality'] for x in policies},{'省级','杭州市','宁波市','温州市','湖州市'})
+        self.assertEqual(len(policies),3)
+        self.assertEqual({x['locality'] for x in policies},{'省级','杭州市','宁波市'})
         self.assertTrue(all(x['quality']==0 and x['reviewStatus']=='policy-reference' for x in policies))
         self.assertTrue(all('资格' in x['reason'] or '条件' in x['reason'] for x in policies))
         self.assertTrue(any('社工证不自动' in x['conditions'] for x in policies))

@@ -10,12 +10,12 @@ const recruitmentFixture={
  reviewStatus:'policy-reference',quality:0,bucket:'other',offerType:'product',
  categoryType:'recruitment',region:'浙江省·湖州市',locality:'湖州市',policyType:'公务员招录',
  published:'2026-11-05',firstSeen:'2026-11-30',
- status:'报名已截止 · 官方历史公告',
+ status:'招录线索 · 资格待核',
  recruitmentType:'公务员及参公人员需按具体职位表区分',
  audience:'满足官方职位报名条件者',
  amount:'具体工资按照岗位法定规定执行',
  conditions:'不代表当前开放报名。',
- application:'报名已截止，后续考试通知以政府官网为准。',
+ application:'报名状态以政府官网为准。',
  url:'https://zzb.huzhou.gov.cn/gbgz/gwykl/zkgg/20261105/i4154508.html'};
 const policyFixture={id:'test-zj-policy',source:'zj-policy-ningbo',title:'宁波社工证政策补贴测试记录',
  reviewStatus:'policy-reference',quality:0,bucket:'other',offerType:'product',
@@ -73,7 +73,7 @@ function testSession(phone){
  const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture,recruitmentFixture],policyNews:[],policySources:policyCities})}),
   URL,Blob,Date,Intl,console,setTimeout};
  const api=vm.runInNewContext(script+
-  '\n;({inspect:()=>({mode,view,visible:visible.length}),setMode,showSearchResults})',
+  '\n;({inspect:()=>({mode,view,visible:visible.length}),setMode,showSearchResults,usable,deadlineMs})',
   env,{timeout:10000});
  return {node,body,api,modeBtns,viewBtns,stored};
 }
@@ -81,6 +81,11 @@ function testSession(phone){
  const {node,body,api,modeBtns,viewBtns,stored}=testSession(true);
  for(let i=0;i<12;i++)await Promise.resolve();
  assert.equal(api.inspect().mode,'daily','default homepage must be daily');
+ assert.equal(api.usable({expires:'2026-12-01T04:00:00Z'},Date.parse('2026-12-01T04:00:00Z')),false);
+ assert.equal(api.usable({validThrough:'2026-12-01'},Date.parse('2026-12-01T15:59:59Z')),true);
+ assert.equal(api.usable({validThrough:'2026-12-01'},Date.parse('2026-12-01T16:00:00Z')),false);
+ assert.equal(api.usable({status:'报名已截止 · 官方历史公告'}),false);
+ assert.equal(api.usable({}),true);
  assert(html.includes('<details id="source-details" class="source-details">'),'source list needs native collapsed details');
  assert(!html.includes('<details id="source-details" class="source-details" open'),'source list must start collapsed');
  assert(!script.includes("if(mode==='retail')return data.shoppingLeads||[]"),'unreviewed source must not be retail mode');

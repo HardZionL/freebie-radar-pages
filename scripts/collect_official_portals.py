@@ -14,6 +14,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit
 from urllib.request import Request,build_opener,HTTPRedirectHandler
+from expiry import explicit_deadline
 from collect_zhejiang_policy import canonical_gov,classify_policy,allow_roots,UTC
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -121,7 +122,7 @@ def verify_article(url,city,title="",getter=None):
               if category=="公务员招录" else
               "已从政府官方域名读取政策原文；具体补贴金额、资格、申领期限、地方执行口径须核对官方公告。"),
           "policyCity":city,"policyType":category,"kind":"recruitment" if category=="公务员招录" else "policy",
-          "official_verified":True,"published_at":None,"expires_at":None,
+          "official_verified":True,"published_at":None,"expires_at":(end.isoformat() if (end:=explicit_deadline(heading) or explicit_deadline(body)) else None),
           "category":"other","price":None,"is_free":False,"score":0}
     except Exception as e:
         return None

@@ -7,6 +7,7 @@ from urllib.parse import urlsplit,urlunsplit,urljoin,urlencode,parse_qs
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
+from expiry import explicit_deadline
 from food_offers import BRAND_GROUPS, BRAND_RE, high_value, is_food, normalize, RISK, food_review_signal, DISCOVERY_SIGNAL, CHANCE_SIGNAL
 from collect_xhs_index import indexed_note
 UTC=dt.timezone.utc
@@ -159,7 +160,7 @@ def verify(record,now,reader=fetch):
         display=title[:180]
     except Exception:return None
     return dict(source_id=source,title=display,url=url,
-                summary=body[:700],published_at=date.isoformat(),expires_at=None,
+                summary=body[:700],published_at=date.isoformat(),expires_at=(end.isoformat() if (end:=explicit_deadline(title,date) or (explicit_deadline(body,date) if not re.search(r'汇总|合集|多家|多款',title) else None)) else None),
                 category='goods',kind='deal',price=None)
 
 def review_passage(page,title,now):
