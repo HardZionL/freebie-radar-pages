@@ -11,6 +11,12 @@ class ExpiryTests(unittest.TestCase):
         self.assertTrue(is_expired({'title':'报名截止时间：12月1日12:00'},now))
         self.assertFalse(is_expired({'validThrough':'2026-12-01'},now))
         self.assertTrue(is_expired({'validThrough':'2026-12-01'},dt.datetime(2026,12,1,16,tzinfo=UTC)))
+    def test_adjacent_clock_variants(self):
+        now=dt.datetime(2026,12,1,5,tzinfo=UTC)
+        for text in ('报名截止时间：12月1日12:00','活动截止12月1日 12:00','兑换截止12月1日12时','领取截止2026-12-01 12:00','12月1日12:00报名截止'):
+            self.assertEqual(explicit_deadline(text,now),dt.datetime(2026,12,1,4,tzinfo=UTC),text)
+        self.assertEqual(explicit_deadline('活动截止12月11日12时30分',now),dt.datetime(2026,12,11,4,30,tzinfo=UTC))
+        self.assertEqual(explicit_deadline('11月30日-12月3日奶茶活动汇总',now),dt.datetime(2026,12,3,16,tzinfo=UTC))
     def test_no_invented_deadline(self):
         now=dt.datetime(2026,12,1,5,tzinfo=UTC)
         for text in ('12月1日发布新品','截至11月30日销量突破百万','奶茶优惠活动','活动截止12月1日；领取截止12月3日'):

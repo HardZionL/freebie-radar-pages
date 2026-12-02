@@ -24,6 +24,7 @@
   "foodChancePublication": false,
   "policyTopicExpansion": true,
   "policyUserLeadPending": true,
-  "expiryPolicyVersion": 1,
-  "expiryPolicy": "Explicit end date/time only; Beijing day boundary; hide across all views and preserve historical archives; no expired registration links"
+  "expiryPolicyVersion": 2,
+  "expiryPolicy": "Explicit end date/time only; Beijing day boundary; hide across all views and preserve historical archives; no expired registration links",
+  "expiryClockBoundaryFix": true
 }
