@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:51:03+00:00",
+  "updatedAt": "2026-12-05T20:58:13+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -14410,23 +14410,6 @@
       "offerType": "product",
       "reviewStatus": "ai-screened",
       "firstSeen": "2026-11-28T21:16:29+00:00",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "d343c09895a85e25ba609853ae69f49cdf83181af3cd84bd1883bb694304f1e3",
-      "source": "rss-smzdm",
-      "title": "巴拉巴拉 婴儿连体衣轻薄羽绒服 123.4元(需用券)",
-      "url": "https://www.smzdm.com/p/186950128",
-      "published": "2026-11-28T20:51:31+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-11-28T13:32:19+00:00",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
