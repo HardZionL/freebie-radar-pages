@@ -25,8 +25,10 @@ function applyTheme(next){
  const root=document.documentElement||document.body;
  if(root&&root.dataset)root.dataset.theme=theme;
  if(document.body&&document.body.dataset)document.body.dataset.theme=theme;
- const btn=$('theme-toggle');
- if(btn){btn.setAttribute('aria-pressed',String(theme==='dark'));btn.textContent=theme==='dark'?'☀ 浅色':'☾ 深色'}
+ for(const id of ['theme-toggle','mobile-theme']){
+  const btn=$(id);
+  if(btn){btn.setAttribute('aria-pressed',String(theme==='dark'));btn.textContent=theme==='dark'?'☀ 浅色':'☾ 深色'}
+ }
  store('theme',theme);
 }
 applyTheme(theme);
@@ -375,6 +377,7 @@ $('mobile-query').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDe
 
 for(const k of ['date','source','period','obtain','sort','unread','show-summary','quality','price','expiry','policy-region','policy-topic'])$(k).addEventListener('input',render);
 $('theme-toggle').addEventListener('click',()=>applyTheme(theme==='dark'?'light':'dark'));
+$('mobile-theme').addEventListener('click',()=>applyTheme(theme==='dark'?'light':'dark'));
 $('advanced').addEventListener('click',()=>{const open=$('advanced-panel').hidden;$('advanced-panel').hidden=!open;$('advanced').setAttribute('aria-expanded',String(open))});
 $('reset').addEventListener('click',resetFilters);
 $('menu').addEventListener('click',()=>$('sidebar').classList.contains('open')?closeMenu(true):openMenu());

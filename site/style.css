@@ -620,3 +620,17 @@ body[data-theme=dark] .mobile-menu,body[data-theme=dark] .mobile-search-band,bod
 body[data-theme=dark] .mobile-search-band input{color:#eef3ff}
 body[data-theme=dark] .mobile-statusline #mobile-update{color:#9db9ff}
 body[data-theme=dark] .top-actions .top-link,body[data-theme=dark] .top-actions button{background:#1b2335;border-color:#313d5b;color:#c7d8ff}
+body[data-theme=dark] .retail-banner button{background:#222c44;border-color:#3a4b73;color:#c9daff}
+body[data-theme=dark] .retail-banner button:hover{background:#2b3857;border-color:#536ba3}
+body[data-theme=dark] .metrics .metric-card:before{opacity:.18}
+body[data-theme=dark] .metrics .tone-blue{--accent:#82abff}
+body[data-theme=dark] .metrics .tone-coral{--accent:#f39487}
+body[data-theme=dark] .metrics .tone-amber{--accent:#f2be63}
+body[data-theme=dark] .metrics .tone-rose{--accent:#eb8fb4}
+.mobile-status-actions{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto}
+@media(max-width:760px){
+ body[data-theme=dark] .sidebar{background:linear-gradient(167deg,#171e2d 0%,#141a28 70%,#121724 100%);border-color:#2c3752}
+ body[data-theme=dark] .sidebar .brand{border-bottom-color:#2a344c}
+ body[data-theme=dark] .sidebar .brand strong{color:#c9daff}
+ body[data-theme=dark] .sidebar nav button[aria-pressed=true]{background:linear-gradient(101deg,#24355e,#1f2b49);box-shadow:inset 3px 0 #7ea3ff}
+}
