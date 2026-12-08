@@ -73,7 +73,7 @@ function testSession(phone){
  const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture,recruitmentFixture],policyNews:[],policySources:policyCities})}),
   URL,Blob,Date,Intl,console,setTimeout};
  const api=vm.runInNewContext(script+
-  '\n;({inspect:()=>({mode,view,visible:visible.length}),setMode,showSearchResults,usable,deadlineMs})',
+  '\n;({inspect:()=>({mode,view,visible:visible.length,theme}),setMode,showSearchResults,usable,deadlineMs,itemObtain,relTime,buildPreferenceMultipliers,applyTheme})',
   env,{timeout:10000});
  return {node,body,api,modeBtns,viewBtns,stored};
 }
@@ -150,5 +150,23 @@ function testSession(phone){
  for(let i=0;i<12;i++)await Promise.resolve();
  assert.equal(desktop.api.inspect().mode,'daily');
  assert.equal(desktop.api.inspect().view,'two','desktop preference must stay separate');
+ // Upstream v1.5.0+ UI enhancements: obtain filter, active chips, theme toggle, like preference, relTime, RSS
+ assert(html.includes('href="rss.xml"'),'static RSS entry missing');
+ assert.equal(desktop.api.itemObtain({title:'AWS 30 天免费试用'}),'trial');
+ assert.equal(desktop.api.itemObtain({title:'Epic 喜加一免费领取'}),'free');
+ assert.equal(desktop.api.itemObtain({title:'抽奖送月卡'}),'lottery');
+ assert.equal(desktop.api.relTime(new Date(Date.now()-5*60000).toISOString()),'5 分钟前');
+ desktop.node['theme-toggle'].click();
+ assert.equal(desktop.api.inspect().theme,'dark','theme toggle should switch to dark');
+ assert.equal(desktop.stored['radar.editorial.theme'],'"dark"');
+ desktop.node['theme-toggle'].click();
+ assert.equal(desktop.api.inspect().theme,'light','theme toggle should switch back to light');
+ desktop.node.obtain.value='clean';desktop.node.obtain.handlers.input();
+ assert.equal(desktop.node['active-filters'].hidden,false,'active filter chips should show when obtain filter is set');
+ desktop.node.reset.click();
+ assert.equal(desktop.node.obtain.value,'','reset should clear obtain filter');
+ assert.equal(desktop.node['active-filters'].hidden,true,'active filter chips should hide after reset');
+ desktop.node.sort.value='prefer';desktop.node.sort.handlers.input();
+ assert(desktop.api.inspect().visible>=0,'prefer sort must render cleanly');
  console.log('Mobile search, drawer, navigation, rendering, preferences and privacy: PASS');
 })().catch(e=>{console.error(e);process.exitCode=1});

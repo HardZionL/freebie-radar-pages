@@ -57,7 +57,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: ZiChuanLan/freebie-radar
-          ref: 9191745d6368ca34b89f436abe2df66b9dd17d6e
+          ref: b37dd84d85ae45f8617517616f662105c49454f5
           path: _upstream
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -147,6 +147,7 @@ jobs:
           name: radar-snapshot
           path: |
             site/data.json
+            site/rss.xml
             state/reviewed.json
             state/pending.json
           retention-days: 1
@@ -168,11 +169,13 @@ jobs:
       - name: Save public snapshot and dedup state
         run: |
           cp snapshot/site/data.json site/data.json
+          if [[ -f snapshot/site/rss.xml ]]; then cp snapshot/site/rss.xml site/rss.xml; fi
           cp snapshot/state/reviewed.json state/reviewed.json
           cp snapshot/state/pending.json state/pending.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/data.json state/reviewed.json state/pending.json
+          if [[ -f site/rss.xml ]]; then git add site/rss.xml; fi
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh public resource radar'
             git push

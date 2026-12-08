@@ -12,12 +12,12 @@ const quick = process.env.RADAR_QUICK === 'true';
 const maxPerSource = bootstrap ? 40 : retail ? 35 : quick ? 10 : 20;
 const regular = [
   'linuxdo-welfare','v2ex-free','v2ex-deals','rss-smzdm','rss-fuliba',
-  'rss-ithome','openrouter-free','rss-nodeseek','epic-free','gamerpower',
+  'rss-ithome','openrouter-free','rss-llm-intel','rss-nodeseek','epic-free','gamerpower',
   'rss-meta-appinn','rss-sharewareonsale','rss-giveawayoftheday',
   'rss-isthereanydeal','rss-9to5toys',
 ];
 const fast = ['linuxdo-welfare','v2ex-free','v2ex-deals','rss-smzdm',
-  'openrouter-free','rss-nodeseek','rss-meta-appinn'];
+  'openrouter-free','rss-llm-intel','rss-nodeseek','rss-meta-appinn'];
 const extended = [
  ['rss-deepflood','rss-nodeloc','rss-lowendtalk','rss-lowendspirit','rss-vpsgo','rss-vpsjxw','rss-laozuo','rss-veidc','rss-vpser','rss-banwagong'],
  ['steam-free','gog-free','cheapshark-free','rss-itch-free','gamerpower-loot','rss-indiegamebundles','rss-freesteamkeys','rss-ggdeals','rss-keylol'],
@@ -65,6 +65,6 @@ for(const id of ids){
   await sleep(300);
 }
 for(const id of [...regular,...initialOnly])if(!ids.includes(id))results.push({id,status:'not_scheduled',fetched:null,inserted:null});
-const items=all("SELECT source_id,title,url,summary,published_at,expires_at,category,kind,price,is_free,score FROM items WHERE status='active'");
+const items=all("SELECT source_id,title,url,url_key,title_key,summary,published_at,expires_at,category,kind,obtain,price,is_free,score FROM items WHERE status='active' AND id NOT IN (SELECT item_id FROM blocked_items)");
 writeFileSync(output,JSON.stringify({items,sources:results,bootstrap,retail}));
 if(!results.some(r=>r.status==='ok'||r.status==='degraded')) console.warn('All upstream adapters failed; continue independent discovery and retained queue.');
