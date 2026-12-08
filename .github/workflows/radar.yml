@@ -76,6 +76,7 @@ jobs:
       - name: Collect only selected sources, without AI credentials
         working-directory: _upstream
         env:
+          TZ: Asia/Shanghai
           NODE_ENV: production
           SITE_MODE: selfhost
           ENABLE_SCHEDULER: 'false'

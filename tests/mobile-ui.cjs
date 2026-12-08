@@ -73,7 +73,7 @@ function testSession(phone){
  const env={document,window,localStorage,fetch:()=>Promise.resolve({ok:true,json:()=>Promise.resolve({...data,policyBenefits:[policyFixture,recruitmentFixture],policyNews:[],policySources:policyCities})}),
   URL,Blob,Date,Intl,console,setTimeout};
  const api=vm.runInNewContext(script+
-  '\n;({inspect:()=>({mode,view,visible:visible.length,theme}),setMode,showSearchResults,usable,deadlineMs,itemObtain,relTime,buildPreferenceMultipliers,applyTheme})',
+  '\n;({inspect:()=>({mode,view,visible:visible.length,theme}),setMode,showSearchResults,usable,deadlineMs,todayDue,expiringSoon,itemObtain,relTime,buildPreferenceMultipliers,applyTheme})',
   env,{timeout:10000});
  return {node,body,api,modeBtns,viewBtns,stored};
 }
@@ -168,5 +168,15 @@ function testSession(phone){
  assert.equal(desktop.node['active-filters'].hidden,true,'active filter chips should hide after reset');
  desktop.node.sort.value='prefer';desktop.node.sort.handlers.input();
  assert(desktop.api.inspect().visible>=0,'prefer sort must render cleanly');
+ // Expiring soon (72h window aligned with upstream urgent preset) & UTC 23:59:59 boundary
+ const refNow=Date.parse('2026-12-08T07:45:00Z');
+ assert.equal(desktop.api.todayDue({expires:'2026-12-08T23:59:59Z'},refNow),true,'UTC end-of-day within 24h must count as todayDue');
+ assert.equal(desktop.api.expiringSoon({expires:'2026-12-10T16:00:00Z'},refNow),true,'item within 72h must appear in deadline view');
+ assert.equal(desktop.api.expiringSoon({expires:'2026-12-14T15:59:00Z'},refNow),false,'item beyond 72h must not appear in deadline view');
+ assert.equal(desktop.api.expiringSoon({expires:'2026-12-08T07:00:00Z'},refNow),false,'expired item must not appear in deadline view');
+ desktop.api.setMode('deadline');
+ assert.equal(desktop.api.inspect().mode,'deadline');
+ const expectedSoon=Array.from(new Map([...data.daily.flatMap(d=>d.items||[]),...data.items,...(data.officialBenefits||[]),policyFixture,recruitmentFixture].map(x=>[x.id,x])).values()).filter(x=>desktop.api.expiringSoon(x)).length;
+ assert.equal(desktop.api.inspect().visible,expectedSoon,'deadline mode must show 72h expiring items');
  console.log('Mobile search, drawer, navigation, rendering, preferences and privacy: PASS');
 })().catch(e=>{console.error(e);process.exitCode=1});
