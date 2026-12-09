@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-08T23:45:01+00:00",
+  "updatedAt": "2026-12-08T23:59:56+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "417a8b5c31f5f5e2d7bff993576851e0f72044b0194dbf05b3741c188d8c17cf",
+      "source": "rss-meta-appinn",
+      "title": "豆门 - 免费无广告的拼豆图纸识别、色卡换色与开拼辅助工具 [iOS / Android]",
+      "url": "https://meta.appinn.net/t/topic/98097",
+      "published": "2026-12-08T23:54:40+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 5,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-08T23:59:56+00:00",
+      "tags": [
+        "豆门App",
+        "拼豆图纸识别",
+        "免费无广告"
+      ],
+      "titleKey": "豆门无广告拼豆图纸识别色卡换色与开拼辅助工具",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "534d2b26a34fe00a8ad927392a11da7f035e5b4d57b26177e3b58b17f9863d96",
       "source": "rss-smzdm",
@@ -47,6 +71,30 @@
         "需用券"
       ],
       "titleKey": "88vip伯希和山野2 0 pro男女三合一冲锋衣333 75元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "24f562cefbcd807ee5a3c92715765669dfea1119ee7d2d5cf259dacead872ff5",
+      "source": "rss-smzdm",
+      "title": "JD包邮金属手机支架桌面可折叠旋转平板支撑架懒人追剧直播-全金属粉色支架 1元",
+      "url": "https://www.smzdm.com/p/187529360",
+      "published": "2026-12-08T22:52:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-08T23:59:56+00:00",
+      "tags": [
+        "京东",
+        "手机支架",
+        "1元好价"
+      ],
+      "titleKey": "jd包邮金属手机支架桌面可折叠旋转平板支撑架懒人追剧直播全金属粉色支架1元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -144,6 +192,54 @@
         "台式机内存条"
       ],
       "titleKey": "金百达银爵系列ddr4 3200台式机内存条328 05元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ce539ff35ccadbe65fd20b5e548ec8f5b5a78620509ed856bce13fead971aa63",
+      "source": "rss-smzdm",
+      "title": "海澜之家 限今天!90绒白鸭绒男士羽绒服 山不在高 (门店有售) 248元(需用券)",
+      "url": "https://www.smzdm.com/p/187527070",
+      "published": "2026-12-08T18:46:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-08T23:59:56+00:00",
+      "tags": [
+        "海澜之家",
+        "白鸭绒羽绒服",
+        "用券优惠"
+      ],
+      "titleKey": "海澜之家限90绒白鸭绒男士羽绒服山不在高248元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "79434d7b6f148bd3904a273a8e363e4f53153f898defa8ec613aa94e97767098",
+      "source": "rss-smzdm",
+      "title": "海澜之家 山不在高系列男款直筒牛仔裤 85.04元(需用券)",
+      "url": "https://www.smzdm.com/p/187527069",
+      "published": "2026-12-08T18:45:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-08T23:59:56+00:00",
+      "tags": [
+        "海澜之家",
+        "直筒牛仔裤",
+        "用券优惠"
+      ],
+      "titleKey": "海澜之家山不在高系列男款直筒牛仔裤85 04元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -17749,7 +17845,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-08T23:42:09+00:00",
+      "verifiedAt": "2026-12-08T23:59:54+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
