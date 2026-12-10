@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:45:54+00:00",
+  "updatedAt": "2026-12-10T10:53:49+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -1025,6 +1025,31 @@
         "PLUS会员券"
       ],
       "titleKey": "plus会员屈臣氏cetaphil丝塔芙大白罐舒润面霜四维保湿修护肌肤敏感肌适用550g新版旧包装121 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "084923219f41fe16a5576c36cf4ce009081b64b06db5c03d1dd985b771eeca4c",
+      "source": "rss-llm-intel",
+      "title": "额度变化 · Stability AI:Pricing 页面所列的可用服务已从纯图像扩展到音频、3D、上采样和编辑;SD3.5 Flash 等新模型上架,开源许可名单也明确列出 Stable Audio 3.0 等模型;新账号仍赠送 25 积分。",
+      "url": "https://github.com/rockbenben/free-llm-intel",
+      "published": "2026-12-10T00:00:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 5,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-10T10:53:49+00:00",
+      "tags": [
+        "Stability AI",
+        "SD3.5",
+        "免费积分",
+        "开源模型权重"
+      ],
+      "titleKey": "额度变化stability ai pricing页面所列可用服务已从纯图像扩展到音频3d上采样和编辑sd3 5 flas",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
