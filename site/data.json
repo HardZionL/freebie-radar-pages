@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:31:58+00:00",
+  "updatedAt": "2026-12-11T04:43:09+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -23,6 +23,106 @@
         "买9件用券"
       ],
       "titleKey": "千禾御藏本酿380天酱油1 17kg 0添加特级生抽6 72元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8b98f8efbe7f1471754464b2f18e07333cea94f7f219aa61f538bbb0b2e04f4a",
+      "source": "rss-smzdm",
+      "title": "元气森林 生普洱茶500ml*15瓶 25元(需用券)",
+      "url": "https://www.smzdm.com/p/187661316",
+      "published": "2026-12-11T03:40:42+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-11T04:43:09+00:00",
+      "tags": [
+        "元气森林",
+        "生普洱茶",
+        "瓶装饮料",
+        "券后价"
+      ],
+      "titleKey": "元气森林生普洱茶500ml 15瓶25元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "97685d56af462f9bd69a6652bb663e5f7412384e979308cbf594bfe7a56ac0ae",
+      "source": "rss-smzdm",
+      "title": "国家补贴:泸州老窖 六年窖头曲 & 浓香型白酒 52度500ml*2瓶 马年礼盒(配酒具礼袋) 118元(需用券)",
+      "url": "https://www.smzdm.com/p/187661299",
+      "published": "2026-12-11T03:40:34+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-11T04:43:09+00:00",
+      "tags": [
+        "泸州老窖",
+        "六年窖头曲",
+        "浓香型白酒",
+        "国家补贴"
+      ],
+      "titleKey": "国家补贴泸州老窖六年窖头曲浓香型白酒52度500ml 2瓶马年礼盒118元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "25c244d8d487a1af538811f2ed27015d6d2f16a40c51da66b8106bbb8c00953a",
+      "source": "rss-smzdm",
+      "title": "潘婷 三分钟奇迹护发精油 90ml 40.87元(需用券)",
+      "url": "https://www.smzdm.com/p/187661275",
+      "published": "2026-12-11T03:39:42+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-11T04:43:09+00:00",
+      "tags": [
+        "潘婷",
+        "护发精油",
+        "三分钟奇迹",
+        "需用券"
+      ],
+      "titleKey": "潘婷三分钟奇迹护发精油90ml 40 87元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d89d1a393100cb31f9042b021ddc03a1025e681ec6b1a8bab7d81680f2c41676",
+      "source": "rss-smzdm",
+      "title": "柒牌 男装2026春季新款斜纹连腰易打理百搭时尚休闲长裤子 黑色 34 68.75元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/187661274",
+      "published": "2026-12-11T03:39:42+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-11T04:43:09+00:00",
+      "tags": [
+        "柒牌",
+        "男装休闲裤",
+        "春季新款",
+        "需用券"
+      ],
+      "titleKey": "柒牌男装2026春季新款斜纹连腰易打理百搭时尚休闲长裤子黑色34 68 75元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -18469,7 +18569,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-10T16:44:05+00:00",
+      "verifiedAt": "2026-12-11T04:43:07+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
