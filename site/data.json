@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-12T11:34:07+00:00",
+  "updatedAt": "2026-12-12T11:58:53+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "261061f8c002df6bab43ecbe902e843234efffff4753d72021a1bcf080cfc2f8",
+      "source": "rss-smzdm",
+      "title": "耐克 女子休闲鞋W NIKE V2K RUN SE运动鞋HQ3500-100 白黑红 254.3元(需用券)",
+      "url": "https://www.smzdm.com/p/187734624",
+      "published": "2026-12-12T11:27:35+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-12T11:58:53+00:00",
+      "tags": [
+        "耐克女子休闲鞋",
+        "NIKE V2K RUN SE",
+        "天猫鞋靴好价"
+      ],
+      "titleKey": "耐克女子休闲鞋w nike v2k run se运动鞋hq3500 100白黑红254 3元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "69359826fffe20c7c026b18dde40bfc47df9be5b996c853fba876e4cc3dcbe7b",
       "source": "rss-smzdm",
@@ -47,6 +71,31 @@
         "低价"
       ],
       "titleKey": "佰草集太极肌源修护精华水30ml 3 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "5597efb9bd618b2be868ca0b4968728b269990482ce61a188ac332d16a9f61df",
+      "source": "rss-smzdm",
+      "title": "小熊 纯钛不粘炒锅 28cm 云钛系列 182.32元",
+      "url": "https://www.smzdm.com/p/187734035",
+      "published": "2026-12-12T10:51:33+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-12T11:58:53+00:00",
+      "tags": [
+        "小熊",
+        "纯钛不粘炒锅",
+        "云钛系列",
+        "28cm"
+      ],
+      "titleKey": "小熊纯钛不粘炒锅28cm云钛系列182 32元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -97,6 +146,31 @@
         "厨房小家电"
       ],
       "titleKey": "美多功能暖菜板60cm hbt60y3 97 81元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "a16a50105006345b61ee1b04a93af7b314f8c0cbd0ceece3b3650212c367bebf",
+      "source": "linuxdo-welfare",
+      "title": "[18:33 不降智]无限6.2sol hub 0.01倍率",
+      "url": "https://linux.do/t/topic/3349446",
+      "published": "2026-12-12T10:34:51+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-12T11:58:53+00:00",
+      "tags": [
+        "linux.do",
+        "AI模型",
+        "hub.linux.do",
+        "社区福利"
+      ],
+      "titleKey": "无限6 2sol hub 0 01倍率",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -174,6 +248,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "a542862d858e0323f3ab80a570296acdbf20baff93172878a7e02ee19f98f0fe",
+      "source": "linuxdo-welfare",
+      "title": "【富可敌国】【DreamTo AI】H3 Image 无限免费生图!Nano Banana 3 0.01$一张,注册送 10 张 Nano Banana,2 次 H3 免费生成,热门生图、生视频模型低至 0.8 折!",
+      "url": "https://linux.do/t/topic/3349422",
+      "published": "2026-12-12T10:29:22+00:00",
+      "expires": null,
+      "price": 0.07,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-12T11:58:53+00:00",
+      "tags": [
+        "DreamTo",
+        "AI生图",
+        "Nano Banana",
+        "H3 Image"
+      ],
+      "titleKey": "h3 image无费生图nano banana 3 0 01一张注册送10张nano banana 2次h3生成热门生图",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "ff4f499dde3b485d5ea782f38e98af698a6b4f6ee179be91b684052662de10c4",
       "source": "rss-smzdm",
       "title": "坚果投影 N5S Pro至臻版4K超高清三色激光云台投影仪家用 变焦投影机 4743.38元(需用券)",
@@ -219,6 +318,30 @@
         "开放式无线耳机"
       ],
       "titleKey": "华为freeclip 2耳夹耳机开放式无线蓝牙耳机890 8元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f679abc78a31327b69533b431e83ff861b1734e1f5dd3c21f320408605b83fa8",
+      "source": "linuxdo-welfare",
+      "title": "标题:【福利互助】免费发放 Muse 账号 10 亿额度福利|先到先得",
+      "url": "https://linux.do/t/topic/3348887",
+      "published": "2026-12-12T08:45:46+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-12T11:58:53+00:00",
+      "tags": [
+        "Muse账号",
+        "AI额度",
+        "免费发放"
+      ],
+      "titleKey": "标题发放muse账号10亿额度福利先到先得",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -14819,24 +14942,6 @@
       "obtain": "free"
     },
     {
-      "id": "d3bc17a3a76e9387b1ecee878069adc5b5a845f091ae7bb30850916ff1708c32",
-      "source": "rss-smzdm",
-      "title": "移动端:小小的我 新疆酸杏干农科院杏肉杏脯天然孕妇零食果干非果脯蜜饯1袋 17.28元(淘金币可抵3.58元起)",
-      "url": "https://www.smzdm.com/p/187320044",
-      "published": "2026-12-05T11:57:18+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-05T10:29:10+00:00",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。",
-      "obtain": "free"
-    },
-    {
       "id": "cf6c1e0579128b8889d492e8d50c20a1e72ba2bbf95e434676d9cdf6e379a8a3",
       "source": "openrouter-free",
       "title": "OpenRouter 新免费模型:Tinsel Alpha",
@@ -18389,7 +18494,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-12T06:01:38+00:00",
+      "verifiedAt": "2026-12-12T11:58:52+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
