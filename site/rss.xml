@@ -5,102 +5,54 @@
     <link>https://hardzionl.github.io/freebie-radar-pages/</link>
     <description>AI 初筛公开福利、优惠券、高价值餐饮与每日精选（静态只读快照，资格与价格以原文为准）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:00:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:18:07 +0000</lastBuildDate>
     <item>
-      <title>[AI 与开发者 · 有条件] 华为免费提供 DeepSeek V4.1 Flash,每天 5 亿 Token无需 API Key</title>
-      <link>https://www.nodeloc.com/t/122179</link>
-      <guid isPermaLink="false">b2633cc01421775678e8b7627bee0a21943760ff02278193c713fd007c37d4ca</guid>
-      <pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+      <title>[AI 与开发者 · 直接领取] 〖开发者自荐〗SSHYard:开源原生 SSH / SFTP 客户端,内置分屏终端、主机监控和 AI 助手(macOS / Windows / Linux)</title>
+      <link>https://meta.appinn.net/t/topic/98290</link>
+      <guid isPermaLink="false">30f4825430c10a4f315c31b51ef33331735e4126e136db1f1a38c9357871673b</guid>
+      <pubDate>Thu, 10 Dec 2026 08:24:16 +0000</pubDate>
       <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：有条件 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#华为云 #DeepSeek V4.1 Fl #免费Token #开发者&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nodeloc.com/t/122179&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#SSHYard #开源SSH客户端 #AI助手 #跨平台桌面端&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98290&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[AI 与开发者 · 直接领取] OpenRouter 新免费模型:Meta: Muse Ember 1.1 (free)</title>
-      <link>https://openrouter.ai/meta/muse-ember-1.1:free</link>
-      <guid isPermaLink="false">f66f6650ca9479183da8b7a4f6397e49a8a2fb36f4d407d9ec91f53d864306c9</guid>
-      <pubDate>Tue, 08 Dec 2026 14:53:55 +0000</pubDate>
+      <title>[AI 与开发者 · 直接领取] 额度变化 · Stability AI:Pricing 页面所列的可用服务已从纯图像扩展到音频、3D、上采样和编辑;SD3.5 Flash 等新模型上架,开源许可名单也明确列出 Stable Audio 3.0 等模型;新账号仍赠送 25 积分。</title>
+      <link>https://github.com/rockbenben/free-llm-intel</link>
+      <guid isPermaLink="false">084923219f41fe16a5576c36cf4ce009081b64b06db5c03d1dd985b771eeca4c</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#OpenRouter #Muse Ember 1.1 #Meta免费模型&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openrouter.ai/meta/muse-ember-1.1:free&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Stability AI #SD3.5 #免费积分 #开源模型权重&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/rockbenben/free-llm-intel&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[AI 与开发者 · 直接领取] OpenRouter 新免费模型:ScaleDown: Toolcall (free)</title>
-      <link>https://openrouter.ai/scaledown/toolcall:free</link>
-      <guid isPermaLink="false">71fd6998db38e54113c33924274481c21d543ab720015105974a64f4b2ba3b11</guid>
-      <pubDate>Tue, 01 Dec 2026 14:04:25 +0000</pubDate>
+      <title>[AI 与开发者 · 直接领取] OpenRouter 新免费模型:Recursive: Flint 1.1 (free)</title>
+      <link>https://openrouter.ai/recursive/flint-v1.1:free</link>
+      <guid isPermaLink="false">5206e75458871c594377f83a1808a4df74070e8a60bfe5665123babe26433380</guid>
+      <pubDate>Wed, 02 Dec 2026 21:54:25 +0000</pubDate>
       <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openrouter.ai/scaledown/toolcall:free&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openrouter.ai/recursive/flint-v1.1:free&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[AI 与开发者 · 直接领取] Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra</title>
-      <link>https://news.ycombinator.com/item?id=50884859</link>
-      <guid isPermaLink="false">d650bd145cad96d4b7d86d0828f6da19746a5e7b30dd23117c8cf5cf9370d6c8</guid>
-      <pubDate>Mon, 14 Dec 2026 03:43:25 +0000</pubDate>
+      <title>[AI 与开发者 · 直接领取] OpenRouter 新免费模型:LiquidAI: LFM3-1.7B (free)</title>
+      <link>https://openrouter.ai/liquid/lfm-3-1.7b:free</link>
+      <guid isPermaLink="false">f74adf20e68ded994d47e839098113881e4a2588fc4c3423269988ed123b4900</guid>
+      <pubDate>Fri, 06 Nov 2026 23:57:57 +0000</pubDate>
       <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Strudel #开源音乐DAW #GPT-6.3 Astra #JavaScript&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50884859&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#OpenRouter #LiquidAI #免费模型&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openrouter.ai/liquid/lfm-3-1.7b:free&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[电商优惠 · 特价好价] 晨光 自动铅笔 0.5mm 1笔20芯 4.3元</title>
-      <link>https://www.smzdm.com/p/187813571</link>
-      <guid isPermaLink="false">4d5431c7420b73f1246b1a998b1d88dfb092d7b3b19406fec72525a061b8d4da</guid>
-      <pubDate>Mon, 14 Dec 2026 03:55:50 +0000</pubDate>
+      <title>[电商优惠 · 特价好价] 358m2独栋泡池别墅!丽江雅高铂尔曼 单卧室独栋泡池别墅 3天2晚(含双人餐) 1998元/2晚</title>
+      <link>https://www.smzdm.com/p/187889676</link>
+      <guid isPermaLink="false">f4cceb3b3acea60720b7eb9a82d424ae721ab22c114ff11373ca19c309d45d83</guid>
+      <pubDate>Tue, 15 Dec 2026 10:13:22 +0000</pubDate>
       <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#晨光自动铅笔 #京东 #满3减2优惠券 #文具好价&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187813571&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#丽江雅高铂尔曼 #独栋泡池别墅 #含双人餐下午茶&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187889676&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[电商优惠 · 特价好价] 富安娜 四季被 亲肤磨毛款 柔暖粉 152*210cm 纤维被 62.1元(需用券)</title>
-      <link>https://www.smzdm.com/p/187809010</link>
-      <guid isPermaLink="false">1f8dd96b19f17bbacfe4fe67f34c7cf22c9d0bad7ff2161e56fedb15c612adb0</guid>
-      <pubDate>Mon, 14 Dec 2026 02:53:19 +0000</pubDate>
+      <title>[电商优惠 · 特价好价] 368m2复式双卧别墅!丽江雅高铂尔曼 复式双卧室独栋别墅 3天2晚(四人餐) 2798元/2晚</title>
+      <link>https://www.smzdm.com/p/187889670</link>
+      <guid isPermaLink="false">fcfd4fe03b379bea4695b279f0ae4c075da9a2e8d3148f365bdac94af9f05ad9</guid>
+      <pubDate>Tue, 15 Dec 2026 10:12:40 +0000</pubDate>
       <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#富安娜四季被 #京东满1元5折券 #国家补贴&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187809010&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 九牧 SQ8641-SA-CJM305 轻智能马桶 无水压限制 脚感翻盖 坑距305mm 1144.44元(需用券)</title>
-      <link>https://www.smzdm.com/p/187809014</link>
-      <guid isPermaLink="false">fb6aaf792ed9b5c1ac248d8fb801aa4872bc256cff77705aba757e4a7199a94a</guid>
-      <pubDate>Mon, 14 Dec 2026 02:53:15 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#九牧 #京东 #智能马桶 #优惠券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187809014&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[影音会员 · 有条件] 免費領取《Get Suicide Guy VR》需掛時長</title>
-      <link>https://keylol.com/t1058010-1-1</link>
-      <guid isPermaLink="false">f62eed2de89c26e7589e133cd3d5a664896914a32ee52e3fc5cdbd6ee3881b33</guid>
-      <pubDate>Sun, 13 Dec 2026 06:18:31 +0000</pubDate>
-      <category>影音会员</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：有条件 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Steam #Suicide Guy VR #免费领取 #挂时长&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058010-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[影音会员 · 试用/限时] 「开发者自荐」超好用超好看的「免费」Jellyfin/Emby 播放器</title>
-      <link>https://meta.appinn.net/t/topic/98505</link>
-      <guid isPermaLink="false">8bf93531372a895d87a5245ede5e80ee1b3ae5a05adbeb722927927ca61f8afc</guid>
-      <pubDate>Sun, 13 Dec 2026 02:12:08 +0000</pubDate>
-      <category>影音会员</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：试用/限时 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Jellume #Jellyfin播放器 #Emby客户端 #TestFlight&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98505&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[影音会员 · 直接领取] Will Glow the Wisp (itchio) Giveaway</title>
-      <link>https://www.gamerpower.com/open/will-glow-the-wisp-itchio</link>
-      <guid isPermaLink="false">e97ac644edd4568c62cca569a4727afb696a82429351fcfd567611b4de3ba21e</guid>
-      <pubDate>Fri, 11 Dec 2026 10:38:44 +0000</pubDate>
-      <category>影音会员</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#itch.io #Will Glow the Wi #免费领取&lt;/p&gt;&lt;p&gt;截止时间（北京）：2027-01-05 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/will-glow-the-wisp-itchio&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[其他福利 · 直接领取] 《消逝的光芒:困兽》“动作巨星”必备包</title>
-      <link>https://store.steampowered.com/app/4355450/%E6%B6%88%E9%80%9D%E7%9A%84%E5%85%89%E8%8A%92%E5%9B%B0%E5%85%BD%E5%8A%A8%E4%BD%9C%E5%B7%A8%E6%98%9F%E5%BF%85%E5%A4%87%E5%8C%85</link>
-      <guid isPermaLink="false">44f72ab365b14f3b23eb19a3f043817eaa4b09ede159d31982be9b41ad72f25f</guid>
-      <pubDate>Sun, 13 Dec 2026 07:29:03 +0000</pubDate>
-      <category>其他福利</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Steam #消逝的光芒困兽 #限时免费DLC&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.steampowered.com/app/4355450/%E6%B6%88%E9%80%9D%E7%9A%84%E5%85%89%E8%8A%92%E5%9B%B0%E5%85%BD%E5%8A%A8%E4%BD%9C%E5%B7%A8%E6%98%9F%E5%BF%85%E5%A4%87%E5%8C%85&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[其他福利 · 直接领取] Call of Juarez: Gunslinger</title>
-      <link>https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger</link>
-      <guid isPermaLink="false">2fe3657915fefe05c5f581136b430163026f174be5e7aea103f67af98cfb58df</guid>
-      <pubDate>Thu, 10 Dec 2026 01:24:57 +0000</pubDate>
-      <category>其他福利</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Steam限时免费 #Call of Juarez #Gunslinger&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#丽江雅高铂尔曼 #复式双卧别墅 #含四人餐下午茶&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187889670&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>[电商优惠 · 特价好价] 野兽派 小酒馆倒数月历香氛音乐盒 1294元</title>
@@ -109,6 +61,150 @@
       <pubDate>Tue, 15 Dec 2026 06:57:51 +0000</pubDate>
       <category>电商优惠</category>
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#野兽派 #京东 #PLUS满减券 #香氛礼盒&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187880051&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[影音会员 · 直接领取] Wondering Heart free on EGS on Epic Game Store</title>
+      <link>https://isthereanydeal.com/giveaways/16899</link>
+      <guid isPermaLink="false">26f1535e8fa613c57e51e668458fa7a8da39e4df9a2379afdd18d3268b11be17</guid>
+      <pubDate>Thu, 10 Dec 2026 23:33:38 +0000</pubDate>
+      <category>影音会员</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Epic Game Store #Wondering Heart #免费领游戏&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://isthereanydeal.com/giveaways/16899&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[影音会员 · 直接领取] BingScape: 免费好用的桌面壁纸软件,每天一张高清4K风景壁纸</title>
+      <link>https://meta.appinn.net/t/topic/98343</link>
+      <guid isPermaLink="false">b594773e6c1626077f303983527c3c8a26c95f217fff0d3de23098178d6a3480</guid>
+      <pubDate>Thu, 10 Dec 2026 23:52:15 +0000</pubDate>
+      <category>影音会员</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#BingScape #必应壁纸软件 #桌面壁纸&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98343&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[影音会员 · 直接领取] PInlody Midnight Gold free on EGS on Epic Game Store</title>
+      <link>https://isthereanydeal.com/giveaways/16898</link>
+      <guid isPermaLink="false">ee461f1b24b7b80820d90f7ff8dc7e186f79d2f85c1fec00476c0dbc5fcc2d8c</guid>
+      <pubDate>Thu, 10 Dec 2026 23:34:19 +0000</pubDate>
+      <category>影音会员</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Epic Game Store #Pinlody Midnight #免费领游戏&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://isthereanydeal.com/giveaways/16898&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 直接领取] Bunnyhop (Epic Games) Giveaway</title>
+      <link>https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway</link>
+      <guid isPermaLink="false">5eb790b5f17f50ce88c6e360b63bcecc448823e7aed0471e7d40c312e3df5747</guid>
+      <pubDate>Mon, 14 Dec 2026 17:50:51 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Epic Games #Bunnyhop #免费领取&lt;/p&gt;&lt;p&gt;截止时间（北京）：2026-12-31 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 直接领取] 【开发者自荐】To Do 搬家(To Do Mover)- 纯浏览器本地导出与迁移 Microsoft To Do 任务(开源免费)</title>
+      <link>https://meta.appinn.net/t/topic/98247</link>
+      <guid isPermaLink="false">759d2832e7a696ef398d3ed11aaf219510e39f4e449f5fd7f2f78f01ec11b855</guid>
+      <pubDate>Thu, 10 Dec 2026 03:10:21 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：5/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#To Do Mover #开源任务迁移工具 #Microsoft To Do备&lt;/p&gt;&lt;p&gt;截止时间（北京）：2027-06-30 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98247&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 领5折优惠券 京东 立即领取</title>
+      <link>https://www.smzdm.com/p/187874108</link>
+      <guid isPermaLink="false">16613a7c92c395ca94e0b8b58f019f6478f38755de411737d1ea9e314b284367</guid>
+      <pubDate>Tue, 15 Dec 2026 10:18:07 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东 #5折优惠券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187874108&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 淘金币可用:轩妈 苹果蛋黄酥 65g×4枚 35.8元淘金币到手31.97元</title>
+      <link>https://www.smzdm.com/p/187889624</link>
+      <guid isPermaLink="false">792c43180c3d968ff9955e95d131d83b5f13c6dbf5c53f2fadb25aadf762aa96</guid>
+      <pubDate>Tue, 15 Dec 2026 10:11:15 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#轩妈蛋黄酥 #淘金币抵扣 #淘宝好价&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187889624&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 16日0点:十如仕 春秋纯棉80支纱长袖衬衫CS02-01 173元返60积分后</title>
+      <link>https://www.smzdm.com/p/187889595</link>
+      <guid isPermaLink="false">4c8457fb1ce5eaeb8354a14619df9c31e42ecfadcd667952cb59abcf858ca9a6</guid>
+      <pubDate>Tue, 15 Dec 2026 10:09:04 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#十如仕 #纯棉衬衫&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187889595&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 迷失海岸 象神IPA 精酿啤酒 355ml*6瓶 美国进口 44.9元(需用券)</title>
+      <link>https://www.smzdm.com/p/187888275</link>
+      <guid isPermaLink="false">a4c3bdb06a7cd4e35d6a6b7c1405d78a485d31520f3dd074d55850ac734db020</guid>
+      <pubDate>Tue, 15 Dec 2026 09:43:38 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#迷失海岸象神IPA #精酿啤酒 #用券到手价&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187888275&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 台源 华茅 传承1862 53度 酱香型白酒 300.32元(278.66元淘金币到手)</title>
+      <link>https://www.smzdm.com/p/187886310</link>
+      <guid isPermaLink="false">ac54e0b07eeac777631f9f1ee9ddb45c3e095d36992e67b42f7b33f7f4ae93cb</guid>
+      <pubDate>Tue, 15 Dec 2026 09:01:32 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#华茅白酒 #淘金币抵扣 #酱香型白酒&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187886310&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 特价好价] 《黑神话:悟空》将于冬季特卖开启七折优惠</title>
+      <link>https://keylol.com/t1058161-1-1</link>
+      <guid isPermaLink="false">22b41c9248783b9910049a03a162158c9d9167e10fd7d999e12e3e0460540dae</guid>
+      <pubDate>Tue, 15 Dec 2026 08:58:28 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#黑神话悟空 #冬季特卖七折 #Steam特卖&lt;/p&gt;&lt;p&gt;截止时间（北京）：2026-12-21 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058161-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 不到 1 年 5599 → 3048 元:荣耀 Magic 8 Pro Air 手机直降,重 155g 厚 6.1mm</title>
+      <link>https://www.ithome.com/1/042/212.htm</link>
+      <guid isPermaLink="false">42457d6eb545561be82736fb158aa78140787379c03d2270caedbbef96b3cbc4</guid>
+      <pubDate>Tue, 15 Dec 2026 08:51:04 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#荣耀Magic8ProAir #手机直降 #天玑9500&lt;/p&gt;&lt;p&gt;截止时间（北京）：2027-01-23 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.ithome.com/1/042/212.htm&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[影音会员 · 直接领取] Switchmas 2026 is LIVE! Claim ninth of the 11 FREE Nintendo Switch games (updated)</title>
+      <link>https://gg.deals/freebie/switchmas-2026</link>
+      <guid isPermaLink="false">0c24e17aab5a720965714ac399a51107de10be9a4f96484313c4cc1f9eefc546</guid>
+      <pubDate>Tue, 15 Dec 2026 08:38:00 +0000</pubDate>
+      <category>影音会员</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Switchmas 2026 #任天堂Switch #免费游戏&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gg.deals/freebie/switchmas-2026&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 坦博尔 户外男士短款连帽羽绒服90%绒子680蓬松度 349.5元返30积分后</title>
+      <link>https://www.smzdm.com/p/187883066</link>
+      <guid isPermaLink="false">251210817c1d7bd158e8f5fc5c3e2121dd53e76795125db0272d65bc55a90730</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:14 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#坦博尔羽绒服 #得物补贴 #男士羽绒服&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187883066&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 直接领取] Find My Files 2025</title>
+      <link>https://www.giveawayoftheday.com/find-my-files</link>
+      <guid isPermaLink="false">9c5c424707bc595ceee084b19c821365902dd164221529b1865027b477307d92</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Find My Files 20 #文件搜索软件 #GiveawayOfTheDay&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.giveawayoftheday.com/find-my-files&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 坦博尔 男款泡芙长款连帽羽绒服 521元返30积分后</title>
+      <link>https://www.smzdm.com/p/187882956</link>
+      <guid isPermaLink="false">4fbf7cd854290bc414efc267617b94a07b467f4dd564088e080e4e48956f76a5</guid>
+      <pubDate>Tue, 15 Dec 2026 07:57:09 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#坦博尔羽绒服 #得物补贴 #长款羽绒服&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187882956&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 直接领取] 有开发者推出 Free Game Claimer 浏览器扩展,可自动领取各大平台限免游戏</title>
+      <link>https://meta.appinn.net/t/topic/98797</link>
+      <guid isPermaLink="false">49b3ad214c37dc97700e4bf64e54c387e89e6e314fbe8a8175c80b7dbc466488</guid>
+      <pubDate>Tue, 15 Dec 2026 07:32:39 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Free Game Claime #限免游戏 #浏览器扩展&lt;/p&gt;&lt;p&gt;截止时间（北京）：2027-12-13 23:59&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98797&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 雅戈尔 再降价:PLUS每晚8点6折!雅戈尔三防易打理男士立领短款羽绒服保暖御寒商务休闲男士上衣外套 472.95元(需用券)</title>
+      <link>https://www.smzdm.com/p/187880868</link>
+      <guid isPermaLink="false">ff705fb06fbf89ed685641f75d83052e8c4481e986d6620b372d902a36b0258c</guid>
+      <pubDate>Tue, 15 Dec 2026 07:09:26 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;会员活动，资格和续费条件需核实&lt;/p&gt;&lt;p&gt;标签：#雅戈尔羽绒服 #PLUS会员6折 #男装外套&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187880868&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>[电商优惠 · 特价好价] 300亩纳西园林,双早+纳西文化体验!丽江维景雅阁璞邸 1-2晚 328元/晚</title>
@@ -143,6 +239,22 @@
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#瑷尔博士 #修护精华 #补贴价&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187879442&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>[其他福利 · 直接领取] 卡牌随机推理游戏《The Magister》简体中文汉化补丁</title>
+      <link>https://keylol.com/t1058152-1-1</link>
+      <guid isPermaLink="false">29e0009cff8f4ca62bf06d854a62f5c4feeac87cce9aeafbb3c9f2a4fe9c79f4</guid>
+      <pubDate>Tue, 15 Dec 2026 06:28:33 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#The Magister #汉化补丁 #卡牌推理游戏&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058152-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[其他福利 · 有条件] 【全区/美区】Alienwarearena 每日任务 26-12-15 本周Steam任务+每日时长+每日Twitch</title>
+      <link>https://keylol.com/t1058145-1-1</link>
+      <guid isPermaLink="false">680dbb35d3d9a40769d80b882240f861b8a6b16d0c20ffc68f3c3f922e0135bd</guid>
+      <pubDate>Tue, 15 Dec 2026 05:03:44 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：有条件 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#AlienwareArena每日 #Steam任务 #游戏奖励&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058145-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[电商优惠 · 有条件] 网易严选 90鹅绒短款派克羽绒服-30°C抗寒五防耐污保暖 A款秋冬-润泽黑 499元(需用券)</title>
       <link>https://www.smzdm.com/p/187873577</link>
       <guid isPermaLink="false">80157035d65410778fa87394d502811471a812391473069bf8fc6e547240a1bb</guid>
@@ -167,6 +279,14 @@
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#米良品 #螺丝刀套装 #39元用券 #家用工具&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187873567&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>[其他福利 · 特价好价] F站锁区游戏《Lust for Darkness》¥7.97</title>
+      <link>https://keylol.com/t1058142-1-1</link>
+      <guid isPermaLink="false">9dd9440903ea20fa07b8a571c3f0e3d230fd6c89fce7cd0a7cfa7a5d7cdce843</guid>
+      <pubDate>Tue, 15 Dec 2026 04:10:00 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#F站 #锁区游戏 #Lust for Darknes&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058142-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[AI 与开发者 · 直接领取] 商汤小浣熊 自动签到skill 每日300积分</title>
       <link>https://linux.do/t/topic/3364048</link>
       <guid isPermaLink="false">ec1c3b7e9b84506a25c8cc000103a90fa0eb9c315494b524b0305f0ec5ee0c12</guid>
@@ -181,6 +301,14 @@
       <pubDate>Tue, 15 Dec 2026 03:46:32 +0000</pubDate>
       <category>AI 与开发者</category>
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：有条件 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;会员活动，资格和续费条件需核实&lt;/p&gt;&lt;p&gt;标签：#京东Plus #GLM会员 #积分兑换&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://linux.do/t/topic/3364043&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 京东京造 头戴式强光超长续航户外头灯 48元</title>
+      <link>https://www.smzdm.com/p/187872026</link>
+      <guid isPermaLink="false">1d89d39ab0237ef88e3ff5f4eb10dbdecabd92f2b0bedc1f730c78e70416b518</guid>
+      <pubDate>Tue, 15 Dec 2026 03:36:12 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东京造 #户外头灯&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187872026&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>[AI 与开发者 · 试用/限时] GLM Coding Plan 七天体验卡,佬友们自取</title>
@@ -205,6 +333,30 @@
       <pubDate>Tue, 15 Dec 2026 03:10:28 +0000</pubDate>
       <category>电商优惠</category>
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#徐香猕猴桃 #眉县猕猴桃 #2.5斤装 #什么值得买&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187870485&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 北面 男款轻量羽绒服 700蓬鹅绒 8KGG 1099.8元</title>
+      <link>https://www.smzdm.com/p/187867847</link>
+      <guid isPermaLink="false">85f6a3a86abdcc554bb6789c648af1040072459e8bdcb1dd835e9e79c0f0accf</guid>
+      <pubDate>Tue, 15 Dec 2026 02:47:18 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东 #北面羽绒服 #政府补贴&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187867847&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 德国马牌 马牌(Continental)汽车轮胎 215/55R17 94W FR UCJ+ 适配XR-V/亚洲龙/适配新能源 431.04元(需用券)</title>
+      <link>https://www.smzdm.com/p/187867959</link>
+      <guid isPermaLink="false">a34937fa603f107857c0a9644662c93ba2a4a7a8d7928b0f89bc10c658372a3a</guid>
+      <pubDate>Tue, 15 Dec 2026 02:47:17 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东 #马牌轮胎 #汽车用品 #国补&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187867959&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] 嘉实多 嘉效单次小保养卡 0W-20 SP/C5 4L 含机油+机滤+工时 汽车保养 199元</title>
+      <link>https://www.smzdm.com/p/187866909</link>
+      <guid isPermaLink="false">dd429442bd1c5088ab98370f85ffcb182406e2383381cfd59ff114b844b41ae9</guid>
+      <pubDate>Tue, 15 Dec 2026 02:42:19 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东 #嘉实多 #汽车保养 #机油机滤&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187866909&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>[电商优惠 · 特价好价] PETMERENOR 巨无霸 陕西眉县 特大果 徐香猕猴桃 2.5斤装 单果110-130g 16.94元(需买2件,需用券)</title>
@@ -255,6 +407,38 @@
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#ASO评分 #App Store #Google Play&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50898510&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>[其他福利 · 直接领取] Letter Quest: Grimm&#x27;s Journey Remastered on Fanatical</title>
+      <link>https://isthereanydeal.com/giveaways/16911</link>
+      <guid isPermaLink="false">9194b49198cbd0351b161daac610602c140947b7c9b68ce06e0ac58350003525</guid>
+      <pubDate>Mon, 14 Dec 2026 18:24:36 +0000</pubDate>
+      <category>其他福利</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Fanatical #Letter Quest #免费游戏&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://isthereanydeal.com/giveaways/16911&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] Capcom’s Holiday Sale hits Nintendo eShop with deals on Resident Evil, PRAGMATA, and more</title>
+      <link>https://gg.deals/deal/capcoms-holiday-sale-2026</link>
+      <guid isPermaLink="false">89150cc5245ab06c133e6104186744d3bad8448b84e2a42d561a7621bb0f158d</guid>
+      <pubDate>Mon, 14 Dec 2026 18:07:00 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#Capcom #Nintendo eShop #生化危机&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gg.deals/deal/capcoms-holiday-sale-2026&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] Gift One Piece fans this LEGO figure of Tony Tony Chopper for Christmas while down at its $40 low</title>
+      <link>https://9to5toys.com/2026/12/14/lego-one-piece-75643-chopper</link>
+      <guid isPermaLink="false">e02e731c9f0a48db770ec076b7ed350e52823b339119369311cfd1df5241de0c</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:52 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#LEGO #One Piece #Chopper #圣诞礼物&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://9to5toys.com/2026/12/14/lego-one-piece-75643-chopper&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[电商优惠 · 特价好价] Monday’s iOS app deals and freebies: Monster’s Expedition, Balatro, LEGO Bricktales, more</title>
+      <link>https://9to5toys.com/2026/12/14/monday-ios-app-deals-free-2</link>
+      <guid isPermaLink="false">eb79e6faa8295e10ea0734b777778824ad4b2d3264195ef2cb4d9dc04eb55617</guid>
+      <pubDate>Mon, 14 Dec 2026 16:53:22 +0000</pubDate>
+      <category>电商优惠</category>
+      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#iOS应用折扣 #AirPods #9to5Toys&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://9to5toys.com/2026/12/14/monday-ios-app-deals-free-2&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>[其他福利 · 直接领取] 通知收纳 - 逐条隐藏 Android 通知栏里赶不走的通知[Android]</title>
       <link>https://meta.appinn.net/t/topic/98731</link>
       <guid isPermaLink="false">a9e799146725c93f8a46b3926e571535fd09b283f83f10c9d3cd41f00d3f49ba</guid>
@@ -301,190 +485,6 @@
       <pubDate>Mon, 14 Dec 2026 13:05:57 +0000</pubDate>
       <category>AI 与开发者</category>
       <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Playlog游戏日志 #开源自部署应用 #GitHub源码 #跨平台游玩记录&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98723&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[AI 与开发者 · 直接领取] 【开发者自荐】Tedcub:像微信群一样使唤本地 AI 队友干活,长对话省 48%–57% Token(MIT 开源)</title>
-      <link>https://meta.appinn.net/t/topic/98722</link>
-      <guid isPermaLink="false">280dd7006e54415b98842913c0e952871aa74dcd052dfbe087e1043130745065</guid>
-      <pubDate>Mon, 14 Dec 2026 13:05:46 +0000</pubDate>
-      <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Tedcub #本地AI工作台 #MIT开源 #免费在线模型&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98722&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 国家补贴:心相印 向野而生有芯卷纸 4层 200g×24卷 33.69元(需买2件,需用券)</title>
-      <link>https://www.smzdm.com/p/187841300</link>
-      <guid isPermaLink="false">94e5f1f472c9192b895e594f9123f0886ccbe6f566d1abcf6e346b85af380819</guid>
-      <pubDate>Mon, 14 Dec 2026 12:40:25 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#心相印 #国家补贴 #卷纸 #什么值得买&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841300&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 劲仔 深海小鱼仔 40包 19.9元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841255</link>
-      <guid isPermaLink="false">4ca701b67e1956b2733c8444251aec41b5c97327c9eaa156251d1977881a0c06</guid>
-      <pubDate>Mon, 14 Dec 2026 12:39:36 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#劲仔 #深海小鱼仔 #零食&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841255&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 88VIP:霸王 淘金币14.6 霸王首乌强韧洗发液洗发水750ml何首乌盈亮洗头膏黑芝麻控油蓬松 16.72元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841251</link>
-      <guid isPermaLink="false">ee74375bbaad6ddcfd358eafdcad639a70086c186d47992705d129e682d8c4f3</guid>
-      <pubDate>Mon, 14 Dec 2026 12:39:33 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;会员活动，资格和续费条件需核实&lt;/p&gt;&lt;p&gt;标签：#霸王洗发水 #88VIP #淘金币&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841251&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 荣耀 WIN RT2 12+256 快开黑 第五代骁龙8至尊版 第二代荣耀东风涡轮散热 12070mAh电池 AI 游戏手机 3051.56元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841262</link>
-      <guid isPermaLink="false">9e8dadde440694a8e243dc9c301b84aaa5c332227613431399f873c11ea66efa</guid>
-      <pubDate>Mon, 14 Dec 2026 12:39:28 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#荣耀WIN RT2 #游戏手机 #骁龙8至尊版 #需用券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841262&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 心相印 抽纸薰衣草系列3层100抽*21包 18.92元(需买3件,需用券)</title>
-      <link>https://www.smzdm.com/p/187841245</link>
-      <guid isPermaLink="false">238c2ca3450689435bd54a9c3f914bb3103c9420ec42af67c23a02bbf0a66440</guid>
-      <pubDate>Mon, 14 Dec 2026 12:39:19 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#心相印抽纸 #薰衣草抽纸 #日用好价&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841245&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 老板 20B2A燃气灶天然气煤气灶双灶嵌入式可调节灶具家用灶具京东自营上门安装20B0AS同款 755.43元</title>
-      <link>https://www.smzdm.com/p/187841103</link>
-      <guid isPermaLink="false">e3a76a2292d7c700dcf8f9039237294ec30576351a3279bd0da4ebeacd677409</guid>
-      <pubDate>Mon, 14 Dec 2026 12:39:01 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#老板燃气灶 #京东自营 #嵌入式灶具&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841103&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 坦博尔 布朗尼2.0 羊羔绒毛领 95%绒 780+蓬松度 立领羽绒服 404.5元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841225</link>
-      <guid isPermaLink="false">69214c1cd191a2ffad8dae9654c798927ab617044be8876f4293cb9329de858f</guid>
-      <pubDate>Mon, 14 Dec 2026 12:38:24 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#坦博尔 #羽绒服 #满减券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841225&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 雅戈尔 蓄热升温双面加绒休闲裤 127.45元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841226</link>
-      <guid isPermaLink="false">9f3e90780e4be2c604a55910903ae70aa2ea465c56c102b03b2e465d11eaf717</guid>
-      <pubDate>Mon, 14 Dec 2026 12:38:24 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#雅戈尔 #加绒休闲裤 #需用券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841226&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] PLUS会员:黑冰 26新款700蓬男款加厚外套防风防泼透湿保暖抗静电羽绒服F8905KH 铁灰 L 409元(需用券)</title>
-      <link>https://www.smzdm.com/p/187841219</link>
-      <guid isPermaLink="false">7b3da84e20efdaf36b86f932cfb6f0d755bff0bf472b7b525193a84afde1b745</guid>
-      <pubDate>Mon, 14 Dec 2026 12:38:23 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;会员活动，资格和续费条件需核实&lt;/p&gt;&lt;p&gt;标签：#黑冰羽绒服 #PLUS会员 #需用券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841219&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 海康威视 行车记录仪超清星光夜视3英寸手机互联语音交互C200系列 106.3元</title>
-      <link>https://www.smzdm.com/p/187841235</link>
-      <guid isPermaLink="false">5224655de2dd64434281af2bcd05678160b079134a91cbd6c5b4fc802ed02507</guid>
-      <pubDate>Mon, 14 Dec 2026 12:38:10 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#海康威视 #行车记录仪 #C200&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841235&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 移动端:全棉时代 磨毛纯棉针织四件套 150*200cm 适用1.2米床 401.55元(淘金币可抵2元起)</title>
-      <link>https://www.smzdm.com/p/187841228</link>
-      <guid isPermaLink="false">7f10d68fbb79dfaae390717449776c30525b71a0d1eea20f9df07ee02c108776</guid>
-      <pubDate>Mon, 14 Dec 2026 12:38:06 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#天猫 #88VIP #四件套 #满200减25&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841228&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 瑞珠 聚乙烯醇滴眼液 0.4ml*30支 15.62元(需买3件,需用券)</title>
-      <link>https://www.smzdm.com/p/187841161</link>
-      <guid isPermaLink="false">965f4b96eb9fa6a83f3814eda8d8b0b66ffc37437a173b79ba0a57df3710e261</guid>
-      <pubDate>Mon, 14 Dec 2026 12:37:32 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#瑞珠滴眼液 #聚乙烯醇滴眼液 #需买3件用券&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841161&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 双立人 不粘锅炒锅有钛陶瓷覆面电磁炉通用Motion plus家用炒菜锅30cm 234.5元</title>
-      <link>https://www.smzdm.com/p/187841175</link>
-      <guid isPermaLink="false">790098043d967a8a09d36beccc3647cf08d9f32c61dabacfe7aa4a9feb55a9d8</guid>
-      <pubDate>Mon, 14 Dec 2026 12:37:20 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#双立人炒锅 #不粘锅 #30cm&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841175&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 有条件] 国家补贴:心相印 有芯卷纸 云感柔肤4层130克*24卷 17.07元(需买3件,需用券)</title>
-      <link>https://www.smzdm.com/p/187841148</link>
-      <guid isPermaLink="false">0cb5e53b6337fcac07bb6316f4f5fdf9d11d529b9ab040103776fea46b0f4779</guid>
-      <pubDate>Mon, 14 Dec 2026 12:36:33 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：有条件 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#心相印 #有芯卷纸 #国家补贴 #云感柔肤&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187841148&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[其他福利 · 直接领取] 【开发者自荐】效率相册,像在电脑上一样用多级文件夹整理照片(鸿蒙、Android)</title>
-      <link>https://meta.appinn.net/t/topic/98718</link>
-      <guid isPermaLink="false">d250b9d33132b4c4b4f481276cafd4c741eac81cdd928e39d420ddd75b19920c</guid>
-      <pubDate>Mon, 14 Dec 2026 12:27:14 +0000</pubDate>
-      <category>其他福利</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：其他福利 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#效率相册 #鸿蒙相册应用 #多级文件夹整理&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98718&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[AI 与开发者 · 直接领取] Sive Desktop:开源、本地优先的 AI 数据分析应用</title>
-      <link>https://meta.appinn.net/t/topic/98716</link>
-      <guid isPermaLink="false">83df6066926658197f081cfb0802a698e5c145e7241307d33d13154b593fa371</guid>
-      <pubDate>Mon, 14 Dec 2026 12:03:49 +0000</pubDate>
-      <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确开发者福利信息&lt;/p&gt;&lt;p&gt;标签：#Sive Desktop #AntV开源 #AI数据分析&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98716&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 《橙黄橘绿半甜时》 13.2元包邮(拍下立减)</title>
-      <link>https://www.smzdm.com/p/187832353</link>
-      <guid isPermaLink="false">4ce2ebe041695e36c5d48d93521c928e30e4ce1ef65c5d9c0c4f9672ccc0c823</guid>
-      <pubDate>Mon, 14 Dec 2026 09:08:02 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东图书 #包邮 #拍下立减&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187832353&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 红米 K100 智能手机 骁龙8至尊版 16GB+256GB 3014.05元</title>
-      <link>https://www.smzdm.com/p/187832279</link>
-      <guid isPermaLink="false">a85af5acbd5f5a4ba919c7cecf929c02479a12b0992e5c560b36e8f59fce4b6d</guid>
-      <pubDate>Mon, 14 Dec 2026 09:07:52 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#红米 K100 #京东 #政府补贴 #满减折扣&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187832279&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] 《我的风暴我的庇护所》 29.9元包邮</title>
-      <link>https://www.smzdm.com/p/187832282</link>
-      <guid isPermaLink="false">487ddfbb3faf7d988336e925e526f262729e951d4060280aa09306f5f43a1980</guid>
-      <pubDate>Mon, 14 Dec 2026 09:07:05 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#京东 #包邮图书 #29.9元 #我的风暴我的庇护所&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.smzdm.com/p/187832282&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[影音会员 · 直接领取] Self Coverflow,在桌面翻专辑,从 Windows 11 任务栏拉出歌词</title>
-      <link>https://meta.appinn.net/t/topic/98692</link>
-      <guid isPermaLink="false">85db78c2d8d5bc9cf13a79258a8c2fe19347f477b07da75c6a06f2c86c8c6bee</guid>
-      <pubDate>Mon, 14 Dec 2026 08:34:02 +0000</pubDate>
-      <category>影音会员</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：影音会员 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：3/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#Self Coverflow #Windows桌面歌词 #免费软件 #音乐播放器&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98692&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[电商优惠 · 特价好价] [12.13] DIG Bundle HOLIDAY 13(2510) 上线,$1.99 可获得全部内容</title>
-      <link>https://keylol.com/t1058081-1-1</link>
-      <guid isPermaLink="false">dd3397820cabc426885105fdcc93a48ea7ce325394c148aa58ebef66c4aac6d4</guid>
-      <pubDate>Mon, 14 Dec 2026 08:26:20 +0000</pubDate>
-      <category>电商优惠</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：电商优惠 ｜ &lt;strong&gt;方式&lt;/strong&gt;：特价好价 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确优惠信息，实际价格及领取资格需核实&lt;/p&gt;&lt;p&gt;标签：#DIG Bundle #独立游戏合集 #假日特惠&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://keylol.com/t1058081-1-1&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[AI 与开发者 · 直接领取] 【开源自荐】iphone-control:让 AI agent 操作你的真 iPhone,iOS 27 起手机上免安装(Linux / macOS)</title>
-      <link>https://meta.appinn.net/t/topic/98690</link>
-      <guid isPermaLink="false">24810e0c12923f5e2d34a759226dcc14dcb95e48481b554f8d1742ce71926056</guid>
-      <pubDate>Mon, 14 Dec 2026 08:22:53 +0000</pubDate>
-      <category>AI 与开发者</category>
-      <description>&lt;p&gt;&lt;strong&gt;分类&lt;/strong&gt;：AI 与开发者 ｜ &lt;strong&gt;方式&lt;/strong&gt;：直接领取 ｜ &lt;strong&gt;AI 评分&lt;/strong&gt;：4/5&lt;/p&gt;&lt;p&gt;有明确免费领取或使用信息&lt;/p&gt;&lt;p&gt;标签：#iphone-control #AI agent #iOS 自动化 #开源 MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://meta.appinn.net/t/topic/98690&quot;&gt;查看原文核实 ↗&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
