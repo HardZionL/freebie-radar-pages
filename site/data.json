@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-16T21:51:32+00:00",
+  "updatedAt": "2026-12-16T22:45:17+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "c24a329bddde9ec33bba89d3b8695fc7c983da6384b6a9a241cd5824438a8ad7",
+      "source": "rss-smzdm",
+      "title": "宜家 BARGLIM巴雅林 亲肤柔软 灰色 180x200cm 床笠 32.99元",
+      "url": "https://www.smzdm.com/p/187956374",
+      "published": "2026-12-16T21:33:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T22:45:17+00:00",
+      "tags": [
+        "宜家",
+        "京东",
+        "床笠",
+        "满减券"
+      ],
+      "titleKey": "宜家barglim巴雅林亲肤柔软灰色180x200cm床笠32 99元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "ee827c4281fe893df3f93d6aa564fc760eedc52a1dfdd541e525274c0115ebfe",
       "source": "rss-smzdm",
@@ -1783,6 +1808,54 @@
         "开发者自荐"
       ],
       "titleKey": "ai对话建表改题ai统计质控与评估问卷小程序",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6fd6244cbd4d9025c1b745f3367fb1cd10dd7c2deff857369dfba3d4d15d8bf1",
+      "source": "rss-smzdm",
+      "title": "多力 经典压榨玉米油6.18L 非转基因一级食用油 京东定制装植物甾醇 73.53元",
+      "url": "https://www.smzdm.com/p/187928835",
+      "published": "2026-12-16T06:19:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T22:45:17+00:00",
+      "tags": [
+        "多力",
+        "玉米油",
+        "京东"
+      ],
+      "titleKey": "多力经典压榨玉米油6 18l非转基因一级食用油京东定制装植物甾醇73 53元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8a733caf84294eb60e07e6e688d53bd258c122aaa1695f17069c0cbc963ba785",
+      "source": "rss-smzdm",
+      "title": "十月稻田 寒地之最 五常大米 10斤(5kg) 36元",
+      "url": "https://www.smzdm.com/p/187928236",
+      "published": "2026-12-16T06:16:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T22:45:17+00:00",
+      "tags": [
+        "十月稻田",
+        "五常大米",
+        "京东"
+      ],
+      "titleKey": "十月稻田寒地之最五常大米10斤36元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -14256,29 +14329,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "6a82031c96a4d908725090afd7acc509257f7a59cf5e9a5741f33734c77f3a9a",
-      "source": "hn-offers",
-      "title": "BaitGuard: Open-source bait-file antivirus for Windows that freezes info-stealer",
-      "url": "https://news.ycombinator.com/item?id=50830116",
-      "published": "2026-12-09T22:36:21+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-10T01:24:57+00:00",
-      "tags": [
-        "BaitGuard",
-        "开源杀毒",
-        "Windows"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "f66f6650ca9479183da8b7a4f6397e49a8a2fb36f4d407d9ec91f53d864306c9",
       "source": "openrouter-free",
       "title": "OpenRouter 新免费模型:Meta: Muse Ember 1.1 (free)",
@@ -18107,7 +18157,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-16T21:19:19+00:00",
+      "verifiedAt": "2026-12-16T22:45:14+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
