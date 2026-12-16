@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:22:10+00:00",
+  "updatedAt": "2026-12-16T21:51:32+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -70,6 +70,30 @@
         "开源数据服务",
         "透明数据经纪"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "42ecb0e98116fa5e2fe6ff675bdf2695b9e13ad6ce265ab9e87e68d13c5c39d6",
+      "source": "rss-smzdm",
+      "title": "海澜之家 90%绒白鸭绒轻薄立领羽绒服外套 多色可选 183.74元(需用券)",
+      "url": "https://www.smzdm.com/p/187955916",
+      "published": "2026-12-16T20:24:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T21:51:32+00:00",
+      "tags": [
+        "海澜之家",
+        "羽绒服",
+        "什么值得买"
+      ],
+      "titleKey": "海澜之家90绒白鸭绒轻薄立领羽绒服外套多色可选183 74元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -913,6 +937,31 @@
         "Apache-2.0开源应用",
         "mobile-ink绘图引擎"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "67a4310e8683f2b75b82a876b89af51ff6a23e5cbb98e135e3a0aa518dc1abfe",
+      "source": "linuxdo-welfare",
+      "title": "移动云的小羊毛 36元一年期的2C4G1MVPS",
+      "url": "https://linux.do/t/topic/3374589",
+      "published": "2026-12-16T14:44:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T21:51:32+00:00",
+      "tags": [
+        "移动云",
+        "2C4G1VPS",
+        "36元一年",
+        "双11活动"
+      ],
+      "titleKey": "移动云小羊毛36元1年期2c4g1mvps",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -14225,30 +14274,6 @@
         "BaitGuard",
         "开源杀毒",
         "Windows"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a77e1135af043b437471d3bee5cf31f85a0dc93cb54445b938eac1ec8ecf2ea9",
-      "source": "rss-smzdm-delivery",
-      "title": "川辣嫩牛五方4件套 川辣嫩牛五方(1人份)+黄金鸡块(5块装) 精选 餐饮美食热度Top4 ¥ 27. 8 4.9折 ¥57 美团外卖 12-09 0 100%",
-      "url": "https://www.smzdm.com/p/187546761",
-      "published": null,
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-09T21:38:50+00:00",
-      "tags": [
-        "美团外卖",
-        "川辣嫩牛五方",
-        "黄金鸡块",
-        "套餐折扣"
       ],
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
