@@ -1,7 +1,127 @@
 {
-  "updatedAt": "2026-12-16T12:55:54+00:00",
+  "updatedAt": "2026-12-16T14:49:29+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "40d082376f0496dae717c43caad97b8e8db2a880f1f1c203cefb03a174e3ff8b",
+      "source": "rss-smzdm",
+      "title": "纽仕兰 猫超臻选新西兰原装进口草饲3.6g全脂高钙纯牛奶学生儿童纽仕兰250*24盒 47.95元",
+      "url": "https://www.smzdm.com/p/187947587",
+      "published": "2026-12-16T13:44:38+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T14:49:29+00:00",
+      "tags": [
+        "纽仕兰",
+        "天猫超市",
+        "纯牛奶"
+      ],
+      "titleKey": "纽仕兰猫超臻选新西兰原装进口草饲3 6g全脂高钙纯牛奶学生儿童纽仕兰250 24盒47 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b4f119c74aab61efcdcc8bf60d356be0cd7d3a2c0f29a1a5a5dd1587035b6050",
+      "source": "rss-smzdm",
+      "title": "国家补贴:尊尼获加 金牌金方苏格兰威士忌1L洋酒特调烈酒 211.2元(需用券)",
+      "url": "https://www.smzdm.com/p/187947583",
+      "published": "2026-12-16T13:43:41+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T14:49:29+00:00",
+      "tags": [
+        "尊尼获加",
+        "国家补贴",
+        "威士忌"
+      ],
+      "titleKey": "国家补贴尊尼获加金牌金方苏格兰威士忌1l洋酒特调烈酒211 2元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "14d40fe58493b68fefb6a6cdf0e17c3cc4e1eaee0eea5ac2edf006704484ee1f",
+      "source": "rss-smzdm",
+      "title": "国家补贴:苹果 iPhone 18 Pro 512GB 10742.51元",
+      "url": "https://www.smzdm.com/p/187947484",
+      "published": "2026-12-16T13:41:51+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T14:49:29+00:00",
+      "tags": [
+        "苹果iPhone18Pro",
+        "国家补贴",
+        "手机"
+      ],
+      "titleKey": "国家补贴苹果iphone 18 pro 512gb 10742 51元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "129d526e7d5c4d10580594c1fde0b14545a2981774caf36f00ff404eba7eed03",
+      "source": "rss-smzdm",
+      "title": "芬腾 珊瑚绒夹棉袄冬季三层加厚家居服 119元(需用券)",
+      "url": "https://www.smzdm.com/p/187947483",
+      "published": "2026-12-16T13:41:24+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T14:49:29+00:00",
+      "tags": [
+        "芬腾",
+        "珊瑚绒夹棉家居服",
+        "冬季加厚"
+      ],
+      "titleKey": "芬腾珊瑚绒夹棉袄冬季三层加厚家居服119元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "4ea6bbe6437a44f8b3629c6ed319d03b75c801081862138f4578aa8296f1f091",
+      "source": "rss-smzdm",
+      "title": "坦博尔 新国标90绒 防泼水 680+高蓬 184g高充绒抗寒连帽羽绒服 393元(需用券)",
+      "url": "https://www.smzdm.com/p/187945592",
+      "published": "2026-12-16T13:30:27+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T14:49:29+00:00",
+      "tags": [
+        "坦博尔",
+        "连帽羽绒服",
+        "高充绒抗寒"
+      ],
+      "titleKey": "坦博尔新国标90绒防泼水680高蓬184g高充绒抗寒连帽羽绒服393元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "ebdb3411098ca7aa1782068ad151c6b985dc20f4608f02c0023365c7112d5e4c",
       "source": "rss-smzdm-coupon",
@@ -13558,30 +13678,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "7ded3784d264f0c19a25769304bb2c3d33db0a2c283a8e38926bf4f72fa1b423",
-      "source": "rss-smzdm",
-      "title": "湾仔码头 霸气大虾猪肉水饺 240g12只 14.23元(需买6件,需用券)",
-      "url": "https://www.smzdm.com/p/187573556",
-      "published": "2026-12-09T13:03:44+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-10T01:24:57+00:00",
-      "tags": [
-        "湾仔码头",
-        "水饺",
-        "需用券"
-      ],
-      "titleKey": "湾仔码头霸气大虾猪肉水饺240g12只14 23元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "f66f6650ca9479183da8b7a4f6397e49a8a2fb36f4d407d9ec91f53d864306c9",
       "source": "openrouter-free",
       "title": "OpenRouter 新免费模型:Meta: Muse Ember 1.1 (free)",
@@ -17337,7 +17433,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-16T06:03:57+00:00",
+      "verifiedAt": "2026-12-16T14:49:28+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
