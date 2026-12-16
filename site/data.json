@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:50:49+00:00",
+  "updatedAt": "2026-12-16T06:06:51+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -150,6 +150,78 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "09ac7feba56c10a4eb59a83c669c5b03503b28b591302c348ce3285fb16819df",
+      "source": "rss-smzdm",
+      "title": "淘金币可用:鲁花 淘淘飘香 5S压榨一级花生油 6.08L 111.38元(淘金币到手107.86元)",
+      "url": "https://www.smzdm.com/p/187925113",
+      "published": "2026-12-16T05:38:37+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "淘金币",
+        "鲁花花生油",
+        "淘宝"
+      ],
+      "titleKey": "淘金币可用鲁花淘淘飘香5s压榨一级花生油6 08l 111 38元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d19686135ed08871411711877cc557ab712ece1449411a0dd1f481207f711fb0",
+      "source": "rss-smzdm",
+      "title": "全棉时代 儿童加绒裤子春季保暖长裤男童抓绒休闲100%纯棉 115.55元(需用券)",
+      "url": "https://www.smzdm.com/p/187925025",
+      "published": "2026-12-16T05:33:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "全棉时代",
+        "儿童加绒裤",
+        "纯棉长裤"
+      ],
+      "titleKey": "全棉时代儿童加绒裤子春季保暖长裤男童抓绒休闲100纯棉115 55元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "118b98559861d30d6bc169fa266743996cbaff84452e19a04252994d2e3f30ec",
+      "source": "rss-smzdm",
+      "title": "全棉时代 冬季男童裤子厚款夹棉长裤宽松束脚裤休闲裤耐磨保暖 139元(需用券)",
+      "url": "https://www.smzdm.com/p/187924994",
+      "published": "2026-12-16T05:31:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "全棉时代",
+        "男童夹棉长裤",
+        "用券139元"
+      ],
+      "titleKey": "全棉时代冬季男童裤子厚款夹棉长裤宽松束脚裤休闲裤耐磨保暖139元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "551cc60667138f40d70d3bfe401c57b503f78f2b89886eb695d42eec1575acec",
       "source": "hn-offers",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
@@ -169,6 +241,79 @@
         "离线安全审计工具",
         "Show HN"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "2870d3371b22501478a1fd00cde8ca3fdfca818ea63a52fd7cac1d44cdec5b17",
+      "source": "rss-veidc",
+      "title": "ServerHost:高配置性价比VPS促销,2核/4GB/60GB NVMe/1Gbps@不限流量,年付$25.99,可选美国/加拿大五大机房",
+      "url": "https://www.veidc.com/54614.html",
+      "published": "2026-12-16T04:10:29+00:00",
+      "expires": null,
+      "price": 187.13,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "ServerHost",
+        "VPS促销",
+        "NVMe云主机"
+      ],
+      "titleKey": "serverhost高配置性价比vps促销2核4gb 60gb nvme 1gbps不限流量年付25 99可选美国加拿大",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "71131f2915ab28545758de4a468e46a29e51e473d106276e691652c9074d2078",
+      "source": "rss-veidc",
+      "title": "NovixLink:加拿大多伦多 Beanfield 双 ISP 家宽云服务器季付五折/年付低至4折,200Mbps国际带宽/解锁加区流媒体/AI 平台等应用,月付56元起",
+      "url": "https://www.veidc.com/54610.html",
+      "published": "2026-12-16T04:02:00+00:00",
+      "expires": null,
+      "price": 56,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "NovixLink",
+        "加拿大VPS",
+        "家宽云服务器"
+      ],
+      "titleKey": "novixlink加拿大多伦多beanfield双isp家宽云服务器季付五折年付低至4折200mbps国际带宽解锁加区流",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "cf6f8887666348db2e05e0d35b62620420c17d0fe14f9bd886df52fe00786632",
+      "source": "rss-smzdm",
+      "title": "88VIP、淘金币可用:立白 卫仕天然除菌洗衣粉2.38KG除菌率99.99% 72h抑菌茶花清香祛味去顽渍 18.93元",
+      "url": "https://www.smzdm.com/p/187921109",
+      "published": "2026-12-16T03:31:33+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "立白",
+        "洗衣粉",
+        "88VIP",
+        "淘金币"
+      ],
+      "titleKey": "88vip淘金币可用立白卫仕天然除菌洗衣粉2 38kg除菌率99 99 72h抑菌茶花清香祛味去顽渍18 93元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -193,6 +338,30 @@
         "本地离线转换"
       ],
       "titleKey": "做了一个绝不上传文件全能格式转换器omniconvert纯本地处理跨设备p2p闪传",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b376e966bc45fb44a0c9231aed1b7a0bfaf2673fe413baf1d90dd19c620a1551",
+      "source": "rss-smzdm",
+      "title": "接个球球手掌粘贴球吸盘接抛球亲子户外互动玩具趣味手抓球拍生日 26.9元",
+      "url": "https://www.smzdm.com/p/187920556",
+      "published": "2026-12-16T03:20:18+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "京东",
+        "亲子玩具",
+        "接球玩具"
+      ],
+      "titleKey": "接个球球手掌粘贴球吸盘接抛球亲子户外互动玩具趣味手抓球拍生日26 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -393,6 +562,79 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "7ec53f05e34ec7a84fd43b5d60a1fc334621a5cf762752d869fba43f3850c6f5",
+      "source": "rss-smzdm",
+      "title": "儿童创造力涂色本 幼儿涂鸦画本 16.9元",
+      "url": "https://www.smzdm.com/p/187920250",
+      "published": "2026-12-16T03:17:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "京东",
+        "儿童涂色本",
+        "16.9元"
+      ],
+      "titleKey": "儿童创造力涂色本幼儿涂鸦画本16 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b7cb2ea85d6ea0714c762740997acb308bcc0fe603648b28e0bc01cef3f89e48",
+      "source": "rss-smzdm",
+      "title": "三丽鸥正版贴纸甜梦游园随心贴玩具贴纸男女孩生日礼物 9.58元",
+      "url": "https://www.smzdm.com/p/187920108",
+      "published": "2026-12-16T03:16:32+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "京东",
+        "三丽鸥贴纸",
+        "9.58元"
+      ],
+      "titleKey": "三丽鸥正版贴纸甜梦游园随心贴玩具贴纸男女孩生日礼物9 58元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f5986120f3dc52c3e9bc375205719bbd023991d5f17cb5df7f6d1bbbb92aeedb",
+      "source": "rss-smzdm",
+      "title": "儿童男女孩玩具电动吹泡泡机枪全自动手持1-3-6岁生日圣诞礼物 28.9元",
+      "url": "https://www.smzdm.com/p/187920068",
+      "published": "2026-12-16T03:16:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "京东",
+        "泡泡机",
+        "儿童玩具",
+        "28.9元"
+      ],
+      "titleKey": "儿童男女孩玩具电动吹泡泡机枪全自动手持1 3 6岁生日圣诞礼物28 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "202696559054f31fcf4ab783125930d3c7b9ae21b4899cd6d592a7f7cabb9b0e",
       "source": "rss-smzdm",
       "title": "今日必买:东阿阿胶 桃花姬阿胶糕300g礼盒装 212.5元返65值得买积分后",
@@ -487,6 +729,31 @@
         "需用券"
       ],
       "titleKey": "金典伊利金典纯牛奶250ml 24盒整箱44 17元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "c81e7f6a4af94179705a074b65e2b68ba40066a1d0fda775a26a5be7ea2cfaa6",
+      "source": "rss-nodeloc",
+      "title": "5分钟内就在我的Mac上替换掉了Docker Desktop!快来试试吧——无需注册账号。",
+      "url": "https://www.nodeloc.com/t/122498",
+      "published": "2026-12-16T02:20:40+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "Colima Desk",
+        "Mac Docker",
+        "开源工具",
+        "GitHub"
+      ],
+      "titleKey": "5分钟内就在我mac上替换掉了docker desktop快来试试吧无需注册账号",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1119,6 +1386,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "1573ce0881d5b73e0500e428bc1d8ef03b77b3146666deda73b336766d70a213",
+      "source": "rss-veidc",
+      "title": "DMIT:美国洛杉矶AS3 VPS补货,AMD EPYC 7003 Series,可选CN2 GIA/CMIN2/国际BPG,年付$36.9起",
+      "url": "https://www.veidc.com/54607.html",
+      "published": "2026-12-15T16:21:29+00:00",
+      "expires": null,
+      "price": 265.68,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "DMIT",
+        "洛杉矶VPS",
+        "CN2 GIA"
+      ],
+      "titleKey": "dmit美国洛杉矶as3 vps补货amd epyc 7003 series可选cn2 gia cmin2国际bpg年付",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c1436bd967d77a41747991ee9bceb9144a7eaa0e10cacba5c125fc77995e598b",
       "source": "rss-smzdm",
       "title": "asahi 朝日超爽啤酒 500ml*12罐 整箱装 500mL 12罐 65元(需用券)",
@@ -1139,6 +1430,30 @@
         "满79减14券"
       ],
       "titleKey": "asahi朝日超爽啤酒500ml 12罐整箱装500ml 12罐65元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "2278d3abf324f4f57041f8c8a7447db20bd8501d84620e5e2d3d4f9eccf5cb23",
+      "source": "rss-nodeloc",
+      "title": "(已加新额度)晚间新模型福利",
+      "url": "https://www.nodeloc.com/t/122447",
+      "published": "2026-12-15T15:43:40+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "DeepSeek新模型",
+        "API免费额度",
+        "中转API"
+      ],
+      "titleKey": "晚间新模型福利",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1168,6 +1483,56 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "e73b630d6e0bf602e61972e802d5900b4477e7ce5668e2687b6f18647d52f889",
+      "source": "rss-smzdm",
+      "title": "禧仕多 禧天龙收纳箱家用加大加厚 52升 石青3个 58.93元返10积分后",
+      "url": "https://www.smzdm.com/p/187896875",
+      "published": "2026-12-15T14:19:11+00:00",
+      "expires": null,
+      "price": 58.93,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "禧仕多",
+        "收纳箱",
+        "52升",
+        "补贴价"
+      ],
+      "titleKey": "禧仕多禧天龙收纳箱家用加大加厚52升石青3个58 93元返10积分后",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "bb1ff59a58b2e65686aaaf7cb56cd3e43c22bd9ebb99c2cbb01eb6f4e0251470",
+      "source": "rss-nodeloc",
+      "title": "FreeDns将预计恢复无限制配额&永久有效",
+      "url": "https://www.nodeloc.com/t/122427",
+      "published": "2026-12-15T13:55:53+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "FreeDns",
+        "nodeloc",
+        "免费DNS",
+        "无限配额"
+      ],
+      "titleKey": "freedns将预计恢复无限制配额永久有效",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "cb6ed386e479cb8328eedca559b227c4cbef20a8ac83416f1bacd7744c9efa11",
       "source": "rss-meta-appinn",
       "title": "【开发者自荐】Vormio:免启动直看 Blender / ZBrush / C4D 等 59 组 3D 与游戏设计格式的本地只读检视器",
@@ -1189,6 +1554,30 @@
         "Beta免费商用"
       ],
       "titleKey": "vormio免启动直看blender zbrush c4d等59组3d与设计格式本地只读检视器",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9588276e15b936519a29aec533d249f14940461f42956d7d67c5d97de7514616",
+      "source": "rss-laozuo",
+      "title": "JTTI圣诞节优惠 - 香港服务器首月5折仅199美元 CN2 GIA/AS9929/CMIN2三网直连",
+      "url": "https://www.laozuo.org/33763.html",
+      "published": "2026-12-15T12:14:49+00:00",
+      "expires": null,
+      "price": 1432.8,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "JTTI香港服务器",
+        "CN2 GIA",
+        "独立服务器优惠"
+      ],
+      "titleKey": "jtti圣诞节优惠香港服务器首月5折仅199美元cn2 gia as9929 cmin2三网直连",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1771,6 +2160,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "a160ab13569e7f209305f5dc86e0b8184d57fcedb7e9681ec558862d26c0094e",
+      "source": "rss-vpsjxw",
+      "title": "Jtti圣诞限时促销:香港服务器首月50%折扣仅$199/月,CN2 GIA/AS9929/CMIN2三网直连",
+      "url": "https://www.vpsjxw.com/dedicated-server/jtti261215",
+      "published": "2026-12-15T08:17:46+00:00",
+      "expires": null,
+      "price": 1432.8,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "Jtti",
+        "香港服务器",
+        "香港VPS",
+        "圣诞促销"
+      ],
+      "titleKey": "jtti圣诞限时促销香港服务器首月50折扣仅199月cn2 gia as9929 cmin2三网直连",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "de99bd0d187c85b7fb24a40d18e9fd6f7ba07e9282b11915a16816722e88d53c",
       "source": "rss-smzdm",
       "title": "361° 男款针织加绒外套 652544601 76.5元(需用券)",
@@ -1863,6 +2277,30 @@
         "长款羽绒服"
       ],
       "titleKey": "坦博尔男款泡芙长款连帽羽绒服521元返30积分后",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "013446c356578accad11a7f40a7993abe8eeba2e7fcf51f0a259f42bc25e11c6",
+      "source": "rss-vpsjxw",
+      "title": "akkocloud:美国/德国/英国CN2 GIA VPS补货,年付特惠套餐499元/年起",
+      "url": "https://www.vpsjxw.com/cn2_vps/akkocloud261215",
+      "published": "2026-12-15T07:42:47+00:00",
+      "expires": null,
+      "price": 499,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "akkocloud",
+        "CN2 GIA VPS",
+        "年付套餐"
+      ],
+      "titleKey": "akkocloud美国德国英国cn2 gia vps补货年付特惠套餐499元年起",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2185,6 +2623,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "0a1c3b2c42538030b7f6eb4526c796aa415c141b8acb2703586015a9d8bef5d6",
+      "source": "rss-veidc",
+      "title": "ACEBGP:上线美国/香港/日本双程CN2 GIA优化线路VPS,月付45元起,另可选原生IP家宽系列,完美解锁TikTok/AI/流媒体等应用",
+      "url": "https://www.veidc.com/54604.html",
+      "published": "2026-12-15T04:12:34+00:00",
+      "expires": null,
+      "price": 45,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "ACEBGP",
+        "美国VPS",
+        "CN2 GIA",
+        "日本VPS"
+      ],
+      "titleKey": "acebgp上线美国香港日本双程cn2 gia优化线路vps月付45元起另可选原生ip家宽系列完美解锁tiktok ai",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "9dd9440903ea20fa07b8a571c3f0e3d230fd6c89fce7cd0a7cfa7a5d7cdce843",
       "source": "rss-keylol",
       "title": "F站锁区游戏《Lust for Darkness》¥7.97",
@@ -2254,6 +2717,30 @@
         "积分兑换"
       ],
       "titleKey": "京东plus会员积分兑glm会员周卡",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9fba1c74906dec080b04477305caa1471307f755ad8c6728721e9c8a7e2f4466",
+      "source": "rss-veidc",
+      "title": "荫云:全场VPS 七折低至$4.2/月起,可选香港/台湾/韩国/越南/日本/马来西亚/新加坡/美国/英国/法国/德国/西班牙双ISP原生IP/住宅VPS",
+      "url": "https://www.veidc.com/54601.html",
+      "published": "2026-12-15T03:39:21+00:00",
+      "expires": null,
+      "price": 30.24,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "荫云VPS",
+        "黑五七折",
+        "原生IP主机"
+      ],
+      "titleKey": "荫云全场vps七折低至4 2月起可选香港台湾韩国越南日本马来西亚新加坡美国英国法国德国西班牙双isp原生ip住宅vps",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2696,6 +3183,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "d13a1d46f9f223617237b2e6d1f04216792860d269d5340dcd02438a88b1361c",
+      "source": "rss-veidc",
+      "title": "WePC 车库云: 全球TikTok专用VPS,部分节点月付9折/年付8折,可选荷兰/意大利/韩国/美国/英国等20+,月付42元起",
+      "url": "https://www.veidc.com/54598.html",
+      "published": "2026-12-14T16:01:19+00:00",
+      "expires": null,
+      "price": 42,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "WePC车库云",
+        "TikTok专用VPS",
+        "VPS月付折扣"
+      ],
+      "titleKey": "wepc车库云全球tiktok专用vps部分节点月付9折年付8折可选荷兰意大利韩国美国英国等20月付42元起",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "a9e799146725c93f8a46b3926e571535fd09b283f83f10c9d3cd41f00d3f49ba",
       "source": "rss-meta-appinn",
       "title": "通知收纳 - 逐条隐藏 Android 通知栏里赶不走的通知[Android]",
@@ -2861,6 +3372,30 @@
         "免费在线模型"
       ],
       "titleKey": "tedcub像微信群一样使唤本地ai队友干活长对话省48 57 token",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0cf0f0d612e3d28ed07466924aab9980e89ab1e9e3c3e691fc21ee6fb1b21726",
+      "source": "rss-vpsjxw",
+      "title": "Digital-vm促销:全场VPS低至$8/月,10Gbps带宽/不限流量/多机房可选",
+      "url": "https://www.vpsjxw.com/vps_promo/digital-vm250908",
+      "published": "2026-12-14T12:55:04+00:00",
+      "expires": null,
+      "price": 57.6,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-16T06:06:51+00:00",
+      "tags": [
+        "Digital-vm",
+        "VPS促销",
+        "全场8折"
+      ],
+      "titleKey": "digital vm促销全场vps低至8月10gbps带宽不限流量多机房可选",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -13557,54 +14092,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "d3229f1b76d718ecd6029393bf3ae2b15b755b33770b0819df894d8944dea24f",
-      "source": "rss-smzdm",
-      "title": "88VIP:鱻谣 无保水剂 虾仁 加大号 1kg 41/50 72.03元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/187552235",
-      "published": "2026-12-09T06:03:49+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-09T06:05:39+00:00",
-      "tags": [
-        "天猫88VIP",
-        "鱻谣虾仁",
-        "满件用券"
-      ],
-      "titleKey": "88vip鱻谣无保水剂虾仁加大号1kg 41 50 72 03元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "9cd4920ad8f40f1659211a1be795582d374be05dc6489d71f3be011ae78c7daf",
-      "source": "rss-smzdm",
-      "title": "挚听 耳背式助听器 小月牙Air 双耳 4479元",
-      "url": "https://www.smzdm.com/p/187552576",
-      "published": "2026-12-09T06:03:39+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-09T06:05:39+00:00",
-      "tags": [
-        "挚听助听器",
-        "京东",
-        "小月牙Air"
-      ],
-      "titleKey": "挚听耳背式助听器小月牙air双耳4479元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "f66f6650ca9479183da8b7a4f6397e49a8a2fb36f4d407d9ec91f53d864306c9",
       "source": "openrouter-free",
       "title": "OpenRouter 新免费模型:Meta: Muse Ember 1.1 (free)",
@@ -13758,6 +14245,307 @@
     }
   ],
   "daily": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "id": "8fc5213dad83ea4bc294628f6d8680950375c9cb031354aaa649a96117d8b7a9",
+          "source": "rss-meta-appinn",
+          "title": "【开发者自荐】电子书翻译:用 AI 整本翻译 EPUB / PDF,保留排版和目录脚注,可出双语对照 [Web]",
+          "url": "https://meta.appinn.net/t/topic/98859",
+          "published": "2026-12-15T23:48:54+00:00",
+          "expires": null,
+          "price": 0.09,
+          "bucket": "ai",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T01:38:29+00:00",
+          "tags": [
+            "电子书翻译",
+            "EPUB PDF翻译",
+            "Web工具"
+          ],
+          "titleKey": "电子书翻译用ai整本翻译epub pdf保留排版和目录脚注可出双语对照",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "12320ad497cdb02b8e747c33fbbb21bf180d2d3bbce52003b2c5ea235b917b4f",
+          "source": "openrouter-free",
+          "title": "OpenRouter 新免费模型:ScaleDown: Toolcall Fast (free)",
+          "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
+          "published": "2026-12-15T17:48:18+00:00",
+          "expires": null,
+          "price": 0,
+          "bucket": "ai",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T01:38:29+00:00",
+          "tags": [
+            "OpenRouter",
+            "Toolcall Fast",
+            "免费模型"
+          ],
+          "titleKey": "openrouter scaledown: toolcall fast",
+          "officialEvidence": "https://openrouter.ai/scaledown/toolcall-fast:free",
+          "evidenceStatus": "issuer_feed",
+          "verifiedAt": "2026-12-16T01:38:29+00:00"
+        },
+        {
+          "id": "a7878cfc7c9cefaf8f4be8ffa616027079ce6d492f7cd05823d93417741ebef3",
+          "source": "rss-meta-appinn",
+          "title": "【开发者自荐】MyBooks: 私有化部署的 Calibre 个人书库,内置 AI 藏书助手,支持多设备访问与多人共享共读",
+          "url": "https://meta.appinn.net/t/topic/98825",
+          "published": "2026-12-15T11:21:56+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "ai",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T01:38:29+00:00",
+          "tags": [
+            "MyBooks",
+            "Calibre",
+            "电子书库",
+            "私有化部署"
+          ],
+          "titleKey": "mybooks私有化部署calibre个人书库内置ai藏书助手支持多设备访问与多人共享共读",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "bf6f6380d7c726565b5c7802708f3163c2747b71fad429f18dc7c5b1ea3333db",
+          "source": "rss-meta-appinn",
+          "title": "【开发者自荐】Playlog,自部署的跨平台 3D 游影音日志",
+          "url": "https://meta.appinn.net/t/topic/98723",
+          "published": "2026-12-14T13:05:57+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "ai",
+          "quality": 4,
+          "reason": "有明确开发者福利信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-15T05:23:20+00:00",
+          "tags": [
+            "Playlog游戏日志",
+            "开源自部署应用",
+            "GitHub源码",
+            "跨平台游玩记录"
+          ],
+          "titleKey": "playlog自部署跨平台3d游影音日志",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "eec056ab1a83293e3e5a890748afc5bbb0de0ad1f390c47ef4c47ac657f911e2",
+          "source": "rss-smzdm",
+          "title": "孩视宝 非凡护眼大路灯全光谱学生学习客厅书房卧室落地台灯N5-180W-A-1 3308.75元",
+          "url": "https://www.smzdm.com/p/187925532",
+          "published": "2026-12-16T05:49:26+00:00",
+          "expires": null,
+          "price": 583.9,
+          "bucket": "shopping",
+          "quality": 4,
+          "reason": "有明确优惠信息，实际价格及领取资格需核实",
+          "offerType": "product",
+          "obtain": "conditional",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T05:50:49+00:00",
+          "tags": [
+            "京东",
+            "护眼台灯",
+            "孩视宝",
+            "满减补贴"
+          ],
+          "titleKey": "孩视宝非凡护眼大路灯全光谱学生学习客厅书房卧室落地台灯n5 180w a 1 3308 75元",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "d58ebedbf70074bba9c68af369bcb98fe9753db13408497b355e4fd72e1009e5",
+          "source": "rss-smzdm",
+          "title": "京东京造 长颈鹿lite2S 大路灯护眼灯学习灯普瑞双芯灯珠 已接入米家app 699元",
+          "url": "https://www.smzdm.com/p/187925501",
+          "published": "2026-12-16T05:49:01+00:00",
+          "expires": null,
+          "price": 174.75,
+          "bucket": "shopping",
+          "quality": 4,
+          "reason": "有明确优惠信息，实际价格及领取资格需核实",
+          "offerType": "product",
+          "obtain": "paid",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T05:50:49+00:00",
+          "tags": [
+            "京东京造",
+            "护眼大路灯",
+            "普瑞双芯",
+            "米家app"
+          ],
+          "titleKey": "京东京造长颈鹿lite2s大路灯护眼灯学习灯普瑞双芯灯珠已接入米家app 699元",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "d0ad450b90095e55a3a53a5f2278ddb6be204aadc230715565f11d96ecc90aa9",
+          "source": "rss-smzdm",
+          "title": "大象 幻久湿巾 4盒共12片 24元(需买2件,共48元)",
+          "url": "https://www.smzdm.com/p/187921699",
+          "published": "2026-12-16T05:48:37+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "shopping",
+          "quality": 4,
+          "reason": "有明确优惠信息，实际价格及领取资格需核实",
+          "offerType": "product",
+          "obtain": "paid",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T05:50:49+00:00",
+          "tags": [
+            "京东促销",
+            "湿巾",
+            "买2件优惠"
+          ],
+          "titleKey": "大象幻久湿巾4盒共12片24元",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "57183a587891cda69dd1cf27e7bc135c3558cec7ef176814c7f40a37fa0f11d4",
+          "source": "rss-isthereanydeal",
+          "title": "Courier of the Dead on Epic Game Store",
+          "url": "https://isthereanydeal.com/giveaways/16934",
+          "published": "2026-12-16T00:20:51+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "media",
+          "quality": 5,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T05:50:49+00:00",
+          "tags": [
+            "Epic Games Store",
+            "Courier of the D",
+            "免费领取"
+          ],
+          "titleKey": "courier dead",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "a1b8d2292dcb6e034c82907686ab42f30f3693f16bf7c3e6a49d748c07f22763",
+          "source": "rss-isthereanydeal",
+          "title": "Dying Light - Hellraid on Steam",
+          "url": "https://isthereanydeal.com/giveaways/16907",
+          "published": "2026-12-12T03:48:36+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "media",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-12T06:04:43+00:00",
+          "tags": [
+            "Dying Light",
+            "Hellraid",
+            "Steam限免",
+            "限時免費"
+          ],
+          "titleKey": "dying light hellraid",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "5c37418de8ff3978830a060eaa06c283e8cf8f481a9f7153bd62d3923c55fca6",
+          "source": "rss-isthereanydeal",
+          "title": "HORN free on MOBILE from EGS on Epic Game Store",
+          "url": "https://isthereanydeal.com/giveaways/16901",
+          "published": "2026-12-11T20:24:10+00:00",
+          "expires": null,
+          "price": 0,
+          "bucket": "media",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-12T02:21:56+00:00",
+          "tags": [
+            "Epic Game Store",
+            "HORN",
+            "限时免费"
+          ],
+          "titleKey": "horn",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "c81e7f6a4af94179705a074b65e2b68ba40066a1d0fda775a26a5be7ea2cfaa6",
+          "source": "rss-nodeloc",
+          "title": "5分钟内就在我的Mac上替换掉了Docker Desktop!快来试试吧——无需注册账号。",
+          "url": "https://www.nodeloc.com/t/122498",
+          "published": "2026-12-16T02:20:40+00:00",
+          "expires": null,
+          "price": null,
+          "bucket": "other",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T06:06:51+00:00",
+          "tags": [
+            "Colima Desk",
+            "Mac Docker",
+            "开源工具",
+            "GitHub"
+          ],
+          "titleKey": "5分钟内就在我mac上替换掉了docker desktop快来试试吧无需注册账号",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        },
+        {
+          "id": "09ec04d9ace4b75c7bfecc96b3ebafdde02d6d8dd521115be5ca129b59c9870f",
+          "source": "rss-meta-appinn",
+          "title": "墨卡离线效率工具集 Moka Toolbox - 3 款零上传纯本地单文件 HTML 工具(证件防盗水印去EXIF、300DPI证件照/水晶标拼版、CSV修GBK乱码脱敏)[Web/跨平台]",
+          "url": "https://meta.appinn.net/t/topic/98847",
+          "published": "2026-12-15T14:24:59+00:00",
+          "expires": null,
+          "price": 2.9,
+          "bucket": "other",
+          "quality": 4,
+          "reason": "有明确免费领取或使用信息",
+          "offerType": "product",
+          "obtain": "free",
+          "reviewStatus": "ai-screened",
+          "firstSeen": "2026-12-16T01:38:29+00:00",
+          "tags": [
+            "Moka Toolbox",
+            "离线工具",
+            "单文件HTML",
+            "证件照拼版"
+          ],
+          "titleKey": "墨卡离线效率工具集moka toolbox 3款零上传纯本地单文件html工具",
+          "evidenceStatus": "community_source",
+          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
@@ -17059,7 +17847,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-16T05:50:46+00:00",
+      "verifiedAt": "2026-12-16T06:03:57+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
