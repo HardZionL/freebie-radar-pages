@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "source_id": "rss-smzdm-coupon",
+    "title": "美团到店 周末堂食半价 每日可领:美团到店 吃喝玩乐 美食团购满300-40/190-27/120-15/80-40等神券 12-15 99k+人已领 免费领取",
+    "url": "https://www.smzdm.com/p/161616968",
+    "summary": "来自公开优惠券/餐饮外卖频道,券额、领取限制及有效期必须以原网页核对",
+    "published_at": null,
+    "expires_at": null,
+    "category": "goods",
+    "kind": "deal",
+    "obtain": "free",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-12-16T01:38:29+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "source_unreachable"
+  }
+]
