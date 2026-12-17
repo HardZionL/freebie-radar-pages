@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T20:03:57+00:00",
+  "updatedAt": "2026-12-17T21:29:15+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "1c316a01d090252f03f83d361ff13f1a0f5ae90ebfb7a99a74a28e38d82a3738",
+      "source": "rss-smzdm",
+      "title": "恒洁 钢琴按键恒温防烫分体式淋浴花洒套装 Y55 351.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188008831",
+      "published": "2026-12-17T18:55:34+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "恒洁",
+        "淋浴花洒",
+        "需用券"
+      ],
+      "titleKey": "恒洁钢琴按键恒温防烫分体式淋浴花洒套装y55 351 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "7e222984a3152445c5ecae29c1ab07fa2977d9ec53d00ab36b599a86f5ab06c4",
       "source": "rss-smzdm",
@@ -1498,6 +1522,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "e8f5b8f690374480d92809fb9ef59f42c1d9fd527523df91cbd62e0cda900577",
+      "source": "rss-smzdm",
+      "title": "八瑞祥 即食熟食腊味火腿礼盒 1760克 40.33元(需用券)",
+      "url": "https://www.smzdm.com/p/187998540",
+      "published": "2026-12-17T12:57:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "八瑞祥",
+        "火腿礼盒",
+        "即食腊味"
+      ],
+      "titleKey": "八瑞祥即食熟食腊味火腿礼盒1760克40 33元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "72af1e9cba32db2032b58a0b80e9ed255b69f4c472b61a36fc0f8e51e82a7013",
       "source": "gamerpower",
       "title": "The Dark Meadow (Mobile) Giveaway",
@@ -1518,6 +1566,30 @@
         "免费游戏"
       ],
       "titleKey": "dark meadow",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d3592e821e6580639e07cdd46afc95795f13f6cfdef4e951a6b8ff09dcc5dadc",
+      "source": "rss-smzdm",
+      "title": "吉祥馄饨 猪肉小馄饨速冻 618克90粒 16.74元(需买4件,需用券)",
+      "url": "https://www.smzdm.com/p/187997890",
+      "published": "2026-12-17T12:44:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "吉祥馄饨",
+        "速冻馄饨",
+        "猪肉小馄饨"
+      ],
+      "titleKey": "吉祥馄饨猪肉小馄饨速冻618克90粒16 74元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1960,6 +2032,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "f0927e0df8cda6978fec55e002ee45a18c11b176cf2f917b1e810422cd34a56e",
+      "source": "rss-smzdm",
+      "title": "洋琪食品 佐酒系列激辣芥未章鱼 7.78元(需买9件,需用券)",
+      "url": "https://www.smzdm.com/p/187992659",
+      "published": "2026-12-17T09:59:27+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "洋琪食品",
+        "芥末章鱼",
+        "佐酒零食"
+      ],
+      "titleKey": "洋琪食品佐酒系列激辣芥未章鱼7 78元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "73987b9a6d57e7b02f9a4c7f0798e80d52fa01145a996a4c8d743bb718c06b2d",
       "source": "hn-offers",
       "title": "Show HN: Better Humanizer – a free AI text humanizer that keeps citations",
@@ -2004,6 +2100,30 @@
         "50GB流量"
       ],
       "titleKey": "enzonic官方vpn节点每个月50个g",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "5561984218c03845fecc87b0920f5975867a7999ce4c725856279fd55fe3be90",
+      "source": "rss-smzdm",
+      "title": "小黄象 橄榄油香煎鸡排低脂高蛋白鸡胸肉半成品冷冻早餐年货 20片香煎鸡排 99元(需用券)",
+      "url": "https://www.smzdm.com/p/187991261",
+      "published": "2026-12-17T09:29:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "小黄象",
+        "鸡胸肉",
+        "鸡排半成品"
+      ],
+      "titleKey": "小黄象橄榄油香煎鸡排低脂高蛋白鸡胸肉半成品冷冻早餐年货20片香煎鸡排99元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5602,6 +5722,30 @@
         "离线安全审计工具",
         "Show HN"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "df1d023e577a0d0fef09e79ffd1e0c38447e6278fa5b43e0d66226089b5d00af",
+      "source": "rss-smzdm",
+      "title": "水一方 现烤烤鱼片 先生鱼片60g 4.85元(需买6件,需用券)",
+      "url": "https://www.smzdm.com/p/187924371",
+      "published": "2026-12-16T05:01:25+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T21:29:15+00:00",
+      "tags": [
+        "水一方烤鱼片",
+        "烤鱼片60g",
+        "满件用券"
+      ],
+      "titleKey": "水一方现烤烤鱼片先生鱼片60g 4 85元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -20058,7 +20202,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-17T18:18:30+00:00",
+      "verifiedAt": "2026-12-17T21:29:14+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
