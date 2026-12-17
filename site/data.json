@@ -1,7 +1,176 @@
 {
-  "updatedAt": "2026-12-17T18:18:34+00:00",
+  "updatedAt": "2026-12-17T20:03:57+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "7e222984a3152445c5ecae29c1ab07fa2977d9ec53d00ab36b599a86f5ab06c4",
+      "source": "rss-smzdm",
+      "title": "京东 洗衣服务 衣鞋任洗4件 上门取送 去渍整形 价值2000元内衣服鞋子 55.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188008604",
+      "published": "2026-12-17T18:37:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "京东洗衣服务",
+        "衣鞋任洗",
+        "上门取送"
+      ],
+      "titleKey": "京东洗衣服务衣鞋任洗4件上门取送去渍整形元内衣服鞋子55 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "21c14572fc3f1939fcaf7037bb90c566596334ce365c6bfefe12b321d11d1dc2",
+      "source": "hn-offers",
+      "title": "Show HN: Nutriterm – An offline, open-source nutrition TUI for the terminal",
+      "url": "https://news.ycombinator.com/item?id=50940307",
+      "published": "2026-12-17T18:33:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "Nutriterm开源",
+        "营养追踪TUI",
+        "GitHub开源项目",
+        "离线终端应用"
+      ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "c5877ccbe79b118c88f6fbec25218df8161851180544cd29f0c4f81f3f3bbc12",
+      "source": "rss-smzdm",
+      "title": "多乐士 森呼吸淳零儿童竹炭全效墙面乳胶漆 458元(需用券)",
+      "url": "https://www.smzdm.com/p/188008538",
+      "published": "2026-12-17T18:32:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "多乐士",
+        "乳胶漆",
+        "儿童漆",
+        "天猫超市"
+      ],
+      "titleKey": "多乐士森呼吸淳零儿童竹炭全效墙面乳胶漆458元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "be11f6dfde88aa10a24f7247aa3a850221e2a9f7e2ad6d938103d69e13653ecf",
+      "source": "rss-smzdm",
+      "title": "京东家政 3小时单次日常保洁兑换券 家政保洁上门服务 家庭清洁换季家务 可使用区域见商详页 67.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188008497",
+      "published": "2026-12-17T18:28:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "京东家政",
+        "保洁兑换券",
+        "上门清洁"
+      ],
+      "titleKey": "京东家政3小时单次日常保洁兑换券家政保洁上门服务家庭清洁换季家务可使用区域见商详页67 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7d4511eb6d6ccbba3d693903d2ab7f2e5fa6e5f3561c68120de20b7bd810540d",
+      "source": "rss-smzdm",
+      "title": "箭牌 304不锈钢日式厨房洗菜盆大单槽台下盆 319.79元(需用券)",
+      "url": "https://www.smzdm.com/p/188008433",
+      "published": "2026-12-17T18:22:06+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "箭牌",
+        "厨房洗菜盆",
+        "304不锈钢"
+      ],
+      "titleKey": "箭牌304不锈钢日式厨房洗菜盆大单槽台下盆319 79元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "060950375f11fd61acf45cbbdafbaa71fbea87ea8d77e4990771de283d28f409",
+      "source": "rss-smzdm",
+      "title": "联想 高速移动固态u盘1T双接口手机电脑两用大容量typec移动硬盘2T 169元",
+      "url": "https://www.smzdm.com/p/188008395",
+      "published": "2026-12-17T18:20:06+00:00",
+      "expires": null,
+      "price": 169,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "联想U盘",
+        "天猫超市",
+        "移动固态硬盘"
+      ],
+      "titleKey": "联想高速移动固态u盘1t双接口手机电脑两用大容量typec移动硬盘2t 169元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ce047c74703615f7af7becec2e4656f37ef286e3049d7ea5e9251c410d1455c9",
+      "source": "rss-smzdm",
+      "title": "美的 风暖浴霸照明排气扇一体集成吊顶 Y20 347.8元(需用券)",
+      "url": "https://www.smzdm.com/p/188008368",
+      "published": "2026-12-17T18:18:06+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "美的风暖浴霸",
+        "集成吊顶浴霸",
+        "需用券低价"
+      ],
+      "titleKey": "美风暖浴霸照明排气扇一体集成吊顶y20 347 8元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "c0e4328beb5b98a012c5bafe8da0e4ae95c218f053b74aa38946b7abb32ed655",
       "source": "rss-isthereanydeal",
@@ -144,6 +313,30 @@
         "什么值得买"
       ],
       "titleKey": "探路者男款软壳裤tammbo91770 186 88元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b05154986461cf5a20ea885944b5db79055ae23f6d1dbee1334042a4729cc6d2",
+      "source": "rss-smzdm",
+      "title": "可心柔 婴儿乳霜云柔巾 3层120抽×15包 S码 32.77元(需用券)",
+      "url": "https://www.smzdm.com/p/188007053",
+      "published": "2026-12-17T17:08:25+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "可心柔云柔巾",
+        "婴儿乳霜纸巾",
+        "需用券低价"
+      ],
+      "titleKey": "可心柔婴儿乳霜云柔巾3层120抽15包s码32 77元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1085,6 +1278,30 @@
         "GPT/Claude API"
       ],
       "titleKey": "限时10天磐石api注册送30测试金再抽20位佬友每人100测试金",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "52e5b1031f310f0ea0df6c7b9932e0546400c083907ea8ae43a84d65029bb315",
+      "source": "rss-smzdm",
+      "title": "晨洲岛 蓝屏背光迷你数字万用表 16.73元(需用券)",
+      "url": "https://www.smzdm.com/p/188001874",
+      "published": "2026-12-17T14:49:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "晨洲岛万用表",
+        "迷你数字万用表",
+        "需用券低价"
+      ],
+      "titleKey": "晨洲岛蓝屏背光迷你数字万用表16 73元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -8446,6 +8663,30 @@
         "水果券"
       ],
       "titleKey": "mzploi巨无霸四川特大果春见耙耙柑4 5斤装单果80mm 34 96元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "487ffd6cbf0b0fb85a046ec9487950bf1a2381bd668d0f866d28eba5a4ab6d38",
+      "source": "rss-nodeloc",
+      "title": "NodeSeek 开源了他们的社区源码",
+      "url": "https://www.nodeloc.com/t/122312",
+      "published": "2026-12-15T00:29:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T20:03:57+00:00",
+      "tags": [
+        "NodeSeek源码",
+        "社区开源",
+        "GitHub开源项目"
+      ],
+      "titleKey": "nodeseek开源了他们社区源码",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -15911,31 +16152,6 @@
         "开源工具",
         "团队协作"
       ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "690b73511cc47573e5b892eb84201b35b6aec84982c10f3d6c66d3a39b54fd4f",
-      "source": "rss-9to5toys",
-      "title": "Expand your LEGO City with this Beach Streetcar scene, 4x minifigures + 5x animals at a $60 low",
-      "url": "https://9to5toys.com/2026/12/10/lego-city-beach-streetcar",
-      "published": "2026-12-10T18:58:44+00:00",
-      "expires": null,
-      "price": 432,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T06:06:26+00:00",
-      "tags": [
-        "乐高",
-        "LEGO City",
-        "Amazon",
-        "沙滩电车"
-      ],
-      "titleKey": "expand lego city beach",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
