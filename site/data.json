@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-17T22:43:45+00:00",
+  "updatedAt": "2026-12-17T23:42:17+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "75cbcb6c93aea37d05414f5f858f78e1f3ea53f91cd1a940b67f6d71aa0964f2",
+      "source": "rss-meta-appinn",
+      "title": "【开发者自荐】屉·Cabinet,给 Mac 菜单栏装个「床头柜」,优雅收纳与切换图标组合",
+      "url": "https://meta.appinn.net/t/topic/99074",
+      "published": "2026-12-17T23:18:41+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T23:42:17+00:00",
+      "tags": [
+        "Mac菜单栏工具",
+        "免费开源软件",
+        "屉Cabinet"
+      ],
+      "titleKey": "屉cabinet给mac菜单栏装个床头柜优雅收纳与切换图标组合",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "156489a05d1b954a3ff6e1d055a3b9af5db0fca32f74de9248488a08b24aa750",
+      "source": "rss-meta-appinn",
+      "title": "[开发者自荐] XFM - 一款用 Rust 开发的双栏文件管理器, 支持 Windows 和 macOS",
+      "url": "https://meta.appinn.net/t/topic/99073",
+      "published": "2026-12-17T23:17:28+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T23:42:17+00:00",
+      "tags": [
+        "XFM文件管理器",
+        "Rust开发",
+        "免费无广告"
+      ],
+      "titleKey": "xfm一款用rust开发双栏文件管理器支持windows和macos",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "ee674564a2447939b0d172339ef6045c722ab765590a798be5baca2b3d3e2422",
       "source": "steam-free",
@@ -98,6 +146,30 @@
         "PC游戏免费"
       ],
       "titleKey": "亡灵信使",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "80df8217bff651b592066a9025112d421b98a1dc1cdfcbb65fe0930d2d71e0ef",
+      "source": "rss-smzdm",
+      "title": "沃隆 坚果星球每日坚果 600g(30日装) 39.9元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188012083",
+      "published": "2026-12-17T22:15:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T23:42:17+00:00",
+      "tags": [
+        "沃隆",
+        "每日坚果",
+        "买2件用券"
+      ],
+      "titleKey": "沃隆坚果星球每日坚果600g 39 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1791,6 +1863,30 @@
         "GPT/Claude API"
       ],
       "titleKey": "限时10天磐石api注册送30测试金再抽20位佬友每人100测试金",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "57587ae2751f5b47358ecb94674ba9abea46922db1f52c7e7c6e15663c7e0e8d",
+      "source": "rss-smzdm",
+      "title": "淘金币可用:膳食密码 杨枝甘露南非红西柚复合果汁 995ml×2瓶 27.11元淘金币到手21.71元",
+      "url": "https://www.smzdm.com/p/188002893",
+      "published": "2026-12-17T14:58:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T23:42:17+00:00",
+      "tags": [
+        "淘金币",
+        "杨枝甘露",
+        "红西柚果汁"
+      ],
+      "titleKey": "淘金币可用膳食密码杨枝甘露南非红西柚复合果汁995ml 2瓶27 11元淘金币到手21 71元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -16786,54 +16882,6 @@
         "桌面壁纸"
       ],
       "titleKey": "bingscape好用桌面壁纸软件每天一张高清4k风景壁纸",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ee461f1b24b7b80820d90f7ff8dc7e186f79d2f85c1fec00476c0dbc5fcc2d8c",
-      "source": "rss-isthereanydeal",
-      "title": "PInlody Midnight Gold free on EGS on Epic Game Store",
-      "url": "https://isthereanydeal.com/giveaways/16898",
-      "published": "2026-12-10T23:34:19+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "media",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T06:06:26+00:00",
-      "tags": [
-        "Epic Game Store",
-        "Pinlody Midnight",
-        "免费领游戏"
-      ],
-      "titleKey": "pinlody midnight gold",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "26f1535e8fa613c57e51e668458fa7a8da39e4df9a2379afdd18d3268b11be17",
-      "source": "rss-isthereanydeal",
-      "title": "Wondering Heart free on EGS on Epic Game Store",
-      "url": "https://isthereanydeal.com/giveaways/16899",
-      "published": "2026-12-10T23:33:38+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "media",
-      "quality": 5,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T06:06:26+00:00",
-      "tags": [
-        "Epic Game Store",
-        "Wondering Heart",
-        "免费领游戏"
-      ],
-      "titleKey": "wondering heart",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
