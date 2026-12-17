@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:03:34+00:00",
+  "updatedAt": "2026-12-17T18:18:34+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -99,6 +99,79 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "62e475811a4dd5058394de1067dab3fbb02318e3b6323e462d1a64cc76a50097",
+      "source": "rss-smzdm",
+      "title": "七度空间 小马宝莉萌睡裤 防漏 M-L码12条 11.96元",
+      "url": "https://www.smzdm.com/p/188007110",
+      "published": "2026-12-17T17:11:18+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "七度空间",
+        "小马宝莉",
+        "睡裤",
+        "12条"
+      ],
+      "titleKey": "七度空间小马宝莉萌睡裤防漏m l码12条11 96元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "bbe970865874df3d4a562ff3e67cef5f100e1564005e9c6037d05bd456af0033",
+      "source": "rss-smzdm",
+      "title": "探路者 男款软壳裤 TAMMBO91770 186.88元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188007065",
+      "published": "2026-12-17T17:09:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "探路者",
+        "软壳裤",
+        "什么值得买"
+      ],
+      "titleKey": "探路者男款软壳裤tammbo91770 186 88元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f28a9a50df95a9e8eb4658385cb8b2fff0fbd8e70e3e6a1ba7f585a974071f58",
+      "source": "rss-smzdm",
+      "title": "红豆男装 100%纯棉 7A男女款保暖内衣套装 35.9元",
+      "url": "https://www.smzdm.com/p/188007041",
+      "published": "2026-12-17T17:08:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "红豆男装",
+        "保暖内衣套装",
+        "纯棉7A"
+      ],
+      "titleKey": "红豆男装100纯棉7a男女款保暖内衣套装35 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "cf9b239c044b68b7394c35d1edbf5674111830ec4c5953fa9372ee106de27d0d",
       "source": "rss-9to5toys",
       "title": "Today’s Apple TV deals up to 75% off: Super Mario Bros collection, Minions, Twilight Zone, more",
@@ -119,6 +192,200 @@
         "Apple Watch优惠"
       ],
       "titleKey": "apple tv up off:",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6c8c026887d73eb43a4a8af66ad233011ff94914988a74f1c6fead288ce6178d",
+      "source": "rss-smzdm",
+      "title": "华夫格加绒加厚长袖T恤 24.5元",
+      "url": "https://www.smzdm.com/p/188007015",
+      "published": "2026-12-17T17:07:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "华夫格T恤",
+        "加绒长袖",
+        "男装"
+      ],
+      "titleKey": "华夫格加绒加厚长袖t恤24 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8d5da5e88cbd45781a9ad713ad5109329a33aeab24756c49c02221b0124401a2",
+      "source": "rss-smzdm",
+      "title": "三枪 100%新疆纯棉抗静电保暖内衣秋裤 34.95元",
+      "url": "https://www.smzdm.com/p/188006979",
+      "published": "2026-12-17T17:05:25+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "三枪",
+        "保暖内衣",
+        "纯棉秋裤",
+        "什么值得买"
+      ],
+      "titleKey": "三枪100新疆纯棉抗静电保暖内衣秋裤34 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "997be68b8db55cacc36fde7168b65d93fe7235c06574cda70e0899424f8a3234",
+      "source": "rss-smzdm",
+      "title": "罗蒙 行政夹克羽绒服 90鸭绒 Y147A28 149元",
+      "url": "https://www.smzdm.com/p/188006978",
+      "published": "2026-12-17T17:05:21+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "罗蒙",
+        "羽绒服",
+        "行政夹克",
+        "什么值得买"
+      ],
+      "titleKey": "罗蒙行政夹克羽绒服90鸭绒y147a28 149元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b13c7d9baa1818b5dbcebb38facd42878631b38a90887016e0996d818ab9f68d",
+      "source": "rss-smzdm",
+      "title": "网易严选 650+蓬松 90%鲜绒 抗寒加厚羽绒服 169元",
+      "url": "https://www.smzdm.com/p/188006961",
+      "published": "2026-12-17T17:05:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "网易严选",
+        "羽绒服",
+        "保暖外套"
+      ],
+      "titleKey": "网易严选650蓬松90鲜绒抗寒加厚羽绒服169元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9381e14af9598f415d3549717d6ae6b2474cb0040c0480f2c98afee7e7f84188",
+      "source": "rss-smzdm",
+      "title": "乐扣乐扣 316L不锈钢水杯 440ml 24.95元",
+      "url": "https://www.smzdm.com/p/188006965",
+      "published": "2026-12-17T17:05:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "乐扣乐扣",
+        "不锈钢水杯",
+        "水壶"
+      ],
+      "titleKey": "乐扣乐扣316l不锈钢水杯440ml 24 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "252b5dd611465e15675056c7a80c4046c6f2cb63bc8f0c5ac060e2da32e2a62f",
+      "source": "rss-smzdm",
+      "title": "罗蒙 男士羽绒裤 90鸭绒 69元(需用券)",
+      "url": "https://www.smzdm.com/p/188006967",
+      "published": "2026-12-17T17:05:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "罗蒙",
+        "羽绒裤",
+        "男士羽绒裤"
+      ],
+      "titleKey": "罗蒙男士羽绒裤90鸭绒69元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0091f52277609c2627cc6fee01ecf6961e851985b7e703469d6c0a951ed72b6e",
+      "source": "rss-smzdm",
+      "title": "网易严选 小胖子PRO 男女款加厚90%白鸭绒羽绒服 169元",
+      "url": "https://www.smzdm.com/p/188006970",
+      "published": "2026-12-17T17:05:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "网易严选",
+        "白鸭绒羽绒服",
+        "服饰好价"
+      ],
+      "titleKey": "网易严选小胖子pro男女款加厚90白鸭绒羽绒服169元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0b43204753782a89710ff5a3d2403a73e9bc0873129418c8bfc1262cb108a5d7",
+      "source": "rss-veidc",
+      "title": "Dedicated:美国便宜独立服务器,e3-1270v1/v2/8GB/128GB SSD,1-10Gbps带宽,月付$35.75起,可选美国/加拿大多个机房",
+      "url": "https://www.veidc.com/54626.html",
+      "published": "2026-12-17T17:00:47+00:00",
+      "expires": null,
+      "price": 257.4,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "Dedicated.com",
+        "独立服务器",
+        "美国主机"
+      ],
+      "titleKey": "dedicated美国便宜独立服务器e3 1270v1 v2 8gb 128gb ssd 1 10gbps带宽月付35",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -508,6 +775,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "eada2691f314e3abf1daffa6d7eccbb3a877642c52dee1814778b48fee0b1c14",
+      "source": "rss-nodeloc",
+      "title": "【侧载教程】PlayLoader:iPad 上用 Swift Playgrounds 无电脑装 SideStore(v0.2.0)",
+      "url": "https://www.nodeloc.com/t/122774",
+      "published": "2026-12-17T15:52:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "PlayLoader",
+        "SideStore",
+        "Swift Playground",
+        "iPad侧载"
+      ],
+      "titleKey": "playloader ipad swift playgrounds",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "164c01c884e0841ae7b10227ab109aba736b4956582465cc30f583def564facb",
       "source": "rss-smzdm",
       "title": "小米 智能门锁 5C C级锁芯指纹电子锁 家用密码 AI指纹识别 1年超长续航 544.12元(需用券)",
@@ -868,6 +1160,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "19e3d62881f92931c3099b7540d4e34d60f67427a24711ab19c4fed709eb73c5",
+      "source": "rss-smzdm",
+      "title": "米良品 便携手持电动螺丝刀 15件套 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188001091",
+      "published": "2026-12-17T14:21:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "米良品电动螺丝刀",
+        "手持电动螺丝刀",
+        "15件套工具",
+        "什么值得买优惠"
+      ],
+      "titleKey": "米良品便携手持电动螺丝刀15件套19 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "e5d98848f561202a188f75706c48e4b4abdf022e2cc1d87861028a9406e51657",
       "source": "rss-ithome",
       "title": "Epic 喜加一:心理恐怖游戏《亡灵信使》免费领取",
@@ -960,6 +1277,30 @@
         "玩具折扣"
       ],
       "titleKey": "super mario galaxy yoshi",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "72af1e9cba32db2032b58a0b80e9ed255b69f4c472b61a36fc0f8e51e82a7013",
+      "source": "gamerpower",
+      "title": "The Dark Meadow (Mobile) Giveaway",
+      "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+      "published": "2026-12-17T12:48:11+00:00",
+      "expires": "2026-12-24T15:59:00+00:00",
+      "price": null,
+      "bucket": "media",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "Epic Games Store",
+        "The Dark Meadow",
+        "免费游戏"
+      ],
+      "titleKey": "dark meadow",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2342,6 +2683,31 @@
         "整箱白酒"
       ],
       "titleKey": "郎酒红花郎15酱香型白酒53度500ml 6瓶整箱装2017 63元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "08cc022366fd366e2e45ee4c446a24f1487dfd4e397ed76c3c466d6bd18b98b5",
+      "source": "rss-nodeloc",
+      "title": "阿里云-云工开物学生 300 元代金券",
+      "url": "https://www.nodeloc.com/t/122648",
+      "published": "2026-12-17T01:29:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 5,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "coupon",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-17T18:18:34+00:00",
+      "tags": [
+        "阿里云",
+        "云工开物",
+        "学生代金券",
+        "无门槛券"
+      ],
+      "titleKey": "阿里云云工开物学生300元代金券",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -19476,7 +19842,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-17T18:00:24+00:00",
+      "verifiedAt": "2026-12-17T18:18:30+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
