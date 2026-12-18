@@ -1,7 +1,127 @@
 {
-  "updatedAt": "2026-12-17T23:42:17+00:00",
+  "updatedAt": "2026-12-18T00:58:17+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "befd902a2a725c1457c3dde771dcf1054e39c4efc45dedea1a9bd5b953c1de29",
+      "source": "rss-nodeseek",
+      "title": "白嫖 Craft 教育版,可续期,支持 .edu.cn 邮箱",
+      "url": "https://www.nodeseek.com/post-1137765-1",
+      "published": "2026-12-18T00:52:38+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T00:58:17+00:00",
+      "tags": [
+        "Craft教育版",
+        "edu.cn邮箱",
+        "文档软件"
+      ],
+      "titleKey": "craft教育版可续期支持edu cn邮箱",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "75cbb70669817cdc1b0fa1a982df894d9a5b52cde66728b97d16e83fb4b2b55d",
+      "source": "rss-smzdm",
+      "title": "智行旅行 购买火车票立减10元,更有酒店、机票券!",
+      "url": "https://www.smzdm.com/p/187045371",
+      "published": "2026-12-18T00:50:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T00:58:17+00:00",
+      "tags": [
+        "智行旅行",
+        "火车票立减",
+        "酒店机票券"
+      ],
+      "titleKey": "智行旅行购买火车票立减10元更有酒店机票券",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8416f76498a22a005b0a0dc84ea25a56e17b72dc6329490c0e33dfee6030c354",
+      "source": "rss-smzdm",
+      "title": "特福 HARD TITANIUM ESSENTIAL 28厘米煎锅 127.5元",
+      "url": "https://www.smzdm.com/p/188013020",
+      "published": "2026-12-17T23:51:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T00:58:17+00:00",
+      "tags": [
+        "特福煎锅",
+        "硬钛煎锅",
+        "28厘米煎锅"
+      ],
+      "titleKey": "特福hard titanium essential 28厘米煎锅127 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "bbb204451ad47dc21f3ecad60b336788dd49fda3fa6ea00f83513ea8bfcbb7f5",
+      "source": "rss-smzdm",
+      "title": "优衣库 摇粒绒拉链茄克 479792 486114 129元",
+      "url": "https://www.smzdm.com/p/188012985",
+      "published": "2026-12-17T23:48:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T00:58:17+00:00",
+      "tags": [
+        "优衣库",
+        "摇粒绒茄克",
+        "拉链茄克"
+      ],
+      "titleKey": "优衣库摇粒绒拉链茄克479792 486114 129元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1273a9f958f68d6341170e52762692872611bca517dcfcd31e50b5e6323bfd92",
+      "source": "rss-smzdm",
+      "title": "Devo Life 软木鞋加绒保暖棉鞋 125.03元(需用券)",
+      "url": "https://www.smzdm.com/p/188012906",
+      "published": "2026-12-17T23:42:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T00:58:17+00:00",
+      "tags": [
+        "Devo Life",
+        "软木鞋",
+        "加绒棉鞋"
+      ],
+      "titleKey": "devo life软木鞋加绒保暖棉鞋125 03元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "75cbcb6c93aea37d05414f5f858f78e1f3ea53f91cd1a940b67f6d71aa0964f2",
       "source": "rss-meta-appinn",
@@ -16862,30 +16982,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "b594773e6c1626077f303983527c3c8a26c95f217fff0d3de23098178d6a3480",
-      "source": "rss-meta-appinn",
-      "title": "BingScape: 免费好用的桌面壁纸软件,每天一张高清4K风景壁纸",
-      "url": "https://meta.appinn.net/t/topic/98343",
-      "published": "2026-12-10T23:52:15+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "media",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T04:31:58+00:00",
-      "tags": [
-        "BingScape",
-        "必应壁纸软件",
-        "桌面壁纸"
-      ],
-      "titleKey": "bingscape好用桌面壁纸软件每天一张高清4k风景壁纸",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "f66f6650ca9479183da8b7a4f6397e49a8a2fb36f4d407d9ec91f53d864306c9",
       "source": "openrouter-free",
       "title": "OpenRouter 新免费模型:Meta: Muse Ember 1.1 (free)",
@@ -20788,7 +20884,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-17T22:43:42+00:00",
+      "verifiedAt": "2026-12-18T00:58:15+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
