@@ -1,7 +1,58 @@
 {
-  "updatedAt": "2026-12-18T19:14:16+00:00",
+  "updatedAt": "2026-12-18T19:39:02+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "36ad8cba57d108934e2cb88200f27e66d4da05c704617c666cb73d4edde7d57b",
+      "source": "steam-free",
+      "title": "Vampire Party",
+      "url": "https://store.steampowered.com/app/5711280/Vampire_Party",
+      "published": null,
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam",
+        "Vampire Party",
+        "限时免费"
+      ],
+      "titleKey": "vampire party",
+      "officialEvidence": "https://store.steampowered.com/app/5711280/Vampire_Party",
+      "evidenceStatus": "issuer_feed",
+      "verifiedAt": "2026-12-18T19:39:02+00:00"
+    },
+    {
+      "id": "3b37daf4af6dea644ddda650b29ea43828fbc9d87d97e0318adc0c368e2c67ac",
+      "source": "steam-free",
+      "title": "HITMAN WOA - The Undying Pack",
+      "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack",
+      "published": null,
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "HITMAN",
+        "Steam",
+        "限时免费",
+        "Undying Pack"
+      ],
+      "titleKey": "hitman woa undying pack",
+      "officialEvidence": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack",
+      "evidenceStatus": "issuer_feed",
+      "verifiedAt": "2026-12-18T19:39:02+00:00"
+    },
     {
       "id": "b513260eb246b71f71cba348541ab6680c8671640a994f6038d3952db8af26ed",
       "source": "hn-offers",
@@ -51,6 +102,55 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "fe2f0944682edd97aedcf87adfb08bd15b18577f2b0d1c8e5c2ff8763818d78d",
+      "source": "rss-keylol",
+      "title": "Steam商店限时一天免费领取《杀手 暗杀世界》DLC《The Undying Pack》",
+      "url": "https://keylol.com/t1058529-1-1",
+      "published": "2026-12-18T18:43:03+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam",
+        "杀手暗杀世界",
+        "DLC免费领",
+        "限时一天"
+      ],
+      "titleKey": "商店限时一天杀手暗杀世界dlc the undying pack",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6cd9e901acfeb60a3e1e3fd54bb662719f1b0b8b591c9ac8fc02337ec575e1f9",
+      "source": "rss-keylol",
+      "title": "[Steam 游戏] Oh My Gore!",
+      "url": "https://keylol.com/t1058528-1-1",
+      "published": "2026-12-18T18:35:52+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam游戏",
+        "Oh My Gore",
+        "免费领取"
+      ],
+      "titleKey": "oh my gore",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "72fb45085c9ced1e3d301638956691aa1ca1363a1d4eb9e85da63e0dba4c87a5",
       "source": "rss-nodeseek",
       "title": "快讯,云途2026圣诞促销推出,买IX的快下手",
@@ -72,6 +172,128 @@
         "香港BGP"
       ],
       "titleKey": "快讯云途2026圣诞促销推出买ix快下手",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "50ce9509ff256c3f8569096575cc2a6d034d3c3157e34bc270a6b9e67c01de4a",
+      "source": "rss-keylol",
+      "title": "《饥荒联机版》寻宝盛宴第十八天",
+      "url": "https://keylol.com/t1058527-1-1",
+      "published": "2026-12-18T18:29:40+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "饥荒联机版",
+        "寻宝盛宴",
+        "Klei",
+        "游戏皮肤"
+      ],
+      "titleKey": "饥荒联机版",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "a0f1f260ac6a1cd0d8449ccd59659674527bf176ef84f3ccd78a17b9b9fec5b4",
+      "source": "rss-keylol",
+      "title": "《幽灵行者》合集包:¥ 35.30",
+      "url": "https://keylol.com/t1058526-1-1",
+      "published": "2026-12-18T18:29:18+00:00",
+      "expires": null,
+      "price": 35.3,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "幽灵行者合集包",
+        "Steam捆绑包",
+        "折扣促销"
+      ],
+      "titleKey": "幽灵行者",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f076ec0121ba21adee810bda4713eac5b4ab34ae189d6ef41ea507fc4a467af1",
+      "source": "rss-smzdm",
+      "title": "酷态科 6号电能卡片Air三体版 90W氮化镓充电器 透明色 单体版 113.05元",
+      "url": "https://www.smzdm.com/p/188066284",
+      "published": "2026-12-18T18:26:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "京东",
+        "酷态科",
+        "充电器",
+        "满100减10"
+      ],
+      "titleKey": "酷态科6号电能卡片air三体版90w氮化镓充电器透明色单体版113 05元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b23f2e35bc5cf22f4357372c7cfd6423391b165d4ee075acd36604d2ddb34669",
+      "source": "rss-smzdm",
+      "title": "联想 高速移动固态u盘1T双接口手机电脑两用大容量typec移动硬盘2T 169元",
+      "url": "https://www.smzdm.com/p/188066107",
+      "published": "2026-12-18T18:17:07+00:00",
+      "expires": null,
+      "price": 169,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "联想U盘",
+        "天猫超市",
+        "移动固态U盘"
+      ],
+      "titleKey": "联想高速移动固态u盘1t双接口手机电脑两用大容量typec移动硬盘2t 169元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d5c0a069e54393ce158a88af5021a8d3767c810dff9565978a95a54face5700b",
+      "source": "rss-freesteamkeys",
+      "title": "HITMAN WOA - The Undying Pack",
+      "url": "https://www.freesteamkeys.com/hitman-woa-the-undying-pack",
+      "published": "2026-12-18T18:11:39+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 5,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam",
+        "HITMAN",
+        "DLC免费"
+      ],
+      "titleKey": "hitman woa undying pack",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -101,6 +323,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "74ec743f135db04c129112043f85c1445f0ed533423d04e0e48c24fa4aa701a7",
+      "source": "rss-keylol",
+      "title": "拥有《HITMAN WOA》限时免费领取DLC「The Undying Pack」",
+      "url": "https://keylol.com/t1058523-1-1",
+      "published": "2026-12-18T18:09:49+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "HITMAN杀手",
+        "DLC免费领取",
+        "限时免费"
+      ],
+      "titleKey": "hitman woa",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "74fa56e6b946db033addb4021b3e2ad9df6e16dabf5435b7310bd1b976ff9a47",
       "source": "rss-smzdm",
       "title": "京东家政 可用E卡-京东家政 3小时保洁 单次兑换券 67.5元(需用券)",
@@ -122,6 +368,31 @@
         "E卡"
       ],
       "titleKey": "京东家政可用e卡京东家政3小时保洁单次兑换券67 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7a11cdbc1f1419f33d1456f5f16f476cffb3962ac960416c1c0ee83d82d005e7",
+      "source": "rss-isthereanydeal",
+      "title": "HITMAN WOA - The Undying Pack - FREE on Steam on Steam",
+      "url": "https://isthereanydeal.com/giveaways/16985",
+      "published": "2026-12-18T18:04:28+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam",
+        "HITMAN",
+        "杀手暗杀世界",
+        "限时免费DLC"
+      ],
+      "titleKey": "hitman woa undying pack",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -248,6 +519,127 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "0ae8689f8293bf9c43b2bb92e114185c9b04a9089dcd74803cecef4212c46f61",
+      "source": "rss-smzdm",
+      "title": "洁成 加厚手提垃圾袋 50只 45cm×62cm 2.91元",
+      "url": "https://www.smzdm.com/p/188065556",
+      "published": "2026-12-18T17:34:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "洁成垃圾袋",
+        "手提垃圾袋",
+        "家居日用"
+      ],
+      "titleKey": "洁成加厚手提垃圾袋50只45cm 62cm 2 91元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1f1422783b26fb4c5d964813f6d5896cb58b2e92bb520fec678519646546618e",
+      "source": "rss-smzdm",
+      "title": "Hodo 男士加绒运动裤 19.9元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188065544",
+      "published": "2026-12-18T17:33:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Hodo运动裤",
+        "男士加绒裤",
+        "用券满减"
+      ],
+      "titleKey": "hodo男士加绒运动裤19 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d1ae63578b28f69b73361f44f939b9cbd950b7c1c8d3abbdf58c8aa38d4cd814",
+      "source": "rss-smzdm",
+      "title": "妙潔 加厚保鲜袋组合装 大号50只 中号70只 小号100只 共220只 6.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188065272",
+      "published": "2026-12-18T17:18:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "妙洁保鲜袋",
+        "组合装",
+        "优惠券"
+      ],
+      "titleKey": "妙潔加厚保鲜袋组合装大号50只中号70只小号100只共220只6 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d4332b3cb5e4a97b31bbfee1c3a017ca02bcb088552f646b38f2cbcef8d3e826",
+      "source": "rss-freesteamkeys",
+      "title": "Vampire Party",
+      "url": "https://www.freesteamkeys.com/vampire-party",
+      "published": "2026-12-18T17:15:53+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Vampire Party",
+        "Steam",
+        "限时免费",
+        "Add to Account"
+      ],
+      "titleKey": "vampire party",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "60684a9c0e634c4b593fe4a173e0120c42475a54a68707e1e6d6fa6a9d917e66",
+      "source": "rss-smzdm",
+      "title": "三枪 保暖内衣 100%新疆纯棉 抗静电秋衣 34.95元",
+      "url": "https://www.smzdm.com/p/188065024",
+      "published": "2026-12-18T17:08:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "三枪保暖内衣",
+        "纯棉秋衣",
+        "什么值得买"
+      ],
+      "titleKey": "三枪保暖内衣100新疆纯棉抗静电秋衣34 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c24e4c01c236ae066f93dfc1aa71f712d4150ebef8fb091e3f5b8f0d3e9148f7",
       "source": "linuxdo-welfare",
       "title": "🎄喜加一 | EPIC 圣诞限免(12.19):「黑暗牧场」和 「速速上菜!」",
@@ -268,6 +660,30 @@
         "黑暗牧场"
       ],
       "titleKey": "圣诞黑暗牧场和速速上菜",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "771459421d8022fddbdf5b6f194d50c18e4d99d2fb76adb50a13fcdc2d570050",
+      "source": "rss-keylol",
+      "title": "【Steam】2 天內限時免費領取《吸血鬼派對》",
+      "url": "https://keylol.com/t1058519-1-1",
+      "published": "2026-12-18T16:59:21+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "media",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Steam限免",
+        "吸血鬼派对",
+        "PC游戏"
+      ],
+      "titleKey": "吸血鬼派對",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -756,6 +1172,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "b7c8ec921f7df6154a5dceb18be382daf5780632fd7b295831fb4548a3a5101e",
+      "source": "rss-keylol",
+      "title": "【Sekai Project 冬季特卖】《巧可甜恋》《龍姬混~日子》《兽娘道 ☆ Girlish Square》系列等",
+      "url": "https://keylol.com/t1058509-1-1",
+      "published": "2026-12-18T16:00:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Sekai Project",
+        "Steam特卖",
+        "视觉小说"
+      ],
+      "titleKey": "兽娘道 + 巧可甜恋 + 龍姬混日子",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "fe78af43d11c5343e6d7e338f229412112ccc51eb3fc42438d8fa0546dad963b",
       "source": "rss-meta-appinn",
       "title": "我的搭档9.26 – 一个输入框让 AI 在 Mac 上直接干活(macOS,免费)",
@@ -875,6 +1315,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "080f616feb722ba80d3e3b958ba3a34c9528c5ede0188e0971559c5510580400",
+      "source": "rss-keylol",
+      "title": "【SEGA 冬季特卖】《双点博物馆》《索尼克赛车 交叉世界》《人中之龙 极 1/2/3》新史低",
+      "url": "https://keylol.com/t1058505-1-1",
+      "published": "2026-12-18T15:30:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "SEGA",
+        "Steam特卖",
+        "双点博物馆",
+        "人中之龙"
+      ],
+      "titleKey": "人中之龙极123 + 双点博物馆 + 索尼克赛车交叉世界",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "06071901037c6745c077e5b488e82be7f3d248722ce269ec7a2761896fcbd723",
       "source": "rss-9to5toys",
       "title": "Nothing’s 2026 CMF Buds Neo ANC earbuds are just $20 right now",
@@ -895,6 +1360,56 @@
         "Amazon Prime"
       ],
       "titleKey": "nothing cmf buds neo",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "01aca191e2f07977d968fef26ec67ca8335eed8ead0ab0de757864f632599e6f",
+      "source": "rss-keylol",
+      "title": "【預告】Epic Games 2026 假期特賣神秘遊戲 #3《PlateUp》",
+      "url": "https://keylol.com/t1058510-1-1",
+      "published": "2026-12-18T15:03:57+00:00",
+      "expires": "2026-12-19T15:59:59+00:00",
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Epic Games",
+        "假期特卖",
+        "PlateUp",
+        "神秘游戏"
+      ],
+      "titleKey": "plateup",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9cda02ffcb6572e818481ad0bdb5ef7ad508118f1a488c4be05ed5373ceb6007",
+      "source": "rss-keylol",
+      "title": "【Bethesda 冬季特卖】《德军总部2:新巨像》《Heretic + Hexen》新史低",
+      "url": "https://keylol.com/t1058504-1-1",
+      "published": "2026-12-18T15:00:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Bethesda",
+        "Steam特卖",
+        "德军总部",
+        "冬季特卖"
+      ],
+      "titleKey": "德军总部2新巨像heretic hexen新史低",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1017,6 +1532,31 @@
         "PSL域名"
       ],
       "titleKey": "localhost cc加入psl二级域名",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "fed6c12846781e91554ceac886cbfa8f8350fd1d3d8a875cb1469aeb5e34b20b",
+      "source": "rss-freesteamkeys",
+      "title": "Breathedge",
+      "url": "https://www.freesteamkeys.com/breathedge-steam-keys",
+      "published": "2026-12-18T14:09:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Fanatical",
+        "Breathedge",
+        "Steam密钥",
+        "免费赠送"
+      ],
+      "titleKey": "breathedge",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1693,6 +2233,31 @@
         "阅读转换"
       ],
       "titleKey": "calibre v9 21 0官方版",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "50821378192b2ff11c4f2a12d17d0f9b8b69c3a513b71b7433a00daef1fb813c",
+      "source": "rss-ggdeals",
+      "title": "Humble Beatdown Brigade Bundle packs 13 action-filled Steam games for $10",
+      "url": "https://gg.deals/bundle/humble-beatdown-brigade-bundle",
+      "published": "2026-12-18T09:40:26+00:00",
+      "expires": null,
+      "price": 72,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "Humble Bundle",
+        "Steam游戏",
+        "Beatdown Brigade",
+        "动作游戏合集"
+      ],
+      "titleKey": "beatdown brigade packs action-filled",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2689,6 +3254,30 @@
         "Tampermonkey开源工具"
       ],
       "titleKey": "mearl ai油猴兼容tampermonkey让ai看完网页dom直接帮你写试跑和修油猴脚本",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d0e48fbb1bbe68559ba7538dbb3ac872728357599afc60badd8e23487be0925b",
+      "source": "rss-smzdm",
+      "title": "小米 Note 17 Pro 焕 9000mAh大电池 绿色 6GB+256GB 5G手机 1486.65元(需用券)",
+      "url": "https://www.smzdm.com/p/188038125",
+      "published": "2026-12-18T06:22:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T19:39:02+00:00",
+      "tags": [
+        "小米手机",
+        "京东优惠券",
+        "国家补贴"
+      ],
+      "titleKey": "小米note 17 pro焕9000mah大电池绿色6gb 256gb 5g手机1486 65元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -23361,7 +23950,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-18T19:14:15+00:00",
+      "verifiedAt": "2026-12-18T19:38:59+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
