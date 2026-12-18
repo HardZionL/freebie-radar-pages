@@ -1,7 +1,103 @@
 {
-  "updatedAt": "2026-12-18T14:52:35+00:00",
+  "updatedAt": "2026-12-18T15:52:03+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "29ec0e08d52c18a5a7b4902bda224d86b013a8605130163a56c56df815db79b7",
+      "source": "rss-meta-appinn",
+      "title": "【开发者自荐】PurePane(素匣),按 Win+D 就能看到常用文件夹,文件留在原处",
+      "url": "https://meta.appinn.net/t/topic/99194",
+      "published": "2026-12-18T15:50:30+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "PurePane素匣",
+        "Microsoft Store",
+        "Windows桌面工具"
+      ],
+      "titleKey": "purepane按win d就能看到常用文件夹文件留在原处",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "62d51416a24ce6f59de556b8b01b028e727b8f05b05e42b4fa663d46a443b8c5",
+      "source": "rss-meta-appinn",
+      "title": "【开发者自荐】NiuDrop 局域网空投,隔空投递,同WiFi下直接传,移动端无需额外安装APP",
+      "url": "https://meta.appinn.net/t/topic/99193",
+      "published": "2026-12-18T15:50:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "NiuDrop",
+        "局域网文件互传",
+        "Windows工具"
+      ],
+      "titleKey": "niudrop局域网空投隔空投递同wifi下直接传移动端无需额外安装app",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1a150e1f722035231dc12a701f4b6a001aef0be53ce4a65eb6a09a8c7fcc7294",
+      "source": "linuxdo-welfare",
+      "title": "北京中国移动有月流量达标活动",
+      "url": "https://linux.do/t/topic/3387736",
+      "published": "2026-12-18T15:46:31+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "北京中国移动",
+        "流量节节高",
+        "运营商流量福利"
+      ],
+      "titleKey": "北京中国移动有月流量达标",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "c1a52ea267c6da9588cede9e022c592612012dc615575acd6b717d08f3a0ebc2",
+      "source": "rss-smzdm",
+      "title": "酷态科 5号彩虹电池碱性10粒适用血压计/遥控器/鼠标/儿童玩具/智能门锁适用ZMI 8.91元",
+      "url": "https://www.smzdm.com/p/188057923",
+      "published": "2026-12-18T14:46:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "酷态科电池",
+        "京东碱性电池",
+        "国家补贴"
+      ],
+      "titleKey": "酷态科5号彩虹电池碱性10粒适用血压计遥控器鼠标儿童玩具智能门锁适用zmi 8 91元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "2916fa293e9c8adc0c0303d5a4375779b8c4a110b45e94cea4f8c41e43e7915a",
       "source": "linuxdo-welfare",
@@ -411,6 +507,54 @@
         "慢跑鞋"
       ],
       "titleKey": "百亿补贴美津浓spark cn iii男女透气缓震慢跑鞋164 22元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "23bcdc7e5fb1e2cfd2127169e759147a2d0b7e114560bae62da4d4e71f396dcd",
+      "source": "rss-smzdm",
+      "title": "始祖鸟 Atom SL 男士 Hoody Jacket 1199.63元",
+      "url": "https://www.smzdm.com/p/188055430",
+      "published": "2026-12-18T13:05:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "始祖鸟",
+        "AtomSL外套",
+        "男士夹克"
+      ],
+      "titleKey": "始祖鸟atom sl男士hoody jacket 1199 63元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "31ae4200b30a8360e5d8b7e2fd7bbffbafc457afd47f3836c7f89f1471a18d3f",
+      "source": "rss-smzdm",
+      "title": "福临门 黄金小黑葵葵花仁油 5L 物理压榨一级 57.12元",
+      "url": "https://www.smzdm.com/p/188055427",
+      "published": "2026-12-18T13:04:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T15:52:03+00:00",
+      "tags": [
+        "福临门",
+        "葵花仁油",
+        "5L食用油"
+      ],
+      "titleKey": "福临门黄金小黑葵葵花仁油5l物理压榨一级57 12元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -18704,30 +18848,6 @@
         "7.36元"
       ],
       "titleKey": "999板蓝根颗粒20袋清热解毒凉血利咽咽喉肿痛口咽干燥急性扁桃体炎感冒咳嗽用药感冒药7 36元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2b2dac5914c589f52da510ed7dafe7e09de10c946b7c2114e00cc5f82560fe59",
-      "source": "linuxdo-welfare",
-      "title": "百度网盘 每月领取500G",
-      "url": "https://linux.do/t/topic/3345423",
-      "published": "2026-12-11T14:59:34+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-12T02:21:56+00:00",
-      "tags": [
-        "百度网盘",
-        "每月500G",
-        "免费领容量"
-      ],
-      "titleKey": "百度网盘每月领取500g",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
