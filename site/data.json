@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:03:30+00:00",
+  "updatedAt": "2026-12-18T23:30:55+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -71,6 +71,31 @@
         "5G手机"
       ],
       "titleKey": "国家补贴oppo find x9 5g手机16gb 512gb霜白3770 01元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d52c781189a2594ea6abdf4116566980d1bdc43fa0de2061668d6b4075a430bd",
+      "source": "rss-9to5toys",
+      "title": "Grab Theragun’s handy Relief massage gun + three attachments down at $100 (Reg. $160)",
+      "url": "https://9to5toys.com/2026/12/18/theragun-relief-massage-gun",
+      "published": "2026-12-18T21:28:40+00:00",
+      "expires": null,
+      "price": 719.93,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:30:55+00:00",
+      "tags": [
+        "Theragun",
+        "Amazon",
+        "按摩枪",
+        "筋膜枪"
+      ],
+      "titleKey": "theragun handy relief massage",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -365,6 +390,31 @@
         "兑换券"
       ],
       "titleKey": "京东家政可用e卡京东家政2小时保洁单次兑换券45元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "df460c00c9b3cf0e68450ec9286fe167f20b6d918518ede5891d4e4b36c60beb",
+      "source": "rss-smzdm",
+      "title": "吾谷为伴 敖汉赤峰黄小米 2斤 2.33元(需用券)",
+      "url": "https://www.smzdm.com/p/188066586",
+      "published": "2026-12-18T18:41:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:30:55+00:00",
+      "tags": [
+        "吾谷为伴",
+        "敖汉黄小米",
+        "2斤2.33元",
+        "需用券"
+      ],
+      "titleKey": "吾谷为伴敖汉赤峰黄小米2斤2 33元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -8486,6 +8536,31 @@
         "天猫超市"
       ],
       "titleKey": "88vip斑布抽纸120抽30包24 09元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "df2fbbb4907526c3b1e30cf3eaef95a618294b12425c6d5bd00be3c083aeafd6",
+      "source": "rss-smzdm",
+      "title": "汤臣倍健 免疫球蛋白乳清专业增强免疫力中老年构筑免疫屏障 蛋白粉 450g*1罐 +植物蛋150g 218元",
+      "url": "https://www.smzdm.com/p/187981801",
+      "published": "2026-12-17T06:17:27+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:30:55+00:00",
+      "tags": [
+        "汤臣倍健",
+        "京东",
+        "蛋白粉",
+        "乳清蛋白"
+      ],
+      "titleKey": "汤臣倍健免疫球蛋白乳清专业增强免疫力中老年构筑免疫屏障蛋白粉450g 1罐植物蛋150g 218元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -23878,7 +23953,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-18T23:03:18+00:00",
+      "verifiedAt": "2026-12-18T23:30:49+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
