@@ -1,7 +1,80 @@
 {
-  "updatedAt": "2026-12-18T02:02:32+00:00",
+  "updatedAt": "2026-12-18T02:48:40+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "e12b1980a2fae96afbb23fcb9b9f0b2a253b8201d857c2df16d4bb8efbde4494",
+      "source": "rss-smzdm",
+      "title": "机场雪场都接送!阿勒泰逸扉酒店 高级大床房 5晚(双早+将军山班车) 3066元/5晚",
+      "url": "https://www.smzdm.com/p/188026384",
+      "published": "2026-12-18T02:47:35+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "阿勒泰逸扉酒店",
+        "5晚套餐",
+        "将军山雪场"
+      ],
+      "titleKey": "机场雪场都接送阿勒泰逸扉酒店高级大床房5晚3066元5晚",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0b8109f96dd0015a24a9a9d6132c6e357d8626c2da7d0a30055c30dda402ffd9",
+      "source": "linuxdo-welfare",
+      "title": "智谱7天GLM coding Plan的体验卡,感兴趣可以领取一下哦",
+      "url": "https://linux.do/t/topic/3382891",
+      "published": "2026-12-18T02:30:41+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "trial",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "智谱",
+        "GLM Coding Plan",
+        "体验卡",
+        "bigmodel.cn"
+      ],
+      "titleKey": "智谱7天glm coding plan体验卡感兴趣可以领取一下哦",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "3bd6f6251951e9a162864df6c31afc816531f0a4e5d44132d8aad00b65b11e28",
+      "source": "linuxdo-welfare",
+      "title": "Steam大促|胡闹厨房系列",
+      "url": "https://linux.do/t/topic/3382870",
+      "published": "2026-12-18T02:28:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "Steam",
+        "胡闹厨房",
+        "游戏促销"
+      ],
+      "titleKey": "大促胡闹厨房系列",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "1fe2547177e1f2ceb2c019f8e2f6000734c299f58965c1127de9955f973addd3",
       "source": "rss-smzdm",
@@ -441,6 +514,30 @@
         "酒店机票券"
       ],
       "titleKey": "智行旅行购买火车票立减10元更有酒店机票券",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "737799444489d9d2d700789239c705676340f9d1fcc81ee42f131b183beeec21",
+      "source": "rss-llm-intel",
+      "title": "额度变化 · 复旦 MOSS (MOSI):MOSS-VL 系列限时免费活动新增明确结束时间,将于 12 月 21 日 15:00 恢复计费。",
+      "url": "https://github.com/rockbenben/free-llm-intel",
+      "published": "2026-12-18T00:00:00+00:00",
+      "expires": "2026-12-21T15:59:59+00:00",
+      "price": 0,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "trial",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "复旦MOSS",
+        "MOSS-VL限时免费",
+        "MOSS-Live"
+      ],
+      "titleKey": "额度变化复旦moss moss vl系列新增明确结束时间将于12月21日15 00恢复计费",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2719,6 +2816,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "21a9e8e748b281b168d07ccdb3d9e390c90e1ebf8074b3adbde70e9175af89c7",
+      "source": "rss-smzdm",
+      "title": "PLUS会员:云感抽纸 3层100抽*24包 M码 32.18元(需买3件,需用券)",
+      "url": "https://www.smzdm.com/p/188000804",
+      "published": "2026-12-17T14:08:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "京东PLUS",
+        "云感抽纸",
+        "抽纸促销"
+      ],
+      "titleKey": "plus会员云感抽纸3层100抽24包m码32 18元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "7768cbb7c23876e106ba28977e678073983837838ca0c2fd54b40c8603aced63",
       "source": "hn-offers",
       "title": "Show HN: Free time zone API (no key, CORS, DST next-change)",
@@ -3077,6 +3198,31 @@
         "7折"
       ],
       "titleKey": "荫云12月促销韩国美国日本越南新加坡欧洲isp vps原生ip vps享7折优惠",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6c13924b1fbb55edc32eec3159990619afa35ae623060c80dbc2d8a0980e6ef9",
+      "source": "rss-smzdm",
+      "title": "移动端、88VIP:洁柔 粉Face抽纸 整箱 36.57元(淘金币可抵3.89元起)",
+      "url": "https://www.smzdm.com/p/187996192",
+      "published": "2026-12-17T12:02:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "洁柔",
+        "天猫超市",
+        "88VIP",
+        "抽纸"
+      ],
+      "titleKey": "移动端88vip洁柔粉face抽纸整箱36 57元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -3566,6 +3712,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "e544bfb73d96c156abc639ee77db4b731a5030f786dd3c68528bbaecc0d1f8ca",
+      "source": "rss-smzdm",
+      "title": "YOUKESHU 【婴儿棉】10A抗菌女士三角裤 24.95元(需用券)",
+      "url": "https://www.smzdm.com/p/187989149",
+      "published": "2026-12-17T08:57:42+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "京东",
+        "婴儿棉三角裤",
+        "满1元打5折"
+      ],
+      "titleKey": "youkeshu 10a抗菌女士三角裤24 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "61ece9c8f38acf0663d8b4db39cde342167f512de99ddce779dc192770c6ddc5",
       "source": "linuxdo-welfare",
       "title": "中国移动羊毛,年度通信人设福利,至少5张流量或者话费卷,什么卷都有,看运气了",
@@ -4049,6 +4219,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "7df1babdffc171ca9e7d03cc4e2347b8f39038712db3ea2591e4d80198390f3b",
+      "source": "rss-smzdm",
+      "title": "88VIP:斑布 抽纸 120抽*30包 24.09元",
+      "url": "https://www.smzdm.com/p/187982011",
+      "published": "2026-12-17T06:18:37+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "88VIP",
+        "斑布抽纸",
+        "天猫超市"
+      ],
+      "titleKey": "88vip斑布抽纸120抽30包24 09元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "ed42abb36548c2a688ec2631b37dbc42d1b2824e5bccaff44698205bcd75a836",
       "source": "rss-smzdm",
       "title": "kidsdeer 合金仿真兰博基尼毒药车模 附皮质底座防尘罩 138元",
@@ -4361,6 +4555,30 @@
         "整箱白酒"
       ],
       "titleKey": "郎酒红花郎15酱香型白酒53度500ml 6瓶整箱装2017 63元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "70c647a48b093f5a6b7260c646131270a4b7962c3659759116371bed49941f6d",
+      "source": "rss-smzdm",
+      "title": "好爸爸 天然低敏亲肤洗衣液 4.6斤 18.9元",
+      "url": "https://www.smzdm.com/p/187967989",
+      "published": "2026-12-17T02:15:41+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "京东",
+        "国家补贴",
+        "好爸爸洗衣液"
+      ],
+      "titleKey": "好爸爸天然低敏亲肤洗衣液4 6斤18 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -6846,6 +7064,31 @@
         "京东"
       ],
       "titleKey": "十月稻田寒地之最五常大米10斤36元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "120ac19cac05d3b8f8422a961800c0e5c97ac2bbbe4a375c1e0338179fe5ddf3",
+      "source": "rss-smzdm",
+      "title": "HELLOJOY 狗狗零食幼犬训练奖励磨牙鸡胸肉干鸭肉干训狗零食鸭肉干90g 7.25元",
+      "url": "https://www.smzdm.com/p/187928006",
+      "published": "2026-12-16T06:15:46+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T02:48:40+00:00",
+      "tags": [
+        "HELLOJOY",
+        "狗狗零食",
+        "鸭肉干",
+        "鸡胸肉干"
+      ],
+      "titleKey": "hellojoy狗狗零食幼犬训练奖励磨牙鸡胸肉干鸭肉干训狗零食鸭肉干90g 7 25元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -17421,79 +17664,6 @@
         "注册送流量"
       ],
       "titleKey": "双十二薅羊毛proxy001注册送500m动态住宅流量0 5 gb起先测后买",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8d861a428bd0e012be3fa0671432f33b7d211fc3b8887ee687d4589e2ccd73f8",
-      "source": "rss-meta-appinn",
-      "title": "【效率工具】抓手工作台:桌面分组、闹钟、云笔记、常用语、专注、截图,收进一个面板",
-      "url": "https://meta.appinn.net/t/topic/98352",
-      "published": "2026-12-11T02:48:34+00:00",
-      "expires": null,
-      "price": 99,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T04:31:58+00:00",
-      "tags": [
-        "抓手工作台",
-        "效率工具",
-        "云笔记",
-        "免费版"
-      ],
-      "titleKey": "抓手工作台桌面分组闹钟云笔记常用语专注截图收进一个面板",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "009c56a71d18f7956af39f0719b40756bdc3090e62b5825804a063d48a576cce",
-      "source": "hn-offers",
-      "title": "Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)",
-      "url": "https://news.ycombinator.com/item?id=50847903",
-      "published": "2026-12-11T02:48:08+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T06:06:26+00:00",
-      "tags": [
-        "Browser MMORPG",
-        "Go+SQLite免费网游",
-        "免安装网游"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "41500ecba407d96c81a2c60a53c2399039cef52fa516c467a7bb30309600e1de",
-      "source": "rss-smzdm",
-      "title": "厨邦 酱油 金品系列 生抽1.48kg*2+渔女蚝油490g*2 调料套装礼盒 23.73元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/187656944",
-      "published": "2026-12-11T02:32:32+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T08:26:06+00:00",
-      "tags": [
-        "厨邦",
-        "酱油生抽",
-        "渔女蚝油",
-        "调料礼盒"
-      ],
-      "titleKey": "厨邦酱油金品系列生抽1 48kg 2渔女蚝油490g 2调料套装礼盒23 73元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
