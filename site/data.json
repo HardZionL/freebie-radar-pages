@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-12-18T19:39:02+00:00",
+  "updatedAt": "2026-12-18T20:16:46+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "43a54595fbbee2ef45c1113e43f005ff8444dc510d8765115a86d6e6f7894dbf",
+      "source": "hn-offers",
+      "title": "Widelands: Free, open source Settlers II",
+      "url": "https://news.ycombinator.com/item?id=50956730",
+      "published": "2026-12-18T20:13:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "Widelands",
+        "开源游戏",
+        "Settlers II"
+      ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "36ad8cba57d108934e2cb88200f27e66d4da05c704617c666cb73d4edde7d57b",
       "source": "steam-free",
@@ -102,6 +125,104 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "a2425e783e116b3db2ac24c66f185deb7a0c3f8cb6aa92847261cef9ec96810e",
+      "source": "rss-smzdm",
+      "title": "狮王 WhiteWhite 小苏打青柠牙膏 120g 3.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188066708",
+      "published": "2026-12-18T18:48:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "狮王牙膏",
+        "小苏打青柠",
+        "优惠券"
+      ],
+      "titleKey": "狮王whitewhite小苏打青柠牙膏120g 3 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "df2d51fef613a254f2c0f373abbfa4bf4cf15bbd4f8c90812ca10295c3694f53",
+      "source": "rss-smzdm",
+      "title": "海天 特级草菇老抽 500ml 2.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188066666",
+      "published": "2026-12-18T18:47:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "海天老抽",
+        "草菇老抽",
+        "优惠券"
+      ],
+      "titleKey": "海天特级草菇老抽500ml 2 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "92229591448d66676a64d9a3959ecba086f9d9ee8eb805686e9e0d80307745e4",
+      "source": "rss-smzdm",
+      "title": "海天 经典系列 海鲜生抽酱油 500ml 3.98元(需用券)",
+      "url": "https://www.smzdm.com/p/188066629",
+      "published": "2026-12-18T18:44:14+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "海天",
+        "海鲜生抽",
+        "酱油",
+        "优惠券"
+      ],
+      "titleKey": "海天经典系列海鲜生抽酱油500ml 3 98元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "a02cd3d7f9be793fea9570fd5c7b21d217c379cdcf22dc82f5adb7a704e5249b",
+      "source": "rss-smzdm",
+      "title": "毛嗑 洽洽MAOKE打手瓜子500g多味恰恰水洗脱皮葵花籽坚果炒货解馋休闲零食 4.65元(需用券)",
+      "url": "https://www.smzdm.com/p/188066606",
+      "published": "2026-12-18T18:43:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "洽洽",
+        "打手瓜子",
+        "葵花籽",
+        "零食"
+      ],
+      "titleKey": "毛嗑洽洽maoke打手瓜子500g多味恰恰水洗脱皮葵花籽坚果炒货解馋休闲零食4 65元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "fe2f0944682edd97aedcf87adfb08bd15b18577f2b0d1c8e5c2ff8763818d78d",
       "source": "rss-keylol",
       "title": "Steam商店限时一天免费领取《杀手 暗杀世界》DLC《The Undying Pack》",
@@ -123,6 +244,56 @@
         "限时一天"
       ],
       "titleKey": "商店限时一天杀手暗杀世界dlc the undying pack",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0edfd1982fdcc420f73b6569e8ebbf5ad63de19a569154b59a42d7a360203b8f",
+      "source": "rss-smzdm",
+      "title": "京东家政 可用E卡-京东家政 2小时保洁 单次兑换券 45元(需用券)",
+      "url": "https://www.smzdm.com/p/188066594",
+      "published": "2026-12-18T18:42:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "京东家政",
+        "2小时保洁",
+        "E卡",
+        "兑换券"
+      ],
+      "titleKey": "京东家政可用e卡京东家政2小时保洁单次兑换券45元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "cb9aa9c9e60a0a4028d175a8c4357378975afbace7c5d23181504ebabbff37ae",
+      "source": "rss-smzdm",
+      "title": "郎酒 红花郎15 酱香型白酒 53度 500ml×2瓶 礼盒装 540元(需用券)",
+      "url": "https://www.smzdm.com/p/188066490",
+      "published": "2026-12-18T18:36:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "郎酒",
+        "红花郎15",
+        "酱香型白酒",
+        "礼盒"
+      ],
+      "titleKey": "郎酒红花郎15酱香型白酒53度500ml 2瓶礼盒装540元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1144,6 +1315,30 @@
         "社区福利"
       ],
       "titleKey": "飞升三级了发个红包庆祝一下",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ac5e811108c1d26ffc03261c2cb6beb030ddb83242bd8c860bcac94672662a31",
+      "source": "rss-smzdm",
+      "title": "VEIDOORN 男款运动休闲保暖羽绒服 联名IP款(宝可梦) 115元",
+      "url": "https://www.smzdm.com/p/188062976",
+      "published": "2026-12-18T16:11:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "VEIDOORN羽绒服",
+        "宝可梦联名",
+        "男款羽绒服"
+      ],
+      "titleKey": "veidoorn男款运动休闲保暖羽绒服联名ip款115元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2233,6 +2428,30 @@
         "阅读转换"
       ],
       "titleKey": "calibre v9 21 0官方版",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "fa82a7949c2cd7dbdadc9a27bb297a972533d45e11013952b8a21ee8af6efba4",
+      "source": "rss-smzdm",
+      "title": "雷鸟 雀4 50F195C 液晶平板电视 50英寸 1064.63元(需用券)",
+      "url": "https://www.smzdm.com/p/188048435",
+      "published": "2026-12-18T09:46:34+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T20:16:46+00:00",
+      "tags": [
+        "雷鸟电视",
+        "雀4 50F195C",
+        "50英寸平板电视"
+      ],
+      "titleKey": "雷鸟雀4 50f195c液晶平板电视50英寸1064 63元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -19922,54 +20141,6 @@
         "限时免费"
       ],
       "titleKey": "horn",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "462b2e7c983e7d1f3e51a8476df3501842c29f9900bb33b7fb107373f1887747",
-      "source": "rss-9to5toys",
-      "title": "Apple Watch SE 3 back at Black Friday all-time low: Score a current-gen Apple wearable from just $179",
-      "url": "https://9to5toys.com/2026/12/11/apple-watch-se-3-best-price",
-      "published": "2026-12-11T19:51:09+00:00",
-      "expires": null,
-      "price": 720,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-12T02:21:56+00:00",
-      "tags": [
-        "Apple Watch SE 3",
-        "Amazon",
-        "可穿戴设备",
-        "黑五低价"
-      ],
-      "titleKey": "apple watch se back",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "15d1f0b02e35fa8a9886a942304821392dca94c38155541abafc23a647281d2a",
-      "source": "hn-offers",
-      "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
-      "url": "https://news.ycombinator.com/item?id=50858219",
-      "published": "2026-12-11T19:46:48+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-11T22:21:21+00:00",
-      "tags": [
-        "Kavero",
-        "开源设计画布",
-        "Show HN"
-      ],
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
