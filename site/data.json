@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:30:55+00:00",
+  "updatedAt": "2026-12-18T23:46:25+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -71,6 +71,78 @@
         "5G手机"
       ],
       "titleKey": "国家补贴oppo find x9 5g手机16gb 512gb霜白3770 01元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ca8066f958d5f963640fd04d30624c6cc282c5f927808b656a80a3da4cbd0f12",
+      "source": "rss-smzdm",
+      "title": "京喜 医用碘伏消毒液 100ml×2瓶(送棉签) 0.85元",
+      "url": "https://www.smzdm.com/p/188069821",
+      "published": "2026-12-18T22:43:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:46:25+00:00",
+      "tags": [
+        "京喜",
+        "医用碘伏",
+        "消毒液棉签"
+      ],
+      "titleKey": "京喜医用碘伏消毒液100ml 2瓶0 85元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "2e89621a4f1b5c32c113e791901affc7b1c27ef062137d30b4d249a887131f5d",
+      "source": "rss-smzdm",
+      "title": "宝矿力水特 电解质水 功能性运动饮料 500ml×15瓶 52.14元(需用券)",
+      "url": "https://www.smzdm.com/p/188069807",
+      "published": "2026-12-18T22:38:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:46:25+00:00",
+      "tags": [
+        "宝矿力水特",
+        "电解质水",
+        "用券"
+      ],
+      "titleKey": "宝矿力水特电解质水功能性运动饮料500ml 15瓶52 14元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "03eac33a5401af4f2b39e554e5d627e3b6ceb244fe63f3351f4c5bc068f7e150",
+      "source": "rss-smzdm",
+      "title": "崂山矿泉 白花蛇草水 植物草本饮料 330ml×24瓶 56.15元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188069772",
+      "published": "2026-12-18T22:29:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:46:25+00:00",
+      "tags": [
+        "崂山矿泉",
+        "白花蛇草水",
+        "用券"
+      ],
+      "titleKey": "崂山矿泉白花蛇草水植物草本饮料330ml 24瓶56 15元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1485,6 +1557,30 @@
         "男款羽绒服"
       ],
       "titleKey": "veidoorn男款运动休闲保暖羽绒服联名ip款115元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "2017cf8f37e7bd90310f97b80efa4eba9a15cf46bcd14c56477c327764d2c218",
+      "source": "rss-smzdm",
+      "title": "KUMPOO 燕尾 入门鹅弯毛训练羽毛球 6只装 12只装 14.5元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188062677",
+      "published": "2026-12-18T16:08:24+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-18T23:46:25+00:00",
+      "tags": [
+        "燕尾羽毛球",
+        "入门训练球",
+        "需买2件用券"
+      ],
+      "titleKey": "kumpoo燕尾入门鹅弯毛训练羽毛球6只装12只装14 5元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
