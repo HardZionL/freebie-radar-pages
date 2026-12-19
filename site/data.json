@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:33:27+00:00",
+  "updatedAt": "2026-12-19T08:43:49+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -171,6 +171,30 @@
         "免注册"
       ],
       "titleKey": "纵横日历无广告免注册跨平台2027日历带农历闰月生日本与离线日月天象",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7e3f9498a870e2bee9bf92677e877f9e913934bbb2971a9367127c53d089832a",
+      "source": "rss-smzdm",
+      "title": "快勤 黑神话悟空桌面摆件套装 39元包邮",
+      "url": "https://www.smzdm.com/p/188085937",
+      "published": "2026-12-19T05:31:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T08:43:49+00:00",
+      "tags": [
+        "黑神话悟空",
+        "桌面摆件",
+        "39元包邮"
+      ],
+      "titleKey": "快勤黑神话悟空桌面摆件套装39元包邮",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -468,6 +492,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "655d4a0b89a2da32b372a9cb781e08caf643e3ff8e5a6d8cada70bfac3b8b822",
+      "source": "rss-smzdm",
+      "title": "大希地 原切牛排眼肉 1.7kg 159.9元",
+      "url": "https://www.smzdm.com/p/188082630",
+      "published": "2026-12-19T03:40:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T08:43:49+00:00",
+      "tags": [
+        "大希地",
+        "原切眼肉牛排",
+        "1.7kg"
+      ],
+      "titleKey": "大希地原切牛排眼肉1 7kg 159 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "73929724ecd9a5ebc5ee11edac885bba4858141b83951df4a58464927a9e640d",
       "source": "rss-smzdm",
       "title": "足力健 老人石墨烯保暖防滑冬季女妈妈加绒加厚棉鞋 135.2元(需用券)",
@@ -585,6 +633,30 @@
         "寂静岭"
       ],
       "titleKey": "寂静岭 + 终极地带2 + 达尔文悖论",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6f498bb420a38635a166404c4819f95222cdb583b52a1c107036043218ce8fbd",
+      "source": "rss-smzdm",
+      "title": "京鲜生 新疆阿克苏苹果 8.5斤装 单果75-80mm 44.99元(需用券)",
+      "url": "https://www.smzdm.com/p/188079582",
+      "published": "2026-12-19T02:50:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T08:43:49+00:00",
+      "tags": [
+        "京鲜生",
+        "新疆阿克苏苹果",
+        "需用券"
+      ],
+      "titleKey": "京鲜生新疆阿克苏苹果8 5斤装单果75 80mm 44 99元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
