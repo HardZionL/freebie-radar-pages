@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:30:23+00:00",
+  "updatedAt": "2026-12-19T22:55:54+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -121,6 +121,30 @@
         "用券到手价"
       ],
       "titleKey": "骆驼岩壳ultra女款户外加绒运动软壳衣157元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "82946c7ec9531e015c36bd9a3e1d6723a103a98a347650d7910c71f2a843ae3d",
+      "source": "rss-smzdm",
+      "title": "海康威视 室外 4G 360度 1000万双摄 监控器 416.1元(需用券)",
+      "url": "https://www.smzdm.com/p/188110359",
+      "published": "2026-12-19T17:42:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:55:54+00:00",
+      "tags": [
+        "海康威视",
+        "监控器",
+        "天猫精选"
+      ],
+      "titleKey": "海康威视室外4g 360度1000万双摄监控器416 1元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21809,31 +21833,6 @@
       "titleKey": "麻六记酸辣粉178g 6桶24 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "692793da981f3b5d9a52a3b2bf957e175fd51578cd7eb44d940c6acc01fc5fa2",
-      "source": "rss-smzdm",
-      "title": "优衣库 HEATTECH EXTRA WARM混纺高领长袖女装保暖上衣 478954 74.15元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/187763869",
-      "published": "2026-12-13T03:48:17+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T04:53:09+00:00",
-      "tags": [
-        "优衣库",
-        "HEATTECH",
-        "保暖上衣",
-        "优惠券"
-      ],
-      "titleKey": "优衣库heattech extra warm混纺高领长袖女装保暖上衣478954 74 15元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25738,7 +25737,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-19T22:30:16+00:00",
+      "verifiedAt": "2026-12-19T22:55:48+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
