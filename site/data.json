@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-12-19T14:36:02+00:00",
+  "updatedAt": "2026-12-19T14:45:23+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "064b534cf62315011f3f85039da4f4019d837158c69f1e9b880a39fd7ac4c483",
+      "source": "rss-smzdm",
+      "title": "京鲜生 惠选 四川春见耙耙柑 净重8-8.5斤 大小果混发 源头直发 29.9元",
+      "url": "https://www.smzdm.com/p/188103195",
+      "published": "2026-12-19T13:39:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T14:45:23+00:00",
+      "tags": [
+        "京东耙耙柑",
+        "四川春见柑"
+      ],
+      "titleKey": "京鲜生惠选四川春见耙耙柑净重8 8 5斤大小果混发源头直发29 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "4ee1b176dd656bec25f9fb46a7e6c7f95a185399e3109075f060936db1b97813",
       "source": "rss-meta-appinn",
@@ -21019,54 +21042,6 @@
         "轻薄本"
       ],
       "titleKey": "华硕无双air酷睿ultra5 7 14英寸2 8k120hz超轻薄办公商务学生笔记本电脑官方旗舰店4248 81元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "4b502def1b066f5da52d619e5bd59743b770bb3170e2a96ecf94b119b12b5054",
-      "source": "rss-9to5toys",
-      "title": "Best Buy 24 Days of Deals – Day 12: MacBook Air $300 off, pet robot dogs, PS5 games, air fryers, more from $15",
-      "url": "https://9to5toys.com/2026/12/12/best-buy-24-day-deals-macbook",
-      "published": "2026-12-12T14:45:18+00:00",
-      "expires": null,
-      "price": 108,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-12T17:57:57+00:00",
-      "tags": [
-        "Best Buy 24 Days",
-        "MacBook Air立减",
-        "圣诞假期促销"
-      ],
-      "titleKey": "best buy",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e456ee2c787c8c19d9b052371cd23396d27c5316c41423e89b9b5135b3a2a29c",
-      "source": "rss-smzdm",
-      "title": "九阳 不锈钢空气炸锅家用可视0涂层大容量免翻面电烤箱钛26年新款 156.24元(需用券)",
-      "url": "https://www.smzdm.com/p/187740732",
-      "published": "2026-12-12T14:39:34+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-12T17:57:57+00:00",
-      "tags": [
-        "九阳",
-        "空气炸锅",
-        "厨房小电"
-      ],
-      "titleKey": "九阳不锈钢空气炸锅家用可视0涂层大容量免翻面电烤箱钛26年新款156 24元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
