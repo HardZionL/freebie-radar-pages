@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-19T19:42:45+00:00",
+  "updatedAt": "2026-12-19T22:21:54+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "ed63e93762df1ee0f50c0ae09baf4575342654c6a511a940472e05f0eece1459",
+      "source": "rss-meta-appinn",
+      "title": "Epic 1000xRESIST 截止于2026/12/21 00:00",
+      "url": "https://meta.appinn.net/t/topic/99313",
+      "published": "2026-12-19T20:56:29+00:00",
+      "expires": "2027-12-10T15:59:59+00:00",
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "Epic圣诞限免",
+        "1000xRESIST",
+        "每日限免游戏"
+      ],
+      "titleKey": "1000xresist截止于2026 12 21 00 00",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ea7fb6c5ce11250afe2d9dcea0bdae226e4d98c0355de79b79f403a3e41edfdf",
+      "source": "rss-smzdm",
+      "title": "班尼路 秋冬季男装上衣惊喜盲盒,全新无暇,放心购,福袋11 一件冬季长袖盲盒 XL 17.4元(需买2件,共34.8元)",
+      "url": "https://www.smzdm.com/p/188112652",
+      "published": "2026-12-19T20:08:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "班尼路男装",
+        "京东满119减45",
+        "冬季盲盒"
+      ],
+      "titleKey": "班尼路秋冬季男装上衣惊喜盲盒全新无暇放心购福袋11一件冬季长袖盲盒xl 17 4元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "89ff20de1161d7370ae9eb329529763d37174a6b0f1fc4b86d9af41ac546e60e",
       "source": "rss-meta-appinn",
@@ -73,6 +121,56 @@
         "用券到手价"
       ],
       "titleKey": "骆驼岩壳ultra女款户外加绒运动软壳衣157元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "681d2749fef542779eb4d81789555b96c3ab49b8b99c8d2d8f2098417a36ea92",
+      "source": "rss-smzdm",
+      "title": "米良品 黄铜复古避火龙葫芦摆件 配流苏 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188110193",
+      "published": "2026-12-19T17:31:21+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "米良品",
+        "黄铜摆件",
+        "葫芦流苏",
+        "19.9元用券"
+      ],
+      "titleKey": "米良品黄铜复古避火龙葫芦摆件配流苏19 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "032859adc55eb32e3dba42475eea4ca97f2fb851c7bfb4717e1c785e5edbeaad",
+      "source": "rss-smzdm",
+      "title": "米良品 国潮狮子招财镇宅摆件 一对装 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188110195",
+      "published": "2026-12-19T17:31:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "米良品",
+        "国潮狮子",
+        "招财摆件",
+        "19.9元用券"
+      ],
+      "titleKey": "米良品国潮狮子招财镇宅摆件一对装19 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -606,6 +704,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "c35b84292d9e7c37e7a938671bf0a973d7e5bb43be8a721cc3150ad71e6ffb70",
+      "source": "rss-keylol",
+      "title": "上海行-FGO终章特展/逆转裁判25周年主题店",
+      "url": "https://keylol.com/t1058621-1-1",
+      "published": "2026-12-19T15:17:47+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "FGO终章特展",
+        "逆转裁判主题店",
+        "上海展览"
+      ],
+      "titleKey": "上海行fgo终章特展逆转裁判25周年主题店",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "509d2a3d5cc10e1f7b7d5bded0b72ea55c7792d400093518faf291ba913db4d1",
       "source": "rss-nodeloc",
       "title": "【IPA资源】iPadn:跨区下载旧版 IPA,下架 App 也能重下",
@@ -626,6 +748,31 @@
         "IPA下载"
       ],
       "titleKey": "ipadn跨区下载旧版ipa下架app也能重下",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "707da7a4dae5d2db15c90ba6f0ec843085cdedb632c41ab2d6c38beed4222152",
+      "source": "rss-keylol",
+      "title": "吸血鬼幸存者限时五五折,为近四年最低价13.87元",
+      "url": "https://keylol.com/t1058622-1-1",
+      "published": "2026-12-19T14:49:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "Steam",
+        "吸血鬼幸存者",
+        "限时领取",
+        "捆绑包"
+      ],
+      "titleKey": "吸血鬼幸存者限时五五折为近四年最低价13 87元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -8170,6 +8317,30 @@
         "代码片段"
       ],
       "titleKey": "masscode v6 5 0",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "c2c6deb7553128fbd6872c90523c091e85d05aadc0c384487c0da4eafda12987",
+      "source": "rss-smzdm",
+      "title": "88VIP:太平 优冠饼干 牛奶味 100g×6 15.96元(需用券)",
+      "url": "https://www.smzdm.com/p/188019256",
+      "published": "2026-12-18T01:13:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:21:54+00:00",
+      "tags": [
+        "88VIP",
+        "太平优冠饼干",
+        "天猫会员"
+      ],
+      "titleKey": "88vip太平优冠饼干牛奶味100g 6 15 96元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21660,174 +21831,6 @@
         "遮瑕"
       ],
       "titleKey": "蒂洛薇光缎无瑕持妆遮瑕粉底液自然色16g 46 8元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "91b920d487cb1b3ce4c20949ad0f2aaa611697ab2d926b5d46c48782e14da3fd",
-      "source": "rss-smzdm",
-      "title": "金利来 重磅400克 男士加绒加厚 羊毛保暖裤 -15°可穿 39.9元",
-      "url": "https://www.smzdm.com/p/187763825",
-      "published": "2026-12-13T03:47:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T04:53:09+00:00",
-      "tags": [
-        "金利来",
-        "羊毛保暖裤",
-        "男士加绒"
-      ],
-      "titleKey": "金利来重磅400克男士加绒加厚羊毛保暖裤15可穿39 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "316914d0ac88b77278e0708db9dd5ce57936c29ae4065d069953f41422337053",
-      "source": "rss-smzdm",
-      "title": "麻六记 酸辣粉 178g*6桶 24.9元(需用券)",
-      "url": "https://www.smzdm.com/p/187763813",
-      "published": "2026-12-13T03:46:19+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T04:53:09+00:00",
-      "tags": [
-        "麻六记",
-        "酸辣粉",
-        "优惠券"
-      ],
-      "titleKey": "麻六记酸辣粉178g 6桶24 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7e5c1bca2892a03b53796bf8b696c53fa826c9fc8499c925294b18b043539a6b",
-      "source": "rss-smzdm",
-      "title": "京东自营100%新疆棉溯源T男士t恤长袖短袖男女纯棉t恤2026新衣服5 25元",
-      "url": "https://www.smzdm.com/p/187759504",
-      "published": "2026-12-13T02:18:32+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T03:22:27+00:00",
-      "tags": [
-        "京东自营",
-        "新疆棉T恤",
-        "男装促销"
-      ],
-      "titleKey": "京东自营100新疆棉溯源t男士t恤长袖短袖男女纯棉t恤2026新衣服5 25元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "babdce426fd1fa19af21a6d5cb7c1fe2307205f21f10a33eb2143f654ace63ae",
-      "source": "rss-smzdm",
-      "title": "千仞岗 羽绒服女士长款90鹅绒冬季新款泡芙羽绒服外套 西梅紫 S (160) 777元(需用券)",
-      "url": "https://www.smzdm.com/p/187759500",
-      "published": "2026-12-13T02:18:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T03:22:27+00:00",
-      "tags": [
-        "京东",
-        "千仞岗羽绒服",
-        "满1元8折券"
-      ],
-      "titleKey": "千仞岗羽绒服女士长款90鹅绒冬季新款泡芙羽绒服外套西梅紫s 777元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "64d981f4bffd0e5cdead6079104a595ffd5bb86e6ebf57695ad34e73c774a7f3",
-      "source": "rss-smzdm",
-      "title": "Lee 女士牛仔裤 213元(需用券)",
-      "url": "https://www.smzdm.com/p/187759433",
-      "published": "2026-12-13T02:18:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T03:22:27+00:00",
-      "tags": [
-        "京东",
-        "Lee牛仔裤",
-        "满200减25"
-      ],
-      "titleKey": "lee女士牛仔裤213元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "099b874496eee1fc2bc898bba5ce004b8203b4459fdfc5d873d3f0043124e31c",
-      "source": "rss-smzdm",
-      "title": "移动端:伯希和 排骨羽绒服男800蓬鹅绒女轻薄连帽冲锋衣内胆冬 525.01元(淘金币可抵35.64元起)",
-      "url": "https://www.smzdm.com/p/187759429",
-      "published": "2026-12-13T02:18:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T03:22:27+00:00",
-      "tags": [
-        "天猫",
-        "伯希和羽绒服",
-        "淘礼金88VIP券"
-      ],
-      "titleKey": "移动端伯希和排骨羽绒服男800蓬鹅绒女轻薄连帽冲锋衣内胆冬525 01元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "d9c602f9283f38a34810e4486a0c8d2c0e49828edb761b0c2a35ef8ed1211a10",
-      "source": "rss-smzdm",
-      "title": "巴拉巴拉 卡通造型儿童羽绒裤婴幼裤子男童女童加绒裤子秋冬款宝宝儿童裤子 49.9元",
-      "url": "https://www.smzdm.com/p/187759446",
-      "published": "2026-12-13T02:18:12+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T03:22:27+00:00",
-      "tags": [
-        "巴拉巴拉",
-        "唯品会",
-        "儿童羽绒裤"
-      ],
-      "titleKey": "巴拉巴拉卡通造型儿童羽绒裤婴幼裤子男童女童加绒裤子秋冬款宝宝儿童裤子49 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
