@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:21:54+00:00",
+  "updatedAt": "2026-12-19T22:30:23+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -2439,6 +2439,31 @@
         "两件用券"
       ],
       "titleKey": "情侣款厚底加绒棉拖鞋咖色9 95元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7efc67be293cb821f5c2af69bc6ce6548ef0bbf3654c3ab6d4fdc4a7f5ee01b7",
+      "source": "rss-smzdm",
+      "title": "牛栏山 二锅头 经典 黄龙 清香型白酒 52度 255ml*6瓶 整箱黄 520元(需用券)",
+      "url": "https://www.smzdm.com/p/188088794",
+      "published": "2026-12-19T06:16:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-19T22:30:23+00:00",
+      "tags": [
+        "牛栏山",
+        "京东",
+        "二锅头",
+        "满减券"
+      ],
+      "titleKey": "牛栏山二锅头经典黄龙清香型白酒52度255ml 6瓶整箱黄520元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21809,30 +21834,6 @@
       "titleKey": "优衣库heattech extra warm混纺高领长袖女装保暖上衣478954 74 15元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "25065cfcef9d25aeb4ff7aaa4520266a51e4412d4996557212ef648ba3ce9648",
-      "source": "rss-smzdm",
-      "title": "蒂洛薇 光缎无瑕持妆遮瑕粉底液 自然色 16g 46.8元",
-      "url": "https://www.smzdm.com/p/187763849",
-      "published": "2026-12-13T03:47:36+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-13T04:53:09+00:00",
-      "tags": [
-        "蒂洛薇",
-        "粉底液",
-        "遮瑕"
-      ],
-      "titleKey": "蒂洛薇光缎无瑕持妆遮瑕粉底液自然色16g 46 8元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25737,7 +25738,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-19T19:42:42+00:00",
+      "verifiedAt": "2026-12-19T22:30:16+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
