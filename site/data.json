@@ -1,7 +1,56 @@
 {
-  "updatedAt": "2026-12-20T18:47:38+00:00",
+  "updatedAt": "2026-12-20T19:14:23+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "8354d57e8971ac68f457427fa3d02c1bbfc2a85450bc599aaa1cc3ec29068bcf",
+      "source": "rss-keylol",
+      "title": "孤岛诡影 Them and Us 新史低1折11.6元,捆绑包补齐低至9.28元",
+      "url": "https://keylol.com/t1058691-1-1",
+      "published": "2026-12-20T18:15:21+00:00",
+      "expires": null,
+      "price": 9.28,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "Steam游戏",
+        "孤岛诡影",
+        "恐怖游戏",
+        "史低折扣"
+      ],
+      "titleKey": "孤岛诡影them and us新史低1折11 6元捆绑包补齐低至9 28元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "07124cc050f340d3b3d252fd57e08f9f0ea058a8f41d30d7ef3e7f025938bd95",
+      "source": "rss-keylol",
+      "title": "《饥荒联机版》寻宝盛宴第二十天,今天为线轴",
+      "url": "https://keylol.com/t1058690-1-1",
+      "published": "2026-12-20T18:10:42+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "饥荒联机版",
+        "寻宝盛宴",
+        "Klei游戏活动"
+      ],
+      "titleKey": "饥荒联机版",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "f84f17c84cd94a98db20a3a1b460a004ecebf18528c0b4373553ae3d15780081",
       "source": "rss-smzdm",
@@ -192,6 +241,54 @@
         "免费领取"
       ],
       "titleKey": "守墓人",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "419f59425f15f5a663c1d8cd3d9ac261c865159ca536cdfad55d330e79edc8b7",
+      "source": "rss-smzdm",
+      "title": "1号会员店 4.0g蛋白有机全脂纯牛奶 200ml×20盒 38.97元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188153020",
+      "published": "2026-12-20T17:13:18+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "1号会员店",
+        "有机全脂纯牛奶",
+        "200ml×20盒"
+      ],
+      "titleKey": "1号会员店4 0g蛋白有机全脂纯牛奶200ml 20盒38 97元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "19f63198b03414fb7a70d14a3f4a03a9da660e6d3de83d4bab68a8e5e8779a1e",
+      "source": "rss-smzdm",
+      "title": "习酒 窖藏1988 精装升级版 53度 酱香型白酒 500ml×1瓶 334.56元(需用券)",
+      "url": "https://www.smzdm.com/p/188153023",
+      "published": "2026-12-20T17:13:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "习酒",
+        "窖藏1988",
+        "酱香白酒"
+      ],
+      "titleKey": "习酒窖藏1988精装升级版53度酱香型白酒500ml 1瓶334 56元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -458,6 +555,30 @@
         "石墨烯速热"
       ],
       "titleKey": "志高单双人石墨烯速热水循环水暖电热毯1 8 1 2米134 55元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "e8b68d2b1265fad927f31226d074fabce2a31f834eb6ccfc6e9f6fc421e5ed12",
+      "source": "rss-smzdm",
+      "title": "坚果投影 N3 三色激光变焦家用投影仪 4K 2999元(需用券)",
+      "url": "https://www.smzdm.com/p/188152444",
+      "published": "2026-12-20T16:21:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "media",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "坚果投影N3",
+        "三色激光投影仪",
+        "4K家用投影"
+      ],
+      "titleKey": "坚果投影n3三色激光变焦家用投影仪4k 2999元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -801,6 +922,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "339cfaaebf8c8c76c4cac2b4886f742d92b1e56a7422d91686ff4f649ca8a3c7",
+      "source": "rss-keylol",
+      "title": "【gamesforfarm】#210 完成任务免费领取《Sad Virus Forest》",
+      "url": "https://keylol.com/t1058685-1-1",
+      "published": "2026-12-20T15:26:31+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "Sad Virus Forest",
+        "gamesforfarm",
+        "免费领游戏"
+      ],
+      "titleKey": "sad virus forest",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "043fb6989dc6038bcabe3da420172f04f6be4be062b2709c6088e560617caec0",
       "source": "rss-smzdm",
       "title": "Gap 男装 松紧腰宽松阔腿休闲长裤 美版 000914012 黑色 95元",
@@ -869,6 +1014,30 @@
         "AI学习工作台"
       ],
       "titleKey": "learnflow ai带免登录理科交互微实验与2d动态活板书ai学习工作台",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7fd0fb4a4a9ac7e2d08027c164c29f9fa25ed0083b2905b01ca67026776f350e",
+      "source": "rss-keylol",
+      "title": "【amdgaming】促销奖励处的一个谜题",
+      "url": "https://keylol.com/t1058680-1-1",
+      "published": "2026-12-20T13:50:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-20T19:14:23+00:00",
+      "tags": [
+        "AMD促销",
+        "Discord Nitro",
+        "问答谜题"
+      ],
+      "titleKey": "促销奖励处一个谜题",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21638,175 +21807,6 @@
       "titleKey": "mzploi大果云南高山l25花香蓝莓100g 6盒单果15 18mm 27 94元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a11b8a59489393ca5b3469cf119099108711ae1433fe8916c4293d47e8a31bb7",
-      "source": "rss-smzdm",
-      "title": "MZPLOI 巨无霸 四川 特大果 春见耙耙柑 4.5斤装 单果80mm+ 34.96元(需用券)",
-      "url": "https://www.smzdm.com/p/187866199",
-      "published": "2026-12-15T02:31:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T05:23:20+00:00",
-      "tags": [
-        "MZPLOI",
-        "耙耙柑",
-        "什么值得买",
-        "水果券"
-      ],
-      "titleKey": "mzploi巨无霸四川特大果春见耙耙柑4 5斤装单果80mm 34 96元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "487ffd6cbf0b0fb85a046ec9487950bf1a2381bd668d0f866d28eba5a4ab6d38",
-      "source": "rss-nodeloc",
-      "title": "NodeSeek 开源了他们的社区源码",
-      "url": "https://www.nodeloc.com/t/122312",
-      "published": "2026-12-15T00:29:12+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T20:03:57+00:00",
-      "tags": [
-        "NodeSeek源码",
-        "社区开源",
-        "GitHub开源项目"
-      ],
-      "titleKey": "nodeseek开源了他们社区源码",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2209badb921092fd6fc53ddbd2939aa4ff47353a39380c260c98ce429309beec",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】LiteBar 刘白:下拉式菜单栏收纳,集成 SpaceVim 快捷键、AltTab 切窗口、鼠标翻转、剪贴板、贴图、60fps 录屏,纯 Swift 仅 4.3MB(macOS)",
-      "url": "https://meta.appinn.net/t/topic/98750",
-      "published": "2026-12-15T00:26:06+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T05:23:20+00:00",
-      "tags": [
-        "LiteBar",
-        "macOS菜单栏",
-        "效率工具"
-      ],
-      "titleKey": "litebar刘白下拉式菜单栏收纳集成spacevim快捷键alttab切窗口鼠标翻转剪贴板贴图60fps录屏纯swif",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "aa995388d70a2b654a43aa036f9d9e251073a098dcdff7e951a7ef975d7f806c",
-      "source": "rss-meta-appinn",
-      "title": "〖开发者自荐〗Critivest:一款支持自定义投资策略和自动提醒的免费股票分析工具",
-      "url": "https://meta.appinn.net/t/topic/98749",
-      "published": "2026-12-15T00:25:30+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T05:23:20+00:00",
-      "tags": [
-        "Critivest",
-        "股票分析工具",
-        "开发者自荐",
-        "免费Web应用"
-      ],
-      "titleKey": "开发者自荐critivest一款支持自定义投资策略和自动提醒股票分析工具",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "b66e5aa4ed0a09f819e4cc5c341689bdfa3fe6ba9c8d0b76baa5f469f6611b82",
-      "source": "hn-offers",
-      "title": "Show HN: Free ASO score for App Store and Google Play listings, no signup",
-      "url": "https://news.ycombinator.com/item?id=50898510",
-      "published": "2026-12-14T23:02:36+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T05:23:20+00:00",
-      "tags": [
-        "ASO评分",
-        "App Store",
-        "Google Play"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "9194b49198cbd0351b161daac610602c140947b7c9b68ce06e0ac58350003525",
-      "source": "rss-isthereanydeal",
-      "title": "Letter Quest: Grimm's Journey Remastered on Fanatical",
-      "url": "https://isthereanydeal.com/giveaways/16911",
-      "published": "2026-12-14T18:24:36+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T10:18:07+00:00",
-      "tags": [
-        "Fanatical",
-        "Letter Quest",
-        "免费游戏"
-      ],
-      "titleKey": "letter quest: grimm's journey",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "89150cc5245ab06c133e6104186744d3bad8448b84e2a42d561a7621bb0f158d",
-      "source": "rss-ggdeals",
-      "title": "Capcom’s Holiday Sale hits Nintendo eShop with deals on Resident Evil, PRAGMATA, and more",
-      "url": "https://gg.deals/deal/capcoms-holiday-sale-2026",
-      "published": "2026-12-14T18:07:00+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-15T10:18:07+00:00",
-      "tags": [
-        "Capcom",
-        "Nintendo eShop",
-        "生化危机"
-      ],
-      "titleKey": "capcom holiday hits nintendo",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25786,7 +25786,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-20T18:47:37+00:00",
+      "verifiedAt": "2026-12-20T19:14:21+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
