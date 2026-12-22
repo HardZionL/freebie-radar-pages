@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:34:57+00:00",
+  "updatedAt": "2026-12-22T22:24:34+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -1283,6 +1283,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "510c613397a53ffdea30f3a1575a8ed39d28fbe1dcf0131d4a4e536f975fbe4d",
+      "source": "rss-smzdm",
+      "title": "京地达 智利进口车厘子 3J级 5斤礼盒装 139.9元",
+      "url": "https://www.smzdm.com/p/188266548",
+      "published": "2026-12-22T13:19:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "京地达",
+        "智利车厘子",
+        "5斤礼盒装"
+      ],
+      "titleKey": "京地达智利进口车厘子3j级5斤礼盒装139 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "861c077faddc28fa9a77686864e343aafac662c99cbc1341a723db8e33621409",
       "source": "rss-smzdm",
       "title": "尔选 复古铁艺老爷车模型摆件 49.9元包邮",
@@ -1456,6 +1480,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "25b98ceabc01e836b091a33c65f827727b8089c4a386a86c4a837093fdb182dc",
+      "source": "rss-smzdm",
+      "title": "京觅 云南蓝莓 中果14mm+ 12盒 净重100g 49.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188264286",
+      "published": "2026-12-22T11:59:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "京觅",
+        "云南蓝莓",
+        "用券优惠"
+      ],
+      "titleKey": "京觅云南蓝莓中果14mm 12盒净重100g 49 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "508bda2f6a7c9653377d66f3a2f439cf6a859c14fc4a78f7daf16422ebe84aa9",
       "source": "rss-meta-appinn",
       "title": "【开发者自荐】我的倒班表:在 iPhone 桌面查班,跨夜班显示下班时间",
@@ -1575,6 +1623,30 @@
         "文华东方"
       ],
       "titleKey": "52园景房住4晚含双早旅拍三亚珊瑚湾文华东方倚园轩4晚9388元4晚",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "e7b0c06a1bbe4cc6a1513a6a245130416c592d0bcc52997aaaa75a4e5ddbe453",
+      "source": "rss-smzdm",
+      "title": "京鲜生 广西砂糖橘 净重5斤 单果径40-55mm 生鲜水果礼盒 26.01元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188262411",
+      "published": "2026-12-22T11:03:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "京鲜生",
+        "砂糖橘",
+        "生鲜水果礼盒"
+      ],
+      "titleKey": "京鲜生广西砂糖橘净重5斤单果径40 55mm生鲜水果礼盒26 01元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2938,6 +3010,30 @@
         "两晚含餐套餐"
       ],
       "titleKey": "泡汤两晚可拆湖州太湖君澜温泉度假酒店豪华园景双床房2晚599元2晚",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ff9cefcc324602f98119eb53c3854b0019264a78b1fa476241680fc0e13352c7",
+      "source": "rss-smzdm",
+      "title": "甘竹牌 甘竹官方店豆豉鲮鱼罐头鱼227g下酒菜即食 下饭菜速食 鱼罐头广东特产 [经典囤货】豆豉鲮鱼227g*4罐 50.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188229604",
+      "published": "2026-12-22T02:15:34+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "甘竹牌",
+        "豆豉鲮鱼罐头",
+        "京东优惠券"
+      ],
+      "titleKey": "甘竹牌甘竹官方店豆豉鲮鱼罐头鱼227g下酒菜即食下饭菜速食鱼罐头广东特产经典囤货豆豉鲮鱼227g 4罐50 5元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -4423,6 +4519,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "ef9f5d8fd25c74d79aa9d7399479f042e96fe094ca285a61f709f982cb5f190a",
+      "source": "rss-smzdm",
+      "title": "京觅 江西赣南脐橙 铂金果170g 净重9斤 24.9元",
+      "url": "https://www.smzdm.com/p/188206946",
+      "published": "2026-12-21T14:29:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "京觅",
+        "赣南脐橙",
+        "生鲜水果"
+      ],
+      "titleKey": "京觅江西赣南脐橙铂金果170g净重9斤24 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "6db4f9e7cdda796f3a6ff21f8ca9c5824d110689d88580fe1aa8abdf874fc552",
       "source": "rss-smzdm",
       "title": "PLUS会员:依视路 钻晶A4/膜岩套镜 1.56-1.67折射率 ×2(赠钛框+原厂加工) 179元",
@@ -5846,6 +5966,30 @@
         "少前2周年红包"
       ],
       "titleKey": "zfb口令红包少前2追放3周年快乐",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "88d4db415288965a6590dfaea49e3bc6493bedac3fa741160ddcef4f3a3d91b2",
+      "source": "rss-smzdm",
+      "title": "鲜京采 琵琶腿 净重6斤(16-20个) 42元",
+      "url": "https://www.smzdm.com/p/188174750",
+      "published": "2026-12-21T04:18:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T22:24:34+00:00",
+      "tags": [
+        "鲜京采",
+        "琵琶腿",
+        "生鲜"
+      ],
+      "titleKey": "鲜京采琵琶腿净重6斤42元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21669,150 +21813,6 @@
       "titleKey": "plus会员云感抽纸3层100抽24包m码32 18元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7768cbb7c23876e106ba28977e678073983837838ca0c2fd54b40c8603aced63",
-      "source": "hn-offers",
-      "title": "Show HN: Free time zone API (no key, CORS, DST next-change)",
-      "url": "https://news.ycombinator.com/item?id=50935862",
-      "published": "2026-12-17T14:01:22+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T15:27:17+00:00",
-      "tags": [
-        "免费时区API",
-        "无密钥API",
-        "开发者工具"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6a75159d33d29c0b37d53c7ae3ec5c721c0ddb181b352a316340ff3c633a0304",
-      "source": "hn-offers",
-      "title": "Show HN: TypeRoof – Open-source parametric typography with variable fonts",
-      "url": "https://news.ycombinator.com/item?id=50935747",
-      "published": "2026-12-17T13:52:19+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T15:27:17+00:00",
-      "tags": [
-        "TypeRoof",
-        "开源字体排版",
-        "可变字体"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "13b0cf3417ba17495abadeee0c65b41da173ae72b818c0b569a7c6bbf09ae805",
-      "source": "rss-freesteamkeys",
-      "title": "Social Credit Simulator",
-      "url": "https://www.freesteamkeys.com/social-credit-simulator",
-      "published": "2026-12-17T13:42:01+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "media",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T22:43:45+00:00",
-      "tags": [
-        "Steam免费key",
-        "Social Credit Si"
-      ],
-      "titleKey": "social credit simulator",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "948eabeade891505be1d7067413615601b3f8bf709022a669ceecd5c343d7756",
-      "source": "rss-freesteamkeys",
-      "title": "Super Clown Spookyland",
-      "url": "https://www.freesteamkeys.com/super-clown-spookyland",
-      "published": "2026-12-17T13:26:51+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T22:43:45+00:00",
-      "tags": [
-        "Steam免费key",
-        "Super Clown Spoo",
-        "Gleam任务",
-        "平台跳跃"
-      ],
-      "titleKey": "super clown spookyland",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "1807579e6f9cd4625266102d00f1f2da90e79fb1417eaecaa65bcf701d572f70",
-      "source": "rss-9to5toys",
-      "title": "Official Super Mario Galaxy Yoshi figure now just $5 Prime shipped (Up to 62% off)",
-      "url": "https://9to5toys.com/2026/12/17/yoshi-5-inch-super-mario-figure",
-      "published": "2026-12-17T13:12:03+00:00",
-      "expires": null,
-      "price": 36,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T18:03:34+00:00",
-      "tags": [
-        "Super Mario Gala",
-        "Amazon",
-        "Yoshi手办",
-        "玩具折扣"
-      ],
-      "titleKey": "super mario galaxy yoshi",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "43a35944318348d9784293ba93020ad527d3c877487804d9951864f3dc308288",
-      "source": "gamerpower-loot",
-      "title": "Epic Extras (Epic Games) Giveaway",
-      "url": "https://www.gamerpower.com/open/epic-extras-epic-games-giveaway",
-      "published": "2026-12-17T13:08:57+00:00",
-      "expires": "2027-01-07T15:59:00+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 5,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T22:43:45+00:00",
-      "tags": [
-        "Epic Games",
-        "Epic Extras",
-        "DLC免费领取",
-        "Discord Nitro"
-      ],
-      "titleKey": "extras",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25936,7 +25936,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-22T19:33:21+00:00",
+      "verifiedAt": "2026-12-22T22:24:33+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
