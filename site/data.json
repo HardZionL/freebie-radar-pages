@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-22T23:36:12+00:00",
+  "updatedAt": "2026-12-22T23:47:24+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "0f21fd1fb3bffbd9080f0a8f590928a41645f31b5ea414dd46b2c1cc5834ca4c",
+      "source": "rss-smzdm",
+      "title": "适用于小米监控摄像头 C10高速 FAT32格式 Micro SD存储卡 64GB 甄选高速通用卡 21.9元",
+      "url": "https://www.smzdm.com/p/188279170",
+      "published": "2026-12-22T22:39:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "京东",
+        "满10减2优惠券",
+        "Micro SD存储卡"
+      ],
+      "titleKey": "适用于小米监控摄像头c10高速fat32格式micro sd存储卡64gb甄选高速通用卡21 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "61c4106331859088386962f8c05692f79b1c51bdf469851126ace08ef87936f3",
+      "source": "rss-smzdm",
+      "title": "匹克 加绒针织帽 骑行 16.8元",
+      "url": "https://www.smzdm.com/p/188279163",
+      "published": "2026-12-22T22:38:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "匹克",
+        "加绒针织帽",
+        "16.8元"
+      ],
+      "titleKey": "匹克加绒针织帽骑行16 8元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "40140eb8ac1cccd003cccb4d03e6637222cac8fa703d9fd31b23de8c2bc68b9e",
+      "source": "rss-smzdm",
+      "title": "华为 Pura X Max 手机 12GB+512GB 零度白 9669.1元(需用券)",
+      "url": "https://www.smzdm.com/p/188277647",
+      "published": "2026-12-22T21:07:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "京东",
+        "华为PuraXMax",
+        "9折优惠券"
+      ],
+      "titleKey": "华为pura x max手机12gb 512gb零度白9669 1元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "223b2c47a56af7518557f89f5798fe8e6d3c02b3cbe81485a6c4f12321885459",
       "source": "hn-offers",
@@ -22,6 +94,30 @@
         "AI编程智能体",
         "本地云端运行"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "292720c31392a8dd38bf6e0744aa380efe978b626f8b54e1e894719f019a8378",
+      "source": "rss-smzdm",
+      "title": "Jamieson 叶黄素软胶囊 20mg 45粒 成人护眼片 8.55元(需用券)",
+      "url": "https://www.smzdm.com/p/188273876",
+      "published": "2026-12-22T18:52:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "Jamieson",
+        "叶黄素",
+        "护眼软胶囊"
+      ],
+      "titleKey": "jamieson叶黄素软胶囊20mg 45粒成人护眼片8 55元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2964,6 +3060,30 @@
         "银行周周活动"
       ],
       "titleKey": "工行和交行储蓄卡每周各一个",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b0d8d32c4e4bfdc09f065ac675d7b1e6bb10d6a071db64feba9336cd350db54b",
+      "source": "rss-smzdm",
+      "title": "好人家 手工牛油麻辣火锅冒菜底料 200g 8.29元(需用券)",
+      "url": "https://www.smzdm.com/p/188232048",
+      "published": "2026-12-22T02:43:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "好人家",
+        "火锅底料",
+        "冒菜底料"
+      ],
+      "titleKey": "好人家手工牛油麻辣火锅冒菜底料200g 8 29元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -6452,6 +6572,31 @@
         "满99减20优惠券"
       ],
       "titleKey": "医食同源进口纳豆激酶胶囊180粒降血脂血压疏通心脑血管调节三高保健品美版纳豆180粒1瓶89元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d31074c107d979efad4144b725e1ed6c0e38a60ffc6dc20e79832c419335bf2d",
+      "source": "rss-smzdm",
+      "title": "移动端:格力高 饼干百醇浓醇 288g组合装 32.21元(淘金币可抵3.24元起)",
+      "url": "https://www.smzdm.com/p/188166172",
+      "published": "2026-12-21T02:16:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T23:47:24+00:00",
+      "tags": [
+        "天猫超市",
+        "淘礼金",
+        "88VIP",
+        "格力高百醇"
+      ],
+      "titleKey": "移动端格力高饼干百醇浓醇288g组合装32 21元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21670,150 +21815,6 @@
       "titleKey": "限时10天磐石api注册送30测试金再抽20位佬友每人100测试金",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "57587ae2751f5b47358ecb94674ba9abea46922db1f52c7e7c6e15663c7e0e8d",
-      "source": "rss-smzdm",
-      "title": "淘金币可用:膳食密码 杨枝甘露南非红西柚复合果汁 995ml×2瓶 27.11元淘金币到手21.71元",
-      "url": "https://www.smzdm.com/p/188002893",
-      "published": "2026-12-17T14:58:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T23:42:17+00:00",
-      "tags": [
-        "淘金币",
-        "杨枝甘露",
-        "红西柚果汁"
-      ],
-      "titleKey": "淘金币可用膳食密码杨枝甘露南非红西柚复合果汁995ml 2瓶27 11元淘金币到手21 71元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "52e5b1031f310f0ea0df6c7b9932e0546400c083907ea8ae43a84d65029bb315",
-      "source": "rss-smzdm",
-      "title": "晨洲岛 蓝屏背光迷你数字万用表 16.73元(需用券)",
-      "url": "https://www.smzdm.com/p/188001874",
-      "published": "2026-12-17T14:49:17+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T20:03:57+00:00",
-      "tags": [
-        "晨洲岛万用表",
-        "迷你数字万用表",
-        "需用券低价"
-      ],
-      "titleKey": "晨洲岛蓝屏背光迷你数字万用表16 73元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2b1b1f51f26d60b2a2bc1f4897f57a06a86982f68866d8140bc2bd7d67a1d700",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】【游戏 Mod】KKS-RT-Mod:恋活!Sunshine 的硬件光线追踪 Mod(早期测试版,开源)",
-      "url": "https://meta.appinn.net/t/topic/99057",
-      "published": "2026-12-17T14:49:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T16:53:54+00:00",
-      "tags": [
-        "恋活Sunshine",
-        "KKS-RT-Mod",
-        "开源光追Mod"
-      ],
-      "titleKey": "kks rt mod恋活sunshine硬件光线追踪mod",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ba76635a04afa54a5bd93e9b8529b703a280521b8de0ee30b2ab0ab1e0931a90",
-      "source": "rss-meta-appinn",
-      "title": "【开源自荐】NimbleTab:Mac 上按窗口切换的小工具,带预览图",
-      "url": "https://meta.appinn.net/t/topic/99056",
-      "published": "2026-12-17T14:48:39+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T15:27:17+00:00",
-      "tags": [
-        "NimbleTab",
-        "Mac窗口切换",
-        "开源工具"
-      ],
-      "titleKey": "nimbletab mac上按窗口切换小工具带预览图",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6ecd337d0ec5e12d855b6aa2de5713d2a76462f60b523215afeda5c0176d6efc",
-      "source": "hn-offers",
-      "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-      "url": "https://news.ycombinator.com/item?id=50936318",
-      "published": "2026-12-17T14:33:08+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T15:27:17+00:00",
-      "tags": [
-        "OpenSpans",
-        "AI agent traces",
-        "开源路由"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "19e3d62881f92931c3099b7540d4e34d60f67427a24711ab19c4fed709eb73c5",
-      "source": "rss-smzdm",
-      "title": "米良品 便携手持电动螺丝刀 15件套 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188001091",
-      "published": "2026-12-17T14:21:16+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T18:18:34+00:00",
-      "tags": [
-        "米良品电动螺丝刀",
-        "手持电动螺丝刀",
-        "15件套工具",
-        "什么值得买优惠"
-      ],
-      "titleKey": "米良品便携手持电动螺丝刀15件套19 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25937,7 +25938,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-22T22:24:33+00:00",
+      "verifiedAt": "2026-12-22T23:47:20+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
