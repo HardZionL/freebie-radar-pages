@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:47:03+00:00",
+  "updatedAt": "2026-12-22T03:59:23+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -71,6 +71,31 @@
         "淘金币"
       ],
       "titleKey": "西凤酒酒海窖龄匠酿52度500ml 6瓶458元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f9d5cf9f966d3656ecbac84d25b09cbb0f9bef4ee22603ad3bc870127b413e19",
+      "source": "linuxdo-welfare",
+      "title": "【富可敌国】【TeamoRouter】Claude Opus 5.6 & Sonnet 5.6 已上线丨纯血无降智,仅售 2.9 折丨 SLA≥99.8%,可用于生产环境丨评论即送 $1 体验金",
+      "url": "https://linux.do/t/topic/3405868",
+      "published": "2026-12-22T03:42:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T03:59:23+00:00",
+      "tags": [
+        "TeamoRouter",
+        "Claude Opus",
+        "AI模型",
+        "体验金"
+      ],
+      "titleKey": "claude opus 5 6 sonnet 5 6已上线丨纯血无降智仅售2 9折丨sla 99 8可用于生产环境丨评论",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -169,6 +194,30 @@
         "淘金币"
       ],
       "titleKey": "西凤酒12年52度白酒500ml 2瓶礼盒装161 31元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "5880dfbf9295b272af590ad044e645ecaeae85790e8db6fdfceb00404f6e7106",
+      "source": "rss-smzdm",
+      "title": "今日必买:真心食品 黄桃水果罐头 880g×2瓶 17.3元返13值得买积分后",
+      "url": "https://www.smzdm.com/p/188236782",
+      "published": "2026-12-22T03:23:10+00:00",
+      "expires": null,
+      "price": 17.3,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-22T03:59:23+00:00",
+      "tags": [
+        "真心食品黄桃罐头",
+        "什么值得买",
+        "水果罐头"
+      ],
+      "titleKey": "必买真心食品黄桃水果罐头880g 2瓶17 3元返13值得买积分后",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21757,52 +21806,6 @@
         "整箱装"
       ],
       "titleKey": "金龙鱼寒地东北大米5kg 4袋整箱经典圆粒米61 24元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "50d90be4ffaea3a47b372a5c83f0da3df38e60fedad88ab8470dd227f61473b9",
-      "source": "rss-smzdm",
-      "title": "Gap 碳素磨毛抓绒男士休闲长裤 75.1元",
-      "url": "https://www.smzdm.com/p/187954000",
-      "published": "2026-12-16T17:10:24+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-16T23:23:36+00:00",
-      "tags": [
-        "Gap男士长裤",
-        "抓绒休闲裤"
-      ],
-      "titleKey": "gap碳素磨毛抓绒男士休闲长裤75 1元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0523d1c236b07a566988161ac65d3eed0d1644565a029c19ccdbfcccd54cd1c3",
-      "source": "rss-smzdm",
-      "title": "三枪 5折!保暖内衣 100% 新疆纯棉 抗静电 秋裤 34.95元",
-      "url": "https://www.smzdm.com/p/187953986",
-      "published": "2026-12-16T17:10:24+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-16T23:23:36+00:00",
-      "tags": [
-        "三枪保暖内衣",
-        "秋裤5折"
-      ],
-      "titleKey": "三枪5折保暖内衣100新疆纯棉抗静电秋裤34 95元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
