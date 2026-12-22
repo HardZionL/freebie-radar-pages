@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "source_id": "rss-smzdm",
+    "title": "日清食品 合味道 海鲜杯面 混搭小桶装 8.93元(淘金币可抵0.57元起)",
+    "url": "https://www.smzdm.com/p/188268195",
+    "summary": "天猫超市该商品正在热销,领取88VIP 95折优惠券,最终到手价8.93元/件,喜欢可入。使用淘金币再省0.57元起,根据账号情况可能抵更多,建议亲测。",
+    "published_at": "2026-12-22T14:16:06+00:00",
+    "expires_at": null,
+    "category": "offline",
+    "kind": "freebie",
+    "obtain": "paid",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-12-22T18:30:12+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "source_unreachable",
+    "title_key": "日清食品合味道海鲜杯面混搭小桶装8 93元"
+  }
+]
