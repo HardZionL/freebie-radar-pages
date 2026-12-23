@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-23T19:15:33+00:00",
+  "updatedAt": "2026-12-23T19:52:58+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "5677b49387c11b5a3112d54ea6841aee7a71ccc6b0c432a67b30802ccb2c241e",
+      "source": "linuxdo-welfare",
+      "title": "Keenable每月10万次免费AI搜索额度,免绑卡实测可用",
+      "url": "https://linux.do/t/topic/3418257",
+      "published": "2026-12-23T19:17:22+00:00",
+      "expires": null,
+      "price": 28.8,
+      "bucket": "ai",
+      "quality": 5,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "Keenable",
+        "AI搜索API",
+        "免费额度"
+      ],
+      "titleKey": "keenable每月10万次ai搜索额度免绑卡实测可用",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d8b581ba112c27778944615b1ad23ed84f163fe4de633e354d8612f76c86784c",
+      "source": "rss-keylol",
+      "title": "[12.24] HB 游戏包 Tidy Up Clean Up for Camp Kesem,$13可获得全部内容",
+      "url": "https://keylol.com/t1058958-1-1",
+      "published": "2026-12-23T19:05:25+00:00",
+      "expires": null,
+      "price": 93.6,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "Humble Bundle",
+        "Tidy Up游戏包",
+        "慈善游戏包"
+      ],
+      "titleKey": "hb包tidy up clean up for camp kesem 13可获得全部内容",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "2e3f1665cc33ce3f99188f62913aa80baf7c43d7876f732f49f4f67ac224e953",
       "source": "rss-meta-appinn",
@@ -96,6 +144,30 @@
         "什么值得买"
       ],
       "titleKey": "acemagic s3a迷你主机锐龙7640hs 8k多屏显示1265 65元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "de89f0ef0f97ae49c564428ce3245b9dc9e37e83a94e56f5f3628c8074385298",
+      "source": "rss-keylol",
+      "title": "【2026-12-23】新闻汇总:Epic游戏商城假日特卖第8款免费领取:《算命商》",
+      "url": "https://keylol.com/t1058955-1-1",
+      "published": "2026-12-23T18:03:01+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "Epic游戏商城",
+        "假日特卖",
+        "免费领取游戏"
+      ],
+      "titleKey": "算命商",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -581,6 +653,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "fe9deebbce01fa382f8dabd39be256ac2f15c0e1a0602f80ab1f1fefa2059dff",
+      "source": "rss-smzdm",
+      "title": "米良品 黄铜招财进宝坐盘摆件(送支架) 39.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188328478",
+      "published": "2026-12-23T16:47:28+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "米良品",
+        "黄铜摆件",
+        "什么值得买",
+        "优惠券"
+      ],
+      "titleKey": "米良品黄铜招财进宝坐盘摆件39 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "7000153290ec3ad5d4853a60f81314b5834fe41488c6c0c8aa0bf3fa8299822e",
       "source": "rss-smzdm",
       "title": "普丽普莱 叶黄素护眼软胶囊 20mg×120粒 美国进口 60.63元(需用券)",
@@ -601,6 +698,31 @@
         "什么值得买"
       ],
       "titleKey": "普丽普莱叶黄素护眼软胶囊20mg 120粒美国进口60 63元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "e307c0d44ab67d7b6cc9a5554238e803ab2519efc4010d6dc87db863f25c2230",
+      "source": "rss-smzdm",
+      "title": "米良品 黄铜可旋转禅心经陀螺摆件 29.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188328387",
+      "published": "2026-12-23T16:43:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "米良品",
+        "黄铜陀螺",
+        "什么值得买",
+        "优惠券"
+      ],
+      "titleKey": "米良品黄铜可旋转禅心经陀螺摆件29 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -650,6 +772,30 @@
         "AI模型"
       ],
       "titleKey": "workbuddy国际版kimi k3 2 flash3天",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0e5ac1b9fbef00d1f35953eb5d47bb45b910b357f9033c5fbe384261a269843f",
+      "source": "rss-smzdm",
+      "title": "米良品 国潮狮子招财镇宅摆件 一对装 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188328249",
+      "published": "2026-12-23T16:38:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "米良品",
+        "国潮狮子摆件",
+        "需用券"
+      ],
+      "titleKey": "米良品国潮狮子招财镇宅摆件一对装19 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1106,6 +1252,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "4001511abaf76b693f05babe75bb1dc763d25c60550d59eee4704ce40a2e5303",
+      "source": "rss-smzdm",
+      "title": "多特倍斯 双甘氨酸螯合镁 120片 40.85元(需用券)",
+      "url": "https://www.smzdm.com/p/188321448",
+      "published": "2026-12-23T13:18:26+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "多特倍斯",
+        "双甘氨酸螯合镁",
+        "保健品优惠"
+      ],
+      "titleKey": "多特倍斯双甘氨酸螯合镁120片40 85元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "e776886b2446f8cca9a1af25822b79b2fabf892c5453174809f15f4289a3b863",
       "source": "rss-smzdm",
       "title": "酷态科 CP3 氮化镓Mini便携手机充电器 40W 24.9元(需用券)",
@@ -1126,6 +1296,30 @@
         "手机充电器"
       ],
       "titleKey": "酷态科cp3氮化镓mini便携手机充电器40w 24 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "727b0accd13a399e9b3d40ac6c9b5ff82f82c01dba0b0b56a58bacc3a3dfe250",
+      "source": "rss-smzdm",
+      "title": "多特倍斯 叶黄素软胶囊 20mg×60粒 48.19元(需用券)",
+      "url": "https://www.smzdm.com/p/188321335",
+      "published": "2026-12-23T13:13:24+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "多特倍斯",
+        "叶黄素软胶囊",
+        "保健品优惠"
+      ],
+      "titleKey": "多特倍斯叶黄素软胶囊20mg 60粒48 19元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1177,6 +1371,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "076b3f3ebd85c4fc30041f3605f712389ec7497b895c2b57788b3d1771a86f92",
+      "source": "rss-smzdm",
+      "title": "PLUS会员:naturewise 成人维生素D3阳光瓶软胶囊 2000IU 121.98元(需用券)",
+      "url": "https://www.smzdm.com/p/188320589",
+      "published": "2026-12-23T12:52:40+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "PLUS会员",
+        "naturewise",
+        "维生素D3",
+        "京东"
+      ],
+      "titleKey": "plus会员naturewise成人维生素d3阳光瓶软胶囊2000iu 121 98元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "277eeb842a06b0bca38d43ac2ee1599b34110ba0e993861604c98516188580b1",
       "source": "hn-offers",
       "title": "Show HN: Inkrail, an Offline vintage typewriter for deep thoughts.",
@@ -1196,6 +1415,31 @@
         "离线写作应用",
         "Show HN"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "760e38c84d32058cb756d5fb16186272b6bb36498b59326895062e88fddebc54",
+      "source": "rss-smzdm",
+      "title": "PLUS会员:多特倍斯 维生素K2胶囊 MK-7 60粒 23.59元(需用券)",
+      "url": "https://www.smzdm.com/p/188320335",
+      "published": "2026-12-23T12:41:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "PLUS会员",
+        "多特倍斯",
+        "维生素K2",
+        "京东"
+      ],
+      "titleKey": "plus会员多特倍斯维生素k2胶囊mk 7 60粒23 59元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1489,6 +1733,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "06c5c2a0423a943a4facf087c1c00472190acc0df40eddc7586793c3d5649d2b",
+      "source": "rss-smzdm",
+      "title": "佳农 内蒙黄糯玉米棒 8袋×220g 24.99元(需用券)",
+      "url": "https://www.smzdm.com/p/188315481",
+      "published": "2026-12-23T09:55:29+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "佳农",
+        "黄糯玉米棒",
+        "食品优惠"
+      ],
+      "titleKey": "佳农内蒙黄糯玉米棒8袋220g 24 99元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "0990743ea7a6f647e6ff6740700b5f528349af7c89a2facfbe631223eb93749c",
       "source": "linuxdo-welfare",
       "title": "entrim 绑卡送10刀",
@@ -1727,6 +1995,30 @@
         "免费赠送"
       ],
       "titleKey": "copyshelf",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "3eb03e3ce1f71e00565a4ae33d3ccde099773b3dd9814e7d54dfff85bab19d91",
+      "source": "rss-smzdm",
+      "title": "斯维诗 女士复合维生素 90片×1瓶 99.34元(需用券)",
+      "url": "https://www.smzdm.com/p/188310670",
+      "published": "2026-12-23T07:59:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "斯维诗",
+        "女士复合维生素",
+        "保健品优惠"
+      ],
+      "titleKey": "斯维诗女士复合维生素90片1瓶99 34元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2139,6 +2431,30 @@
         "好价"
       ],
       "titleKey": "凡士林润唇膏7g 2 24 04元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8c9775f0d8f6e41509988eb2745ca34d89048cb48d6d76ec3df90d14a093136c",
+      "source": "rss-smzdm",
+      "title": "顶顶鳗 日式蒲烧鳗鱼 400g/袋2条整条装 20.66元(需买3件,需用券)",
+      "url": "https://www.smzdm.com/p/188300763",
+      "published": "2026-12-23T04:14:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "顶顶鳗",
+        "蒲烧鳗鱼",
+        "买三件用券"
+      ],
+      "titleKey": "顶顶鳗日式蒲烧鳗鱼400g袋2条整条装20 66元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2703,6 +3019,30 @@
         "100万tokens"
       ],
       "titleKey": "额度变化腾讯混元本次核查tokenhub官方新人体验包迁移语言与多模态理解主账号共享100万tokens领取截止2026",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "550c14ad4cfdada1c812f039eec8658eb017f64d8a17d1129827373dff998123",
+      "source": "rss-smzdm",
+      "title": "乌江 脆口榨菜芯咸菜 22g×15袋 6.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188279210",
+      "published": "2026-12-22T22:47:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T19:52:58+00:00",
+      "tags": [
+        "乌江",
+        "脆口榨菜芯",
+        "需用券"
+      ],
+      "titleKey": "乌江脆口榨菜芯咸菜22g 15袋6 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21465,343 +21805,6 @@
       "titleKey": "2026 12 18",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0daa21dc34de1ffbf53f72c6206bdd861d9ea34e9d006694b0ba9494f51582df",
-      "source": "hn-offers",
-      "title": "Allora FPGA, a Free, Native macOS FPGA Build, Simulate, and Program IDE",
-      "url": "https://news.ycombinator.com/item?id=50947338",
-      "published": "2026-12-18T05:25:50+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "Allora FPGA",
-        "macOS开源IDE",
-        "FPGA开发工具"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c49d34869c772913826189c3afeed5b00cdf17e4045aa5cb405fd38b3694cb78",
-      "source": "linuxdo-welfare",
-      "title": "NBAPI公益站 注册送10$ 不定时发兑换码 上一个贴子被抬走了 再发一个(已加入签到功能)",
-      "url": "https://linux.do/t/topic/3384027",
-      "published": "2026-12-18T05:23:29+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "NBAPI公益站",
-        "AI API网关",
-        "注册送10$"
-      ],
-      "titleKey": "nbapi公益站注册送10不定时发兑换码上一个贴子被抬走了再发一个",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "111fa4210d76476d90b403dddda0f5bd10063ea8f1473c8e3d259037201dcb27",
-      "source": "linuxdo-welfare",
-      "title": "Magic NTFS for Mac Basic 终身授权激活码送出(没 Mac 用不上)",
-      "url": "https://linux.do/t/topic/3383996",
-      "published": "2026-12-18T05:16:02+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "Magic NTFS",
-        "Mac",
-        "NTFS读写工具",
-        "激活码"
-      ],
-      "titleKey": "magic ntfs for mac basic终身授权激活码送出",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0e53aab95fc5aeaa15585c8594c3a3cab5ecc5bc8eee81723775ae8e5afec1a9",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】PAWZA:把自家猫狗照片做成方块的三消游戏(Android)",
-      "url": "https://meta.appinn.net/t/topic/99112",
-      "published": "2026-12-18T04:59:33+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "PAWZA",
-        "三消游戏",
-        "Android",
-        "宠物照片"
-      ],
-      "titleKey": "pawza把自家猫狗照片做成方块三消",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2b759645f025b3ee5d5d37ca92084eb0c0746813978d43bcf0db4a6facbf2920",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】轻松记彩:拍照记录纸质彩票,开奖后在微信里提醒核对",
-      "url": "https://meta.appinn.net/t/topic/99111",
-      "published": "2026-12-18T04:59:21+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "lottery",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "轻松记彩",
-        "微信小程序",
-        "彩票核对工具"
-      ],
-      "titleKey": "轻松记彩拍照记录纸质彩票开奖后在微信里提醒核对",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ac113363b7385584697cee598ed57a4193bd27044cf1caa9dae4e6ef2960a386",
-      "source": "rss-meta-appinn",
-      "title": "〖开发者自荐〗你怎么看我,用 9 道题对照自评和好友的匿名反馈(微信小程序)",
-      "url": "https://meta.appinn.net/t/topic/99109",
-      "published": "2026-12-18T04:58:52+00:00",
-      "expires": "2027-01-31T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "你怎么看我",
-        "微信小程序",
-        "好友评价免费版"
-      ],
-      "titleKey": "开发者自荐你怎么看我用9道题对照自评和好友匿名反馈",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a58558ac1ecb531eb58999647b716d13002d2e93dd88cdea302d04e402573102",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】Drag2Quit 给 Mac 的红色按钮加了个手势,点按关窗口,左拖退出应用",
-      "url": "https://meta.appinn.net/t/topic/99107",
-      "published": "2026-12-18T04:57:09+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "Drag2Quit",
-        "macOS手势工具",
-        "MIT开源"
-      ],
-      "titleKey": "drag2quit给mac红色按钮加了个手势点按关窗口左拖退出应用",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2c9af1097f85a82760c5c76dde0939f68b1cacdfb0f0da57e27835e72160a059",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】不想给 UU 远程开会员?BiuBiuDesk:近百台服务器免费,4K 60 帧也免费",
-      "url": "https://meta.appinn.net/t/topic/99105",
-      "published": "2026-12-18T04:56:40+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "BiuBiuDesk",
-        "免费远程桌面",
-        "4K60帧",
-        "开发者自荐"
-      ],
-      "titleKey": "不想给uu远程开会员biubiudesk近百台服务器4k 60帧也",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "5cf7b179fc0077b9a5831220ade23bf8cb2647e3ebb9a80acd432eaa4240ce6b",
-      "source": "linuxdo-welfare",
-      "title": "【富可敌国】【崇澈ChongChe Api 】|99+ 模型 · 倍率 0.1x起 L站新用户最高可领$10额度 【可对公,可开票】",
-      "url": "https://linux.do/t/topic/3383771",
-      "published": "2026-12-18T04:34:28+00:00",
-      "expires": null,
-      "price": 14.4,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:59:23+00:00",
-      "tags": [
-        "崇澈ChongChe API",
-        "大模型聚合平台",
-        "L站新用户额度"
-      ],
-      "titleKey": "99模型倍率0 1x起l站新用户最高可领10额度",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8fca5e46ecafbca9b4db518e5f188d77c5a71020a2c71cfdb721a022adcd1902",
-      "source": "hn-offers",
-      "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
-      "url": "https://news.ycombinator.com/item?id=50946942",
-      "published": "2026-12-18T04:22:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "Clackinator Mac",
-        "机械键盘音效App",
-        "Show HN"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "21e3fc019874b48ccebf00e85622cfa3e3fa136251389ffaf165ee703c9ca7a5",
-      "source": "rss-keylol",
-      "title": "【26-12-18至30-12-31】《无主之地4》武器皮肤兑换码",
-      "url": "https://keylol.com/t1058445-1-1",
-      "published": "2026-12-18T04:15:32+00:00",
-      "expires": "2030-12-31T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T08:55:22+00:00",
-      "tags": [
-        "无主之地4",
-        "SHiFT兑换码",
-        "武器皮肤"
-      ],
-      "titleKey": "无主之地4",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "82f554786d0dda122c36cba52ca6838d2e94a6090880120819a578db1dfcd089",
-      "source": "rss-keylol",
-      "title": "《克莉丝的炎之信仰》时隔六年打折近史低五折",
-      "url": "https://keylol.com/t1058443-1-1",
-      "published": "2026-12-18T03:50:55+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "media",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:59:23+00:00",
-      "tags": [
-        "克莉丝的炎之信仰",
-        "Steam五折",
-        "点数商店"
-      ],
-      "titleKey": "克莉丝的炎之信仰",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e9a990915828c0ea59e096ead9ea427ecbbf8e44137471330f8edc281a347859",
-      "source": "rss-keylol",
-      "title": "年末好价采购季!蒸汽平台2026冬季特卖正式开启!",
-      "url": "https://keylol.com/t1058441-1-1",
-      "published": "2026-12-18T03:31:18+00:00",
-      "expires": "2027-01-05T15:59:59+00:00",
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:59:23+00:00",
-      "tags": [
-        "蒸汽平台冬季特卖",
-        "游戏折扣",
-        "平史低"
-      ],
-      "titleKey": "年末好价采购季蒸汽平台2026冬季特卖正式开启",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c0110b658f9a1aef672be906f475c6f3d82b1fd51721e527f1ae2e6eb028a221",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】NodeLane Island,一款可以自由拆分、融合的 Windows 桌面灵动岛,免费开源,支持插件扩展",
-      "url": "https://meta.appinn.net/t/topic/99099",
-      "published": "2026-12-18T03:13:23+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-18T07:09:19+00:00",
-      "tags": [
-        "NodeLane Island",
-        "Windows桌面灵动岛",
-        "免费开源GPL"
-      ],
-      "titleKey": "nodelane island一款可以自由拆分融合windows桌面灵动岛开源支持插件扩展",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25945,7 +25948,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-23T19:14:06+00:00",
+      "verifiedAt": "2026-12-23T19:52:55+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
