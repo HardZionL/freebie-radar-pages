@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:49:45+00:00",
+  "updatedAt": "2026-12-23T10:59:31+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -4428,6 +4428,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "ca4069fa4dc2fb94ee01cea93fec3871eaf844bf5baf5a0740133d3f0f6e4c80",
+      "source": "rss-smzdm",
+      "title": "虎邦 辣椒酱 鲁西风味牛肉辣椒酱下饭拌面网红调味酱牛肉酱 虎邦组套130g*5瓶 27.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188228760",
+      "published": "2026-12-22T02:12:33+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T10:59:31+00:00",
+      "tags": [
+        "虎邦辣椒酱",
+        "京东",
+        "满29减6券"
+      ],
+      "titleKey": "虎邦辣椒酱鲁西风味牛肉辣椒酱下饭拌面网红调味酱牛肉酱虎邦组套130g 5瓶27 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "11684bb17c5ff45da30a2e874b9865d3151f79c9a407f2c5aebe1da205ded3e8",
       "source": "linuxdo-welfare",
       "title": "苹果AppStore充值加赠10%",
@@ -4835,6 +4859,30 @@
         "获客工具",
         "Show HN"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7233c350f708ac772683ed198035dcd3d0c6903aa98ef8087cdc25c0be5d44b2",
+      "source": "rss-smzdm",
+      "title": "康师傅 方便面 一倍半 香辣牛肉面五连包128g*5 泡面袋装速食 方便食品 11.82元",
+      "url": "https://www.smzdm.com/p/188218410",
+      "published": "2026-12-21T22:03:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-23T10:59:31+00:00",
+      "tags": [
+        "康师傅方便面",
+        "京东",
+        "香辣牛肉面"
+      ],
+      "titleKey": "康师傅方便面一倍半香辣牛肉面五连包128g 5泡面袋装速食方便食品11 82元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21777,54 +21825,6 @@
         "天猫超市"
       ],
       "titleKey": "多乐士森呼吸淳零儿童竹炭全效墙面乳胶漆458元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "be11f6dfde88aa10a24f7247aa3a850221e2a9f7e2ad6d938103d69e13653ecf",
-      "source": "rss-smzdm",
-      "title": "京东家政 3小时单次日常保洁兑换券 家政保洁上门服务 家庭清洁换季家务 可使用区域见商详页 67.5元(需用券)",
-      "url": "https://www.smzdm.com/p/188008497",
-      "published": "2026-12-17T18:28:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T20:03:57+00:00",
-      "tags": [
-        "京东家政",
-        "保洁兑换券",
-        "上门清洁"
-      ],
-      "titleKey": "京东家政3小时单次日常保洁兑换券家政保洁上门服务家庭清洁换季家务可使用区域见商详页67 5元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7d4511eb6d6ccbba3d693903d2ab7f2e5fa6e5f3561c68120de20b7bd810540d",
-      "source": "rss-smzdm",
-      "title": "箭牌 304不锈钢日式厨房洗菜盆大单槽台下盆 319.79元(需用券)",
-      "url": "https://www.smzdm.com/p/188008433",
-      "published": "2026-12-17T18:22:06+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-17T20:03:57+00:00",
-      "tags": [
-        "箭牌",
-        "厨房洗菜盆",
-        "304不锈钢"
-      ],
-      "titleKey": "箭牌304不锈钢日式厨房洗菜盆大单槽台下盆319 79元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
