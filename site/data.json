@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:07:35+00:00",
+  "updatedAt": "2026-12-24T19:13:21+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -118,6 +118,31 @@
         "Mac锁屏工具",
         "开源免费"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "679decb539d9f432889cd2c9bcfc9a0f92e9ce8aa24380467488aa5e8009b3b4",
+      "source": "rss-smzdm",
+      "title": "劳力士 日志型 薄荷绿 自动机械机芯 男表 41mm 瑞表 m126300-0020 76000元(需用券)",
+      "url": "https://www.smzdm.com/p/188384897",
+      "published": "2026-12-24T18:07:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "劳力士",
+        "日志型",
+        "男表",
+        "什么值得买"
+      ],
+      "titleKey": "劳力士日志型薄荷绿自动机械机芯男表41mm瑞表m126300 0020 76000元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -290,6 +315,55 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "d68944b15e98893c8ac7b20a3b005c3ee195b22fcaadd3509f101bc053106032",
+      "source": "rss-smzdm",
+      "title": "网易严选 90%绒 700+蓬松度 三防加厚保暖羽绒服 179元",
+      "url": "https://www.smzdm.com/p/188383909",
+      "published": "2026-12-24T17:20:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "网易严选",
+        "羽绒服",
+        "保暖外套",
+        "什么值得买"
+      ],
+      "titleKey": "网易严选90绒700蓬松度三防加厚保暖羽绒服179元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6222eeaaef5f5324dde7aaa72d1e212ccafdad5d993ba62aaff89a0eee1bf0a1",
+      "source": "rss-smzdm",
+      "title": "思念 6款火锅丸子 2.91元",
+      "url": "https://www.smzdm.com/p/188383922",
+      "published": "2026-12-24T17:20:20+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "思念火锅丸子",
+        "速冻食品",
+        "什么值得买"
+      ],
+      "titleKey": "思念6款火锅丸子2 91元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c264a35226bb9d1dbe3016b989976be58d5148f1bb634c9812c25b48850133d5",
       "source": "rss-smzdm",
       "title": "三枪 重磅231g 100%新疆纯棉抗静电保暖内衣 2件装 59.5元",
@@ -340,6 +414,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "8934fa068a3cd2c95288eafd1e6d53669998ade404894ecbfcf6fbd1710444dd",
+      "source": "rss-smzdm",
+      "title": "米良品 家用便携可折叠拖轮购物车 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188383811",
+      "published": "2026-12-24T17:15:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "折叠购物车",
+        "家用拖轮车",
+        "什么值得买"
+      ],
+      "titleKey": "米良品家用便携可折叠拖轮购物车19 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "7a79727c091798971d6841999ffd0378436e316dcf22eb60f63bd66bf364053e",
       "source": "rss-isthereanydeal",
       "title": "Sea of Stars: Sunset Edition on Epic Game Store",
@@ -384,6 +482,30 @@
         "免费领游戏"
       ],
       "titleKey": "星之海日落版",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8edaccad57edd2ff4feeded93ca11e908024d8d7ecaf26488275a07fddd2389d",
+      "source": "rss-keylol",
+      "title": "[Steam 游戏] Where Christmas Elves 圣诞精灵在哪里",
+      "url": "https://keylol.com/t1059035-1-1",
+      "published": "2026-12-24T16:42:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "Steam",
+        "圣诞精灵",
+        "游戏"
+      ],
+      "titleKey": "where christmas elves圣诞精灵在哪里",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -627,6 +749,54 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "40ee870ac294c12127e84d70126db813483dd67be11a33a5dcabd00e1469e1f8",
+      "source": "rss-keylol",
+      "title": "【Epic Games 手機】限時免費領取《擼貓模擬器》",
+      "url": "https://keylol.com/t1059030-1-1",
+      "published": "2026-12-24T16:14:31+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "media",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "Epic限免",
+        "擼貓模擬器Calico",
+        "免费领取游戏"
+      ],
+      "titleKey": "擼貓模擬器",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ebb95f80702834b758e384a1a7a501f02b556f118670a3d02cfadcb4a290a7e4",
+      "source": "rss-keylol",
+      "title": "韩区索尼系列打折",
+      "url": "https://keylol.com/t1059029-1-1",
+      "published": "2026-12-24T16:05:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "media",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "Gamersgate",
+        "索尼游戏",
+        "游戏折扣码"
+      ],
+      "titleKey": "韩区索尼系列打折",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "4d37cd61b9c3ae72b90de56ff9f68f1f20ff658f1a1a1d70981cc5023270a785",
       "source": "linuxdo-welfare",
       "title": "0$ 白嫖美国 ACC 终身会员",
@@ -766,6 +936,30 @@
         "圣诞元旦六折"
       ],
       "titleKey": "cstonecloud圣诞节元旦促销多机房出海住宅ip云服务器低至六折",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "79797f3eef56c6e3178f506b7a8cc588482ad8bb7fd43b9f264f898fd974dc37",
+      "source": "rss-smzdm",
+      "title": "海尔 小红花 XQG120-LE55DHU1 精华洗滚筒洗衣机 12KG 1532.3元",
+      "url": "https://www.smzdm.com/p/188380398",
+      "published": "2026-12-24T15:03:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "海尔洗衣机",
+        "滚筒洗衣机",
+        "12KG洗衣机"
+      ],
+      "titleKey": "海尔小红花xqg120 le55dhu1精华洗滚筒洗衣机12kg 1532 3元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1031,6 +1225,30 @@
         "开发者福利"
       ],
       "titleKey": "openhands申请领100额度实测能用6 3a opus5 6",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "5db6c3bc961633e37fb9b4489dd5d91566673e972edbdb11e8d7565b3225964b",
+      "source": "rss-smzdm",
+      "title": "海信 E7Q 85英寸电视 信芯芯片H6超频版 黑曜屏Pro XDR5200nits 3500分区 6612.55元(需用券)",
+      "url": "https://www.smzdm.com/p/188376952",
+      "published": "2026-12-24T13:48:26+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-24T19:13:21+00:00",
+      "tags": [
+        "海信电视",
+        "85英寸电视",
+        "黑曜屏"
+      ],
+      "titleKey": "海信e7q 85英寸电视信芯芯片h6超频版黑曜屏pro xdr5200nits 3500分区6612 55元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21573,226 +21791,6 @@
       "titleKey": "做跨境朋友这个真别错过",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a99582458f4b967c13b7a1f2a9c96bbdc9589a3d55a30a21f65a7ad9e3a82cf8",
-      "source": "rss-smzdm",
-      "title": "88VIP:宝宝馋了 婴幼酸奶 85g×15袋 礼盒装 87.02元(需用券)",
-      "url": "https://www.smzdm.com/p/188078436",
-      "published": "2026-12-19T02:19:20+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-20T01:24:07+00:00",
-      "tags": [
-        "88VIP",
-        "宝宝馋了",
-        "婴幼酸奶"
-      ],
-      "titleKey": "88vip宝宝馋了婴幼酸奶85g 15袋礼盒装87 02元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "942d065db3e657cfa0a3793b0619cb6e180cce6eb0356ecce3a86ac393b5e98a",
-      "source": "openrouter-free",
-      "title": "OpenRouter 新免费模型:Prime Intellect: INTELLECT-4 (free)",
-      "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
-      "published": "2026-12-19T02:07:52+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "ai",
-      "quality": 5,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T04:51:23+00:00",
-      "tags": [
-        "OpenRouter免费模型",
-        "Prime Intellect",
-        "INTELLECT-4",
-        "AI模型免费额度"
-      ],
-      "titleKey": "openrouter intellect: intellect-4",
-      "officialEvidence": "https://openrouter.ai/prime-intellect/intellect-4:free",
-      "evidenceStatus": "issuer_feed",
-      "verifiedAt": "2026-12-19T04:51:23+00:00"
-    },
-    {
-      "id": "2580d18a5f41e0be19574ae254997970fae517d870d45a0aa8b2e187fb8249c4",
-      "source": "rss-keylol",
-      "title": "【Activision 冬季特卖】《使命召唤®:现代战争® 4》新史低",
-      "url": "https://keylol.com/t1058543-1-1",
-      "published": "2026-12-19T02:00:00+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T04:51:23+00:00",
-      "tags": [
-        "使命召唤",
-        "现代战争4",
-        "Steam冬促"
-      ],
-      "titleKey": "使命召唤现代战争4",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0e4434d8da1a0b855f2c21af378a63d9ce357e66ca238ecbb9231fed12897382",
-      "source": "rss-smzdm",
-      "title": "松下 松畔全光谱吸顶灯 四室一厅套装灯 白色 674.4元",
-      "url": "https://www.smzdm.com/p/188077047",
-      "published": "2026-12-19T01:40:25+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "松下吸顶灯",
-        "全光谱灯具",
-        "四室一厅套装"
-      ],
-      "titleKey": "松下松畔全光谱吸顶灯四室一厅套装灯白色674 4元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "48fb13397000082005ce5f96a858f8c87afdd46a432acd9603c7e701d5b83f97",
-      "source": "rss-smzdm",
-      "title": "伯希和 三合一男女户外冲锋衣 春秋防风保暖 349.3元(需用券)",
-      "url": "https://www.smzdm.com/p/188077023",
-      "published": "2026-12-19T01:40:20+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "伯希和冲锋衣",
-        "三合一户外",
-        "需用券"
-      ],
-      "titleKey": "伯希和三合一男女户外冲锋衣春秋防风保暖349 3元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c107f0edef81393fa9567c5752efa6972c21d7b912eaf0571613c8e1eb552d23",
-      "source": "rss-smzdm",
-      "title": "欧姆龙 上臂式电子血压计 U701 119.34元(需用券)",
-      "url": "https://www.smzdm.com/p/188076965",
-      "published": "2026-12-19T01:39:24+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "欧姆龙血压计",
-        "上臂式电子",
-        "需用券"
-      ],
-      "titleKey": "欧姆龙上臂式电子血压计u701 119 34元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6053e49d24d1127db9873d04b78902abb3750ae56a0fb51f34fc51a884f5157a",
-      "source": "rss-smzdm",
-      "title": "以旧换新:追觅 守护家 T40Ultra 无线洗地机 180°平躺 942.65元",
-      "url": "https://www.smzdm.com/p/188076880",
-      "published": "2026-12-19T01:38:24+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "追觅",
-        "洗地机",
-        "以旧换新",
-        "T40Ultra"
-      ],
-      "titleKey": "以旧换新追觅守护家t40ultra无线洗地机180平躺942 65元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ea1e60b80ee0803b70309d01b84e515abbac00abf6fd5da25f6e1744372e0b86",
-      "source": "rss-smzdm",
-      "title": "1号会员店 1200g 95%白鹅绒羽绒被 加厚抗菌(赠牛奶绒四件套) 1939.7元",
-      "url": "https://www.smzdm.com/p/188076875",
-      "published": "2026-12-19T01:38:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "1号会员店",
-        "白鹅绒羽绒被",
-        "赠四件套"
-      ],
-      "titleKey": "1号会员店1200g 95白鹅绒羽绒被加厚抗菌1939 7元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "052ad2a10477bd810a0e6871576b2a4c11d5b8ba356b1f207cc835c07eb11740",
-      "source": "rss-smzdm",
-      "title": "移动端:小米 充电宝10000快充超薄迷你大容量便携移动电源2026新款适用华为小米苹果可选新国标 80.1元(淘金币可抵3.82元起)",
-      "url": "https://www.smzdm.com/p/188076871",
-      "published": "2026-12-19T01:38:11+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-19T02:45:15+00:00",
-      "tags": [
-        "小米充电宝",
-        "淘金币",
-        "国家补贴",
-        "移动电源"
-      ],
-      "titleKey": "移动端小米充电宝10000快充超薄迷你大容量便携移动电源2026新款适用华为小米苹果可选新国标80 1元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25947,7 +25945,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-24T19:05:50+00:00",
+      "verifiedAt": "2026-12-24T19:13:19+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
