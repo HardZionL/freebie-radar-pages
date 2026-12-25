@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-25T20:49:58+00:00",
+  "updatedAt": "2026-12-25T22:00:35+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "62bfbb4964a55fde843efd489c2fb740b3883657e1da4d46be5fabaa3d64f945",
+      "source": "rss-meta-appinn",
+      "title": "【开发者自荐】轻量、便携无边框 Windows PDF 阅读器 —— LiteReader",
+      "url": "https://meta.appinn.net/t/topic/100025",
+      "published": "2026-12-25T21:39:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-25T22:00:35+00:00",
+      "tags": [
+        "LiteReader",
+        "PDF阅读器",
+        "MIT开源",
+        "Windows"
+      ],
+      "titleKey": "轻量便携无边框windows pdf阅读器litereader",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "be5daf2ab1bf8ba3494d80c0db22ed5ba2e26b6ca2566da9e1917c2db5e9285a",
+      "source": "rss-smzdm",
+      "title": "优衣库 男装女装 拉链短夹克 487326 34 驼色 259元(需用券)",
+      "url": "https://www.smzdm.com/p/188445779",
+      "published": "2026-12-25T20:00:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-25T22:00:35+00:00",
+      "tags": [
+        "优衣库",
+        "拉链短夹克",
+        "需用券",
+        "什么值得买"
+      ],
+      "titleKey": "优衣库男装女装拉链短夹克487326 34驼色259元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "ad36a4cc58e97343c67e6c4654a3a7a6f0e74cd8535295bf3ceca8c28dce1655",
       "source": "linuxdo-welfare",
@@ -626,6 +676,31 @@
         "用券"
       ],
       "titleKey": "金典纯牛奶250ml 16盒3箱93元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b5ace26f5c590fa0fe40639ae8d379857cef42905c175415848b0da00d980eb6",
+      "source": "linuxdo-welfare",
+      "title": "已薅4个 实测白嫖 Northwest 首年免费 .com 域名 + 美区虚拟号+域名邮箱(Muse & 手搓双方案避坑)",
+      "url": "https://linux.do/t/topic/3431242",
+      "published": "2026-12-25T16:15:37+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-25T22:00:35+00:00",
+      "tags": [
+        "Northwest域名",
+        "免费.com域名",
+        "域名邮箱",
+        "虚拟号"
+      ],
+      "titleKey": "已薅4个实测northwest首年com域名美区虚拟号域名邮箱",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21723,80 +21798,6 @@
         "科技布沙发"
       ],
       "titleKey": "全友家居客厅沙发小户型现代简约实木框架直排科技布沙发可进扫地机1699 15元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "317def31bbd8cc94bf4bb3a7e7e2102f8236b8c978c3da3627c4f4d4c1437796",
-      "source": "rss-smzdm",
-      "title": "公牛 开关插座面板G57超薄10A斜五孔86型钢架背板暮雪白十只装G57Z223A 176元",
-      "url": "https://www.smzdm.com/p/188135048",
-      "published": "2026-12-20T06:44:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-20T07:53:05+00:00",
-      "tags": [
-        "京东",
-        "公牛开关插座",
-        "满200减20",
-        "面板十只装"
-      ],
-      "titleKey": "公牛开关插座面板g57超薄10a斜五孔86型钢架背板暮雪白十只装g57z223a 176元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ad7d13444e59e77afe05d8a1c042be79acdc3f6742a3b7b74d3df70654cad7c7",
-      "source": "rss-smzdm",
-      "title": "乔丹 山神长袖男t恤秋冬季远红外保暖运动户外休闲打底衫上衣外套双12 釉里红花灰 XL 54.99元(需用券)",
-      "url": "https://www.smzdm.com/p/188134983",
-      "published": "2026-12-20T06:43:23+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-20T07:53:05+00:00",
-      "tags": [
-        "京东",
-        "乔丹T恤",
-        "满30减5",
-        "保暖打底衫"
-      ],
-      "titleKey": "乔丹山神长袖男t恤秋冬季远红外保暖运动户外休闲打底衫上衣外套双12釉里红花灰xl 54 99元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6d522aeea8f44e929d1e3c8455faa9b43d8e9a376010bda0aefc7247473515f4",
-      "source": "rss-smzdm",
-      "title": "超亚医药 超亚小王子ip蒸汽眼罩热敷舒缓眼部疲劳干涩玫瑰香味10片装 3.31元(需买3件,共9.92元)",
-      "url": "https://www.smzdm.com/p/188134992",
-      "published": "2026-12-20T06:42:28+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-20T07:53:05+00:00",
-      "tags": [
-        "京东促销",
-        "蒸汽眼罩",
-        "超亚医药"
-      ],
-      "titleKey": "超亚医药超亚小王子ip蒸汽眼罩热敷舒缓眼部疲劳干涩玫瑰香味10片装3 31元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
