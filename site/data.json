@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-26T20:23:23+00:00",
+  "updatedAt": "2026-12-26T20:45:29+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "11f438984615c193dd0fa07dcd780d520aa8edaa080ae3e69be19bf3fec7d09e",
+      "source": "rss-smzdm",
+      "title": "美的 JZT-A3 天然气燃气灶 台嵌两用 5.2kW 70%热效率 503.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188491918",
+      "published": "2026-12-26T19:27:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:45:29+00:00",
+      "tags": [
+        "美的燃气灶",
+        "天然气灶",
+        "需用券"
+      ],
+      "titleKey": "美jzt a3天然气燃气灶台嵌两用5 2kw 70热效率503 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "05f5bad13989cf45d94f1b65532c68a801863dd1e817b880a8e9c6993a081114",
       "source": "rss-meta-appinn",
@@ -1083,6 +1107,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "60dbf32d809a2c93771458da3dc382aaab676c7f6402afa9f1eeed198058685a",
+      "source": "rss-smzdm",
+      "title": "雪中飞 儿童连帽羽绒服马甲 600+高蓬 90%绒 69元(需用券)",
+      "url": "https://www.smzdm.com/p/188479000",
+      "published": "2026-12-26T12:39:31+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:45:29+00:00",
+      "tags": [
+        "雪中飞羽绒服",
+        "儿童马甲",
+        "需用券"
+      ],
+      "titleKey": "雪中飞儿童连帽羽绒服马甲600高蓬90绒69元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "4189bdc7c1d69e74a16f36d97fbf6d4f0a52686e1e3ac0db2983cea4401fdef2",
       "source": "linuxdo-welfare",
       "title": "Kiro 10790 credit 新用户 0$ 升 PRO 拿,国卡+国址+直连拿下,快去冲!!",
@@ -1923,6 +1971,30 @@
         "免费游戏合集",
         "本地多人游戏"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "8af358f9bd4885a6d666fc16dea4b7cb2310ffaae1ae40cb80ec0a6427888d56",
+      "source": "rss-smzdm",
+      "title": "今鲜果 四川春见耙耙柑 净重8斤装/单果70mm+ 26.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188471252",
+      "published": "2026-12-26T07:29:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:45:29+00:00",
+      "tags": [
+        "四川耙耙柑",
+        "春见柑橘",
+        "需用券"
+      ],
+      "titleKey": "今鲜果四川春见耙耙柑净重8斤装单果70mm 26 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -7273,6 +7345,31 @@
         "GitHub"
       ],
       "titleKey": "filee v2 8 0",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "3a484921106fe6c8f88c79a2162e41b823d9133f4b01ce561038411d29f8350a",
+      "source": "rss-smzdm",
+      "title": "一号牧场 原味风干牛肉干 牛肉条250g×1袋+牛肉块250g×1袋 59元",
+      "url": "https://www.smzdm.com/p/188401163",
+      "published": "2026-12-25T02:09:21+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:45:29+00:00",
+      "tags": [
+        "一号牧场",
+        "风干牛肉干",
+        "牛肉条牛肉块",
+        "59元"
+      ],
+      "titleKey": "一号牧场原味风干牛肉干牛肉条250g 1袋牛肉块250g 1袋59元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21686,103 +21783,6 @@
       "titleKey": "上鲜精修去甲鸡爪2斤单只40g以上29 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "077d4faeeb784b0af2e6158d8e38456d52331c64a06fcaf56379ad7a3a152449",
-      "source": "rss-nodeloc",
-      "title": "🎁NiuProxy免费福利:领取1GB动态住宅Plus代理流量!",
-      "url": "https://www.nodeloc.com/t/123457",
-      "published": "2026-12-21T09:04:03+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T03:47:03+00:00",
-      "tags": [
-        "NiuProxy",
-        "动态住宅代理",
-        "1GB免费流量"
-      ],
-      "titleKey": "niuproxy福利领取1gb动态住宅plus代理流量",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "f740554671aaacfc3d518fddab14722efc08f348be13d3b7b6dc39318497cb12",
-      "source": "rss-ghxi",
-      "title": "【惊奇软件】Drawio v33.0.6 开源跨平台绘图软件",
-      "url": "https://www.ghxi.com/drawio.html",
-      "published": "2026-12-21T09:02:19+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "drawio",
-        "流程图绘制",
-        "开源跨平台软件"
-      ],
-      "titleKey": "drawio v33 0 6开源跨平台绘图软件",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6856daf685c577584e85166d817b71b1a71032a180c0b62eac2f77ae987ee3fd",
-      "source": "rss-ghxi",
-      "title": "Android LSPosed(Xposed框架) v2.2.3-7982",
-      "url": "https://www.ghxi.com/lsposed.html",
-      "published": "2026-12-21T08:44:33+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "LSPosed",
-        "Xposed框架",
-        "Android开源"
-      ],
-      "titleKey": "lsposed xposed v2.2.3-7982",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8bf27065497afcc71e13bb1090b983448caf80d5e0b0a60fdaa92710023d2ff2",
-      "source": "rss-smzdm",
-      "title": "农夫好牛 安格斯谷饲原切西冷眼肉 1000g(200g×5片) 109元(需用券)",
-      "url": "https://www.smzdm.com/p/188189408",
-      "published": "2026-12-21T08:41:23+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T16:20:43+00:00",
-      "tags": [
-        "农夫好牛",
-        "安格斯西冷",
-        "原切牛排",
-        "用券好价"
-      ],
-      "titleKey": "农夫好牛安格斯谷饲原切西冷眼肉1000g 109元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25951,7 +25951,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-26T20:23:21+00:00",
+      "verifiedAt": "2026-12-26T20:45:24+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
