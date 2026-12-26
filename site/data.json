@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:46:12+00:00",
+  "updatedAt": "2026-12-26T20:23:23+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -1055,6 +1055,30 @@
         "浏览器AI剪辑工具",
         "9:16短视频剪辑"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "4e7c6db748734f644022d5f3185d0cdb4c634a9863cc455cafad73ef81666aa8",
+      "source": "rss-smzdm",
+      "title": "雪中飞 儿童羽绒服马甲 610+蓬 85%鸭绒 多色 49元(需用券)",
+      "url": "https://www.smzdm.com/p/188479018",
+      "published": "2026-12-26T12:40:36+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "雪中飞",
+        "儿童羽绒服",
+        "鸭绒马甲"
+      ],
+      "titleKey": "雪中飞儿童羽绒服马甲610蓬85鸭绒多色49元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2458,6 +2482,54 @@
         "AI福利"
       ],
       "titleKey": "gpt business一月后领取积分",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1ea0f82c52469649505c47177fd1f51af7e2de63e112e1e6d51b231156227369",
+      "source": "rss-smzdm",
+      "title": "英氏 2代坚果霜儿童面霜 50g×2+坚果霜20g+3g×2 100.42元",
+      "url": "https://www.smzdm.com/p/188462105",
+      "published": "2026-12-26T03:19:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "英氏",
+        "儿童面霜",
+        "坚果霜"
+      ],
+      "titleKey": "英氏2代坚果霜儿童面霜50g 2坚果霜20g 3g 2 100 42元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9184a9a83d3379c7e67f28a178c4d27c89441b10bb92512ec442604815aebf5f",
+      "source": "rss-smzdm",
+      "title": "安唯伊 至臻极寒婴儿保湿面霜套装 50ml+10ml×3 150元(需用券)",
+      "url": "https://www.smzdm.com/p/188461474",
+      "published": "2026-12-26T03:04:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "安唯伊",
+        "婴儿面霜",
+        "保湿套装"
+      ],
+      "titleKey": "安唯伊至臻极寒婴儿保湿面霜套装50ml 10ml 3 150元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5092,6 +5164,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "6dc6c74be74448c96517718c29f4055faa7276236f3b64ed7d198871253b9873",
+      "source": "rss-smzdm",
+      "title": "京东 洗衣服务衣鞋任洗6件上门取送 干洗服务水洗去渍熨烫杀菌 76.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188433167",
+      "published": "2026-12-25T13:37:27+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "京东",
+        "洗衣服务",
+        "干洗上门取送"
+      ],
+      "titleKey": "京东洗衣服务衣鞋任洗6件上门取送干洗服务水洗去渍熨烫杀菌76 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "682d76cb9a33ca58259fbcd7c6971f2bfd7b783c150597b54823a5f02232003f",
       "source": "linuxdo-welfare",
       "title": "网易云7天会员vip",
@@ -5286,6 +5382,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "2531fcb90cff1f5d7d081c8f5551281693829f94abf5d4ba4f5812087aaa38c9",
+      "source": "rss-smzdm",
+      "title": "罗蒙 加绒加厚灯芯绒直筒休闲裤 34.9元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188431054",
+      "published": "2026-12-25T12:36:24+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "罗蒙",
+        "加绒休闲裤",
+        "券后价"
+      ],
+      "titleKey": "罗蒙加绒加厚灯芯绒直筒休闲裤34 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "b75056eb009c27bf04e83c350caabaef89999a647477d5d732a3062e5306cda4",
       "source": "hn-offers",
       "title": "Show HN: Mobaide – Use coding agents on all your computers without SSH",
@@ -5329,6 +5449,30 @@
         "开发者"
       ],
       "titleKey": "随便搞个二级域名分发吧0z lol",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "97e30714c501226cbb828ef1ca0b32ec63d297cab3dcb7073e9a865e18c24822",
+      "source": "rss-smzdm",
+      "title": "广州酒家 蛋黄酥(红豆味)450g 19.5元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188429372",
+      "published": "2026-12-25T11:50:12+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "广州酒家",
+        "蛋黄酥",
+        "零食糕点"
+      ],
+      "titleKey": "广州酒家蛋黄酥450g 19 5元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -6520,6 +6664,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "d9736ec837a895aa10792db11446c0e5207f054388cbdf01173039d7d25d6bd4",
+      "source": "rss-smzdm",
+      "title": "马骑顿 男童连帽羽绒服 中长款 藏青 130 充绒量78g 160.02元(需用券)",
+      "url": "https://www.smzdm.com/p/188414411",
+      "published": "2026-12-25T05:56:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "马骑顿羽绒服",
+        "男童羽绒服",
+        "中长款羽绒服"
+      ],
+      "titleKey": "马骑顿男童连帽羽绒服中长款藏青130充绒量78g 160 02元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "232d4cb939433ce6080f89a42c6adf818f9edb49c85d620d347293e120bb63df",
       "source": "rss-smzdm",
       "title": "一颗大 臻选玲珑系列 红色番茄新鲜串串 2斤 礼盒装 28.18元淘金币到手22.06元",
@@ -7395,6 +7563,30 @@
         "女士长裤"
       ],
       "titleKey": "班尼路加绒加厚灯芯绒女士直筒阔腿裤45 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1d46aa0ce1bd09f55d343cc5da5994470abc023e87cffaaf04dac4a73ae4f285",
+      "source": "rss-smzdm",
+      "title": "来伊份 零食贩卖机 卤味零食礼盒 2630g 79元(需用券)",
+      "url": "https://www.smzdm.com/p/188396490",
+      "published": "2026-12-25T01:16:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T20:23:23+00:00",
+      "tags": [
+        "来伊份零食礼盒",
+        "卤味零食",
+        "2630g礼盒"
+      ],
+      "titleKey": "来伊份零食贩卖机卤味零食礼盒2630g 79元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21591,200 +21783,6 @@
       "titleKey": "农夫好牛安格斯谷饲原切西冷眼肉1000g 109元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "eb6ffa10892bb9d64090f61d3ef491877aa4dd89d434583f0b47fac837c708af",
-      "source": "rss-ghxi",
-      "title": "Sigil(EPUB电子书编辑器) v2.8.7 官方中文版",
-      "url": "https://www.ghxi.com/sigil.html",
-      "published": "2026-12-21T08:31:04+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "Sigil",
-        "EPUB编辑器",
-        "电子书工具"
-      ],
-      "titleKey": "sigil v2 8 7官方中文版",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "b78b7f0afeeb04929fac70243e1e855403526dfaad6a86794bfcdb5cc53167f6",
-      "source": "linuxdo-welfare",
-      "title": "广电岁末回馈,50G流量免费领取",
-      "url": "https://linux.do/t/topic/3401220",
-      "published": "2026-12-21T08:27:00+00:00",
-      "expires": "2026-12-31T16:00:00+00:00",
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "中国广电",
-        "50G流量免费领",
-        "岁末回馈"
-      ],
-      "titleKey": "广电岁末回馈50g流量",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0a9b6ea5034cbc15b67c3e6be83c0c617003d99cce96ce83a1eb3ac816a90c3e",
-      "source": "rss-ghxi",
-      "title": "VNote(开源Markdown笔记) v4.20.0 官方中文版",
-      "url": "https://www.ghxi.com/vnote.html",
-      "published": "2026-12-21T08:21:13+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "VNote",
-        "开源笔记",
-        "Markdown"
-      ],
-      "titleKey": "vnote v4 20 0官方中文版",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "358a823645d879e51f585465bb01ce550c77950f373102cff700b52c0b9990d9",
-      "source": "rss-smzdm",
-      "title": "即食海参礼盒 500g 25-30只 89元(需用券)",
-      "url": "https://www.smzdm.com/p/188187602",
-      "published": "2026-12-21T08:09:11+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T16:20:43+00:00",
-      "tags": [
-        "即食海参礼盒",
-        "海参500g",
-        "用券好价"
-      ],
-      "titleKey": "即食海参礼盒500g 25 30只89元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8ae2e09d64e5743dcd680618ca32b0566aa7cbbeda7b84b23c34bf158fdf042c",
-      "source": "rss-sharewareonsale",
-      "title": "AI Automator (100% discount)",
-      "url": "https://sharewareonsale.com/s/free-ai-automator-100-discount",
-      "published": "2026-12-21T08:03:25+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T21:17:13+00:00",
-      "tags": [
-        "AI Automator",
-        "100%折扣",
-        "Windows工具"
-      ],
-      "titleKey": "automator",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c8be3f8c75047008f30ed97cf0cd3d3bdfd98bc62141037cc6a25f3205a2c960",
-      "source": "rss-nodeloc",
-      "title": "Muse的新竞品,免费用 Claude Opus 5.5 🎁(含AFF)邀请链接已更新",
-      "url": "https://www.nodeloc.com/t/123433",
-      "published": "2026-12-21T07:23:39+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T03:47:03+00:00",
-      "tags": [
-        "Hey Momo",
-        "Claude Opus",
-        "免费Token",
-        "邀请活动"
-      ],
-      "titleKey": "muse新竞品用claude opus 5 5邀请链接已更新",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "71a62e5486749810eaf4e45e95a8fd6bab9ab557293c451277556b62a2393575",
-      "source": "rss-smzdm",
-      "title": "小米 Pad 7S Pro 12.5英寸 平板电脑(玄戒O1、12GB、256GB、WiFi版、黑色) 3399元",
-      "url": "https://www.smzdm.com/p/188182236",
-      "published": "2026-12-21T06:29:22+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T06:30:30+00:00",
-      "tags": [
-        "小米平板7S Pro",
-        "京东满减券",
-        "政府补贴"
-      ],
-      "titleKey": "小米pad 7s pro 12 5英寸平板电脑3399元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "4a2beb280d1f5851dace53f86d930e1b2d253233c7906baa314cb86f96312dd4",
-      "source": "rss-smzdm",
-      "title": "绿联 40Gbps硬盘盒 兼容雷电5/4/USB4 M.2 NVMe移动硬盘盒 适用苹果Macmini M6/M4笔记本接SSD固态D703 521.55元",
-      "url": "https://www.smzdm.com/p/188182158",
-      "published": "2026-12-21T06:28:22+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T06:30:30+00:00",
-      "tags": [
-        "绿联",
-        "硬盘盒",
-        "国补",
-        "USB4"
-      ],
-      "titleKey": "绿联40gbps硬盘盒兼容雷电5 4 usb4 m 2 nvme移动硬盘盒适用苹果macmini m6 m4笔记本接ss",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25953,7 +25951,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-26T17:48:00+00:00",
+      "verifiedAt": "2026-12-26T20:23:21+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
