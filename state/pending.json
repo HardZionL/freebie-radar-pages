@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "【已无】抽几个佬友送月抛Apple Music家庭组(美区)",
+    "url": "https://linux.do/t/topic/3434684",
+    "summary": "提醒:不要刷爆我的卡...第一次发福利,保持友善唔... 如题,自己薅的Apple Music家庭组名额有剩余,来送几个 评论Apeple ID关联的邮箱就可以了,我会发送邀请 订阅最多六人,我一人用了2,抽4各 确保自己是美区账户,家庭组 不能跨区 的 规则:轮换制,如果邀请长时间未被接受并且有新回帖,则按顺序撤销邀请 19 个帖子 - 12 位参与者 阅读完整话题",
+    "published_at": "2026-12-26T11:40:53+00:00",
+    "expires_at": null,
+    "category": "carpool",
+    "kind": "deal",
+    "obtain": "lottery",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-12-26T15:46:47+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "source_unreachable",
+    "title_key": "抽几个佬友送月抛apple music家庭组"
+  },
+  {
+    "source_id": "rss-smzdm-coupon",
+    "title": "京东 领0.3元超市卡 京东超市 概率弹窗领0.3元超市卡 12-23 10.4k人已领 免费领取",
+    "url": "https://www.smzdm.com/p/188299966",
+    "summary": "来自公开优惠券/餐饮外卖频道,券额、领取限制及有效期必须以原网页核对",
+    "published_at": null,
+    "expires_at": null,
+    "category": "goods",
+    "kind": "deal",
+    "obtain": "free",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2026-12-26T15:46:47+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "issuer_mismatch"
+  }
+]
