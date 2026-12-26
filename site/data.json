@@ -1,7 +1,78 @@
 {
-  "updatedAt": "2026-12-26T17:50:51+00:00",
+  "updatedAt": "2026-12-26T19:46:12+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "05f5bad13989cf45d94f1b65532c68a801863dd1e817b880a8e9c6993a081114",
+      "source": "rss-meta-appinn",
+      "title": "Epic 限时免费 5款游戏",
+      "url": "https://meta.appinn.net/t/topic/100117",
+      "published": "2026-12-26T18:38:10+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 5,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "Epic限时免费",
+        "免费领游戏",
+        "Steam模拟火车"
+      ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "63a24d23fbddab1f472f8d5f2fbc966451d5c509e15dcfb02c74ed3eb9efd179",
+      "source": "rss-smzdm",
+      "title": "优衣库 EZY弹力水洗 男士牛仔裤 482854 铅灰色 87元(需用券)",
+      "url": "https://www.smzdm.com/p/188490509",
+      "published": "2026-12-26T18:26:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "京东优惠券",
+        "优衣库牛仔裤",
+        "满99减12"
+      ],
+      "titleKey": "优衣库ezy弹力水洗男士牛仔裤482854铅灰色87元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "6d3bb0cc51a8f42838ca540cb43f79998fa4070ba5367e08462c31fa89a69d6f",
+      "source": "rss-smzdm",
+      "title": "baby pods 多功能大颗粒儿童积木桌 益智玩具桌 331.55元(淘金币可抵12.03元起)",
+      "url": "https://www.smzdm.com/p/188489593",
+      "published": "2026-12-26T17:54:06+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "天猫超市",
+        "88VIP优惠券",
+        "淘金币抵扣"
+      ],
+      "titleKey": "baby pods多功能大颗粒儿童积木桌益智玩具桌331 55元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "a02fe6bd98bc175f3f4eb3697f551c3e04ee5f3f41e5a1484dbf4579573a7ced",
       "source": "rss-meta-appinn",
@@ -822,6 +893,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "d6a2c991eb2cb4a3f12171872b3b8b0f1db965ed5fc922fcb047742ced56ceef",
+      "source": "rss-smzdm",
+      "title": "家用磁吸卡通蜗牛隔热垫套装 29.9元包邮",
+      "url": "https://www.smzdm.com/p/188480491",
+      "published": "2026-12-26T13:32:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "隔热垫",
+        "蜗牛卡通",
+        "29.9包邮"
+      ],
+      "titleKey": "家用磁吸卡通蜗牛隔热垫套装29 9元包邮",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "b1aedfd2e1e244eac53a75a8acd92624c1421344915860509d1ccf15632614dc",
       "source": "rss-smzdm",
       "title": "尔选 古风沉香渔翁垂钓船摆件 9.9元包邮",
@@ -890,6 +985,30 @@
         "收纳摆件"
       ],
       "titleKey": "尔选可爱羽绒服模型立体收纳摆件9 9元包邮",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9a24cf5e18c0a4a7002452ac4af2ea7b07b1190f24bb92893b98798e7e5fb42d",
+      "source": "rss-smzdm",
+      "title": "尔选 黄铜非洲三宝桌面摆件 3件一套 49.9元包邮",
+      "url": "https://www.smzdm.com/p/188479873",
+      "published": "2026-12-26T13:01:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "尔选摆件",
+        "黄铜摆件",
+        "49.9包邮"
+      ],
+      "titleKey": "尔选黄铜非洲三宝桌面摆件3件一套49 9元包邮",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2021,6 +2140,30 @@
         "免费游戏"
       ],
       "titleKey": "死亡循环",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ac010ff2750b18d6350997a320c014db05123f8f30267dab08369ec3c363ba30",
+      "source": "rss-smzdm",
+      "title": "西凤酒 红西凤1978 凤香型白酒 52度 500mL 2盒 双瓶礼盒袋装 685元(需用券)",
+      "url": "https://www.smzdm.com/p/188468589",
+      "published": "2026-12-26T06:23:25+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T19:46:12+00:00",
+      "tags": [
+        "西凤酒",
+        "红西凤1978",
+        "白酒礼盒"
+      ],
+      "titleKey": "西凤酒红西凤1978凤香型白酒52度500ml 2盒双瓶礼盒袋装685元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21640,149 +21783,6 @@
         "USB4"
       ],
       "titleKey": "绿联40gbps硬盘盒兼容雷电5 4 usb4 m 2 nvme移动硬盘盒适用苹果macmini m6 m4笔记本接ss",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "9b62787834781450a5a84be9b7a320603aaacda61684b9775a5da69eb4387efb",
-      "source": "rss-smzdm",
-      "title": "凯迪仕 Q20F Pro V2 3D人脸识别可视猫眼智能锁 1018.76元",
-      "url": "https://www.smzdm.com/p/188182137",
-      "published": "2026-12-21T06:27:30+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T06:30:30+00:00",
-      "tags": [
-        "凯迪仕",
-        "智能锁",
-        "京东",
-        "国补"
-      ],
-      "titleKey": "凯迪仕q20f pro v2 3d人脸识别可视猫眼智能锁1018 76元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "bd78cd095d83791ad1aa342b63e032c5ac852ea761eaf78d0ed9e56d7de7c230",
-      "source": "rss-smzdm",
-      "title": "Tom ice moon复合碳纤维尤克里里23寸初学者入门男女儿童 500.76元",
-      "url": "https://www.smzdm.com/p/188181527",
-      "published": "2026-12-21T06:17:31+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "Tom ice moon尤克里里",
-        "京东促销"
-      ],
-      "titleKey": "tom ice moon复合碳纤维尤克里里23寸初学者入门男女儿童500 76元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2f0ad9a02909e5bc8ce0869ae3d9670988994b5cbf71e48b51a0c95bfdff7220",
-      "source": "rss-smzdm",
-      "title": "恩雅音乐 enyaNOVA U洛天依尤克里里儿童小吉他成人初学者入门乐器礼盒 527.12元",
-      "url": "https://www.smzdm.com/p/188181406",
-      "published": "2026-12-21T06:17:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "恩雅音乐",
-        "京东",
-        "尤克里里"
-      ],
-      "titleKey": "恩雅音乐enyanova u洛天依尤克里里儿童小吉他成人初学者入门乐器礼盒527 12元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7b1453a84bdcdf189bd31ac15e76e9243826875a9425b3c979ebc34f997a191c",
-      "source": "rss-smzdm",
-      "title": "儿童尤克里里玩具吉他 可弹奏初学者仿真乐器 淘气虎 10.3元",
-      "url": "https://www.smzdm.com/p/188181495",
-      "published": "2026-12-21T06:17:13+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "儿童尤克里里玩具",
-        "京东促销"
-      ],
-      "titleKey": "儿童尤克里里玩具吉他可弹奏初学者仿真乐器淘气虎10 3元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "471ee270b426916b1815251ba03fffba9b3161a2ee03a031bace50731606c0da",
-      "source": "rss-smzdm",
-      "title": "阿萨斯 尤克里里6-7-10-12-14岁儿童小男女孩学生初学者23寸单板生日礼物 232元",
-      "url": "https://www.smzdm.com/p/188181259",
-      "published": "2026-12-21T06:16:47+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "京东",
-        "尤克里里",
-        "儿童乐器促销"
-      ],
-      "titleKey": "阿萨斯尤克里里6 7 10 12 14岁儿童小男女孩学生初学者23寸单板生日礼物232元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "2329ff29a14641b551e92b1faf3c86d3d4e0500380ef9c7e95507016efbcd8c4",
-      "source": "rss-smzdm",
-      "title": "Tom 尤克里里初学者男女儿童成人入门小吉他23英寸桃花芯木学不会包退 289.52元",
-      "url": "https://www.smzdm.com/p/188181138",
-      "published": "2026-12-21T06:16:18+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T09:38:58+00:00",
-      "tags": [
-        "Tom尤克里里",
-        "京东促销",
-        "乐器入门"
-      ],
-      "titleKey": "tom尤克里里初学者男女儿童成人入门小吉他23英寸桃花芯木学不会包退289 52元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
