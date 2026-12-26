@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:09:08+00:00",
+  "updatedAt": "2026-12-26T23:59:14+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -47,6 +47,81 @@
         "API免费额度"
       ],
       "titleKey": "额度变化cohere trial key audio transcriptions官方限速为20 req min每月1",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "381cab59d0b691ea22c82f5dffe118c014ee3654f800a7be2364d379ee705635",
+      "source": "rss-smzdm",
+      "title": "万新 1.60非球面树脂镜片+31309枪色超轻钛架(多款可选) 79元评论+下单送擦拭纸一盒",
+      "url": "https://www.smzdm.com/p/188412734",
+      "published": "2026-12-26T23:55:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T23:59:14+00:00",
+      "tags": [
+        "万新镜片",
+        "钛架眼镜",
+        "79元",
+        "什么值得买"
+      ],
+      "titleKey": "万新1 60非球面树脂镜片31309枪色超轻钛架79元评论下单送擦拭纸一盒",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "aa15d7ca73128cbcecac1082649dcd3b611421bc817d561eb90296cf9c60f30a",
+      "source": "rss-smzdm",
+      "title": "每日必抢:凯米 U6系列 1.67超薄防蓝光镜片(0-800度)+3517冰雾色超轻钛架(多款可选)(可升级施洛华镜架) TK1 149元评论+下单送擦拭纸一盒",
+      "url": "https://www.smzdm.com/p/188412724",
+      "published": "2026-12-26T23:55:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T23:59:14+00:00",
+      "tags": [
+        "凯米U6镜片",
+        "防蓝光眼镜",
+        "149元",
+        "钛架"
+      ],
+      "titleKey": "每日必抢凯米u6系列1 67超薄防蓝光镜片3517冰雾色超轻钛架tk1 149元评论下单送擦拭纸一盒",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "e53e17909ade0f0f14ce82604c528153880b3dc9c1a68cda84f3fb0d7a276d38",
+      "source": "rss-smzdm",
+      "title": "每日必抢:蔡司视特耐 1.67超薄非球面树脂镜片×2片+9051黑色超轻钛架(多款可选)(可升级施洛华镜架) 299元评论+下单送擦拭纸一盒",
+      "url": "https://www.smzdm.com/p/188412711",
+      "published": "2026-12-26T23:55:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T23:59:14+00:00",
+      "tags": [
+        "蔡司视特耐镜片",
+        "钛架眼镜",
+        "299元",
+        "每日必抢"
+      ],
+      "titleKey": "每日必抢蔡司视特耐1 67超薄非球面树脂镜片2片9051黑色超轻钛架299元评论下单送擦拭纸一盒",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21709,78 +21784,6 @@
       "titleKey": "巴塔哥尼亚r2 techface hoody男士抓绒外套83730 1390 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "1b4cc30edafcc30768d6168d44b9e37a602c2b2f6858f39d2cf4e266a775b219",
-      "source": "rss-smzdm",
-      "title": "中国风合金太极罗盘指尖陀螺 15.9元包邮",
-      "url": "https://www.smzdm.com/p/188199675",
-      "published": "2026-12-21T11:51:15+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "太极罗盘指尖陀螺",
-        "合金中国风",
-        "15.9元包邮"
-      ],
-      "titleKey": "中国风合金太极罗盘指尖陀螺15 9元包邮",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "69b2954dd3bb203ee77ab56a8a173b1240f27289f0dbf2e42e9e741191c55f33",
-      "source": "linuxdo-welfare",
-      "title": "Mengma公益image生图站",
-      "url": "https://linux.do/t/topic/3402345",
-      "published": "2026-12-21T11:43:44+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "Mengma",
-        "AI生图",
-        "公益生图站"
-      ],
-      "titleKey": "mengma公益image生图站",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "53d4e5deec8eed731cca55cc5227eeffb50fbccdd062fb77b4b3718363827d4f",
-      "source": "linuxdo-welfare",
-      "title": "晚间福利 0.01倍率的6.2 sol 6.1 sol 还有astra,速蹬",
-      "url": "https://linux.do/t/topic/3402325",
-      "published": "2026-12-21T11:39:56+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T14:52:08+00:00",
-      "tags": [
-        "linuxdo资源市场",
-        "渠道广场API密钥",
-        "低倍率模型额度"
-      ],
-      "titleKey": "晚间福利0 01倍率6 2 sol 6 1 sol还有astra速蹬",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25949,7 +25952,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-26T20:45:24+00:00",
+      "verifiedAt": "2026-12-26T23:59:11+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
