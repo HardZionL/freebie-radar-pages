@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:46:47+00:00",
+  "updatedAt": "2026-12-26T15:52:22+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -24,6 +24,30 @@
         "开源CI"
       ],
       "titleKey": "云端macos虚拟机需要github帐户留档",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7f709d484cfe76238a6a22a959894b465c1b540d66f35dd5e0dfbc15e5584c2d",
+      "source": "rss-smzdm",
+      "title": "JDBMO 云南花香蓝莓特大果 100g×6盒 单果18-20mm 26.99元(需买2件,需用券)",
+      "url": "https://www.smzdm.com/p/188483020",
+      "published": "2026-12-26T14:48:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T15:52:22+00:00",
+      "tags": [
+        "JDBMO蓝莓",
+        "云南花香蓝莓",
+        "用券满减"
+      ],
+      "titleKey": "jdbmo云南花香蓝莓特大果100g 6盒单果18 20mm 26 99元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -995,6 +1019,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "ed7cd91ff157139407c129ca18dbe535d41f6bf8023ee1b428bfdb9d7f6f8762",
+      "source": "rss-smzdm",
+      "title": "伯希和 极光pro 男女款鹅绒羽绒服 106408101 925.3元(需用券)",
+      "url": "https://www.smzdm.com/p/188469640",
+      "published": "2026-12-26T06:46:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T15:52:22+00:00",
+      "tags": [
+        "伯希和",
+        "京东优惠券",
+        "羽绒服"
+      ],
+      "titleKey": "伯希和极光pro男女款鹅绒羽绒服106408101 925 3元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "6ddf8519aee5c239373324c09e04e91b01b4273d822057a92d8e8548081e8a77",
       "source": "rss-smzdm",
       "title": "黑冰 男款活帽羽绒服 F8902KH 399元(需用券)",
@@ -1333,6 +1381,30 @@
         "三合一抓绒冲锋衣"
       ],
       "titleKey": "探路者男女款三合一抓绒机能冲锋衣394元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "518fb64cc9943f8fe699488f82614594a6a11c525895fafd319b3eddecb5d27f",
+      "source": "rss-smzdm",
+      "title": "伯希和 冰河P系列 男女款连帽鹅绒羽绒服 1900元(需用券)",
+      "url": "https://www.smzdm.com/p/188460693",
+      "published": "2026-12-26T02:55:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-26T15:52:22+00:00",
+      "tags": [
+        "伯希和",
+        "京东优惠券",
+        "羽绒服"
+      ],
+      "titleKey": "伯希和冰河p系列男女款连帽鹅绒羽绒服1900元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21726,81 +21798,6 @@
       "titleKey": "支付宝有碰一下支付红包",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a34cdc46d23e738bb37526669bd0a4f1240fd91701d994827439fafa21ae5c1f",
-      "source": "linuxdo-welfare",
-      "title": "建行1元喝瑞幸 数币9-8 名额有限",
-      "url": "https://linux.do/t/topic/3398021",
-      "published": "2026-12-21T00:50:49+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T02:36:27+00:00",
-      "tags": [
-        "建行数字人民币",
-        "瑞幸1元购",
-        "数币支付优惠"
-      ],
-      "titleKey": "建行1元喝瑞幸数币9 8名额有限",
-      "foodDeal": "low_price",
-      "foodEvidence": "从 周一继续建行1元喝瑞幸 数币9-8,早点下单名额有限 继续讨论: 每周一早起打工人限定,这周活动继续。大概早上十点之前就会结束。 数币试点区域都可以点!加盟店也有办法点!方法见下面链接! 另外注意,在付款前是看不到优惠的,为了防止名额抢完被反撸,方法也在下面这篇: 周一继续建行1元喝瑞幸 数币9-8,早点下单名额有限 福利羊毛 刚撸完,总结一下经验 不是直营店也没关系,先随便切到一个直营店,选择好之后去支付页点立即支付,会提示你是否确定是这个店,这时点切换,切换到你实际要下单的店,再选择数币支付 建行数币要开启随用随充,并且数币和卡里的钱不要放多,总金额不要超过优惠后的价格,防止反撸!!因",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "33090b80ec495b9ca9708330faf1c21a56f0e7f2b68aa54c327788edad31e006",
-      "source": "linuxdo-welfare",
-      "title": "支付宝ai福利社可以领体验卡",
-      "url": "https://linux.do/t/topic/3398001",
-      "published": "2026-12-21T00:42:17+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-21T05:09:09+00:00",
-      "tags": [
-        "支付宝",
-        "AI福利社",
-        "体验卡",
-        "模型额度"
-      ],
-      "titleKey": "支付宝ai福利社可以领体验卡",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "b90177abe54649da25c492552662d82afb6bd3939ddbc48df02ddb4b5e6f4c65",
-      "source": "rss-smzdm",
-      "title": "亿迪 幼猫成猫六种冻干鱼肉味全价猫粮 20斤 121.6元",
-      "url": "https://www.smzdm.com/p/188158954",
-      "published": "2026-12-21T00:39:07+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "亿迪猫粮",
-        "冻干鱼肉猫粮",
-        "全价猫粮20斤"
-      ],
-      "titleKey": "亿迪幼猫成猫六种冻干鱼肉味全价猫粮20斤121 6元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -25964,7 +25961,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-26T09:41:02+00:00",
+      "verifiedAt": "2026-12-26T15:52:21+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
