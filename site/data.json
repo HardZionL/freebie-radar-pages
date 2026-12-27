@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:13:31+00:00",
+  "updatedAt": "2026-12-27T23:39:47+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -51,6 +51,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "8cced7e86d2db693b9d9438d50a8dd91ce37239b4accdb086181565e661112d7",
+      "source": "rss-smzdm",
+      "title": "Pinkson Air Magsafe磁吸 手机指环支架 硅胶款 蓝色 送引磁环 8.83元",
+      "url": "https://www.smzdm.com/p/188535746",
+      "published": "2026-12-27T22:50:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "京东",
+        "满6减5元券",
+        "手机指环支架",
+        "Pinkson"
+      ],
+      "titleKey": "pinkson air magsafe磁吸手机指环支架硅胶款蓝色送引磁环8 83元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "2b53a7e88b9a34b05e6edaf165ca0158a4b0d0b140bad0a5db77a66f87aa3a68",
       "source": "rss-smzdm",
       "title": "致态 Ti600 固态硬盘 539元",
@@ -95,6 +120,31 @@
         "1.5米"
       ],
       "titleKey": "乐蜗家纺法兰绒加厚牛奶绒被套1 5米143 65元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "fb3a2e382289e2931d6922c55d469c7636fa3116b638415aa3e43b63f2c12a08",
+      "source": "rss-smzdm",
+      "title": "蕉内 红色计划 男士平角内裤 311S 3件 47.03元(需用券)",
+      "url": "https://www.smzdm.com/p/188535374",
+      "published": "2026-12-27T21:33:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "蕉内",
+        "京东",
+        "男士内裤",
+        "满减券"
+      ],
+      "titleKey": "蕉内红色计划男士平角内裤311s 3件47 03元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1060,6 +1110,31 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "efdcd08707e9159eca5be349e0eeabd9a2a71d776064401475fc1511e6430cbf",
+      "source": "rss-smzdm",
+      "title": "京觅 云南蓝莓 12盒 中果15mm+ 净重100g/盒 54.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188529235",
+      "published": "2026-12-27T13:52:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "京东",
+        "京觅",
+        "云南蓝莓",
+        "满减券"
+      ],
+      "titleKey": "京觅云南蓝莓12盒中果15mm净重100g盒54 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c5eaa2a979dadc2e1fcf8cb5aba5ee2ac892b8f73d9ec1f77b84999f12f1116e",
       "source": "rss-keylol",
       "title": "极限国度,今日上线即领300极限币",
@@ -1396,6 +1471,54 @@
         "什么值得买"
       ],
       "titleKey": "护舒宝液体卫生巾超薄透气日用量多270mm 32 52 4元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7ae8ba8149fe145ad7cbdaab7ecfcc86e62cd4a88bb4c801d8c09130946e9ff7",
+      "source": "rss-smzdm",
+      "title": "统一 老坛酸菜牛肉面大面饼五合一方便面 150g×5袋 12.12元",
+      "url": "https://www.smzdm.com/p/188526909",
+      "published": "2026-12-27T12:35:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "统一老坛酸菜牛肉面",
+        "方便面",
+        "袋装面特价"
+      ],
+      "titleKey": "统一老坛酸菜牛肉面大面饼五合一方便面150g 5袋12 12元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7956632874d043e0e12f267a39257107ad0c25c613c1477b2b26b82e5233f439",
+      "source": "rss-smzdm",
+      "title": "88VIP:SK-II 大红瓶精华面霜 试用装 15g 77.8元(需用券)",
+      "url": "https://www.smzdm.com/p/188526775",
+      "published": "2026-12-27T12:30:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "SK-II大红瓶面霜",
+        "88VIP试用装",
+        "天猫美妆券"
+      ],
+      "titleKey": "88vip sk ii大红瓶精华面霜试用装15g 77 8元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2704,6 +2827,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "054dfcddcd79fa27d9e5a680861c7959f33f72f9403f827452aabba776bfd9fb",
+      "source": "rss-smzdm",
+      "title": "百威 冰啤酒 500×18罐 46.5元(需用券)",
+      "url": "https://www.smzdm.com/p/188509068",
+      "published": "2026-12-27T04:44:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "百威冰啤酒",
+        "罐装啤酒",
+        "券后价"
+      ],
+      "titleKey": "百威冰啤酒500 18罐46 5元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "90d41d0667bf4220983b9c9130ef8c3d07e878494404031a5247b2193e23d94a",
       "source": "rss-meta-appinn",
       "title": "【效率工具】证件照本地批量改尺寸、写 300DPI 与压缩 60KB 工具(纯浏览器离线处理)",
@@ -2724,6 +2871,30 @@
         "浏览器本地处理"
       ],
       "titleKey": "证件照本地批量改尺寸写300dpi与压缩60kb工具",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b137493b5ddf757563ddcf1f01570daac8205e70fe88b416afa0bbcfbcf6954a",
+      "source": "rss-smzdm",
+      "title": "每日 怡仁巴旦木奶原味低糖植物蛋白饮料 190ml×24盒 19.3元",
+      "url": "https://www.smzdm.com/p/188507685",
+      "published": "2026-12-27T03:53:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T23:39:47+00:00",
+      "tags": [
+        "怡仁巴旦木奶",
+        "植物蛋白饮料",
+        "整箱特价"
+      ],
+      "titleKey": "每日怡仁巴旦木奶原味低糖植物蛋白饮料190ml 24盒19 3元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21597,176 +21768,6 @@
       "titleKey": "海尔初色2 0系列xqb100 bz20gd0直驱变频波轮洗衣机10kg 878 62元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e6dfb8ed26bf21e7fe9cb269c229e8f569334d891209cd2fdb8877027e6b0228",
-      "source": "rss-smzdm",
-      "title": "国家补贴:九阳 小钛阳系列 HZ-PR1Z03 免排气电压力锅 5L双胆 120kPa超高压 纯钛0涂层 377.67元(需用券)",
-      "url": "https://www.smzdm.com/p/188259075",
-      "published": "2026-12-22T10:10:38+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "九阳电压力锅",
-        "国家补贴",
-        "什么值得买"
-      ],
-      "titleKey": "国家补贴九阳小钛阳系列hz pr1z03免排气电压力锅5l双胆120kpa超高压纯钛0涂层377 67元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "acc268576d685ebd5f5904ac4851d9c3fba3bc93ff27ca71c57d0bec3187fddb",
-      "source": "rss-smzdm",
-      "title": "追觅 S50Pro 扫地机器人 水箱版 高温灭菌 8.9cm超薄机身 1828.15元",
-      "url": "https://www.smzdm.com/p/188258856",
-      "published": "2026-12-22T10:10:05+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "追觅",
-        "扫地机器人",
-        "S50Pro"
-      ],
-      "titleKey": "追觅s50pro扫地机器人水箱版高温灭菌8 9cm超薄机身1828 15元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "87c0771398e617940dd470229c206ac4b941dd7101735e575881f2af6572548b",
-      "source": "rss-smzdm",
-      "title": "昆仑山 雪山天然矿泉水 500ml×18瓶 32.68元(需用券)",
-      "url": "https://www.smzdm.com/p/188258751",
-      "published": "2026-12-22T10:09:57+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "昆仑山",
-        "矿泉水",
-        "需用券"
-      ],
-      "titleKey": "昆仑山雪山天然矿泉水500ml 18瓶32 68元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "1aa161dce464378832a38dcaed91f4f9363efa3a1b6e24846be57e4538da4875",
-      "source": "rss-smzdm",
-      "title": "雪中飞 男女同款 90绒轻薄连帽保暖羽绒服 121.5元(需用券)",
-      "url": "https://www.smzdm.com/p/188258682",
-      "published": "2026-12-22T10:09:10+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "京东",
-        "雪中飞",
-        "羽绒服",
-        "优惠券"
-      ],
-      "titleKey": "雪中飞男女同款90绒轻薄连帽保暖羽绒服121 5元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "4c98f3a520cbefe59ff557b0ab7929f17ccaefb05fe332e8f872db29539f15e3",
-      "source": "rss-ghxi",
-      "title": "Zen Browser v1.27.1b",
-      "url": "https://www.ghxi.com/zenbrowser.html",
-      "published": "2026-12-22T09:47:38+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "Zen Browser",
-        "Gecko浏览器",
-        "开源浏览器"
-      ],
-      "titleKey": "zen browser v1.27.1b",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "0b608581b0a4534fc0f62a9098c48ecc7663a698d2c980991d9df314b536cbd1",
-      "source": "linuxdo-welfare",
-      "title": "微信工商1元红包【厦门】",
-      "url": "https://linux.do/t/topic/3408434",
-      "published": "2026-12-22T09:38:56+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "redpacket",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "微信红包",
-        "工商银行",
-        "厦门",
-        "1元红包"
-      ],
-      "titleKey": "微信工商1元红包",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "eeb3e7aa1beeee5783ba671c52983b4981d73b5467aeed8899fea204ade6da83",
-      "source": "rss-smzdm-coupon",
-      "title": "领434元红包券 京东 立即领取",
-      "url": "https://www.smzdm.com/p/188225578",
-      "published": null,
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "redpacket",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T09:29:54+00:00",
-      "tags": [
-        "京东",
-        "红包券",
-        "优惠券",
-        "领券"
-      ],
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -26231,7 +26232,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-27T23:13:29+00:00",
+      "verifiedAt": "2026-12-27T23:39:44+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
