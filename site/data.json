@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-27T19:35:17+00:00",
+  "updatedAt": "2026-12-27T21:08:31+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "dd1ff81641cc8b7d5a5c6e5a3963b5064af61b6a0283af29b9b03175dc4b5d06",
+      "source": "linuxdo-welfare",
+      "title": "反重力白嫖 10 个托管,带 xxx.cloud.run 子域名",
+      "url": "https://linux.do/t/topic/3440439",
+      "published": "2026-12-27T20:19:49+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-27T21:08:31+00:00",
+      "tags": [
+        "反重力托管",
+        "cloud.run子域名",
+        "免费应用"
+      ],
+      "titleKey": "反重力10个托管带xxx cloud run子域名",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "11ea4780795fe926718146eacf34bf208633229e473266cecf93135abf90e90b",
       "source": "hn-offers",
@@ -21747,31 +21771,6 @@
       "officialEvidence": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%BC%B8-%E4%B8%93%E6%B3%A8%E5%85%BB%E9%B1%BC/id6843314570",
       "evidenceStatus": "issuer_page",
       "verifiedAt": "2026-12-22T09:29:54+00:00"
-    },
-    {
-      "id": "b310b142da40c9600731e0f3188f5b91b54972a4dc82fb93788863233d1ea364",
-      "source": "rss-smzdm",
-      "title": "20点开始:雷鸟 鹤6 27款 85R69B 液晶电视 85英寸 4663.07元(需用券)",
-      "url": "https://www.smzdm.com/p/188251584",
-      "published": "2026-12-22T08:33:01+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T09:29:54+00:00",
-      "tags": [
-        "雷鸟电视",
-        "85英寸电视",
-        "液晶电视",
-        "优惠券"
-      ],
-      "titleKey": "20点开始雷鸟鹤6 27款85r69b液晶电视85英寸4663 07元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
