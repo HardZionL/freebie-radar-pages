@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-27T23:39:47+00:00",
+  "updatedAt": "2026-12-28T01:23:41+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "767d00fef3652aee84d4b0fb769b935f5b92fb2efbad34f12b333afce65e46e5",
+      "source": "linuxdo-welfare",
+      "title": "冲鸭~邮储信用卡立减金来啦",
+      "url": "https://linux.do/t/topic/3440642",
+      "published": "2026-12-28T00:53:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-28T01:23:41+00:00",
+      "tags": [
+        "支付宝立减金",
+        "邮储信用卡红包",
+        "碰一碰支付"
+      ],
+      "titleKey": "冲鸭邮储信用卡立减金来啦",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "77d7941b5a054c39ed982526dbf1804513dde75f20b7878fe196ce63109bc43d",
       "source": "rss-llm-intel",
@@ -23,6 +47,30 @@
         "API Key"
       ],
       "titleKey": "额度变化jina ai 1000万token限官网人工创建key机器人脚本ai agent控制台创建及达到每日key上限",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f59d4cb8ef8414e93d0eb3373992b8afe80639af244193bfda7797dfe099f765",
+      "source": "rss-llm-intel",
+      "title": "额度变化 · Morph Labs:现行公开定价明确首充赠额,但已不能确认原每月免费 200 次的适用资格;不推断取消。",
+      "url": "https://github.com/rockbenben/free-llm-intel",
+      "published": "2026-12-28T00:00:00+00:00",
+      "expires": null,
+      "price": 72,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-28T01:23:41+00:00",
+      "tags": [
+        "Morph Labs",
+        "免费层200次",
+        "API额度"
+      ],
+      "titleKey": "额度变化morph labs现行公开定价明确首充赠额但已不能确认原每月200次适用资格不推断取消",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21718,54 +21766,6 @@
         "LINUX DO"
       ],
       "titleKey": "冬至快乐poloapi站点介绍长期采购claude gpt gemini一手资源附佬友测试额度",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8ff7ba3f6189ee1299c41a83b9b3a4c42f97700801c2c437503e3ec0b5f03c2e",
-      "source": "linuxdo-welfare",
-      "title": "免费Grok Premium会员一个月",
-      "url": "https://linux.do/t/topic/3408781",
-      "published": "2026-12-22T10:27:40+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "会员活动，资格和续费条件需核实",
-      "offerType": "product",
-      "obtain": "trial",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "Grok",
-        "Premium会员",
-        "首月免费"
-      ],
-      "titleKey": "grok premium会员1个月",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "71dcfab72e8b40234f898ef71ad6a89aa39350dc8b188c99eea5b88d3faef817",
-      "source": "rss-smzdm",
-      "title": "海尔 初色2.0系列 XQB100-BZ20GD0 直驱变频波轮洗衣机 10KG 878.62元(需用券)",
-      "url": "https://www.smzdm.com/p/188260979",
-      "published": "2026-12-22T10:15:23+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-22T11:18:03+00:00",
-      "tags": [
-        "海尔",
-        "洗衣机",
-        "优惠券"
-      ],
-      "titleKey": "海尔初色2 0系列xqb100 bz20gd0直驱变频波轮洗衣机10kg 878 62元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
