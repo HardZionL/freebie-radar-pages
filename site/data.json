@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:20:41+00:00",
+  "updatedAt": "2026-12-29T21:30:10+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -219,6 +219,29 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "3723faafe63ca532210b169dea210d89b8a3e3e1b8e668b940d60cd3c07e8dd0",
+      "source": "hn-offers",
+      "title": "Show HN: Notations – A free notebook Claude and ChatGPT can read and write",
+      "url": "https://news.ycombinator.com/item?id=51106128",
+      "published": "2026-12-29T16:38:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 3,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "Notations",
+        "开源笔记本",
+        "Claude ChatGPT"
+      ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "30034eb8755c4a42fb310a742374fb9ed222d1a32a5612d5f133d895632176f2",
       "source": "rss-smzdm",
       "title": "米良品 复古黄铜手里有钳招财摆件 39元(需用券)",
@@ -311,6 +334,30 @@
         "游戏免费领"
       ],
       "titleKey": "截止于2026 12 31 0点",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "072d5b5ade9a0823960d42c525e623172c02b25d1e474e2eb16ac3c8d520bd44",
+      "source": "rss-ithome",
+      "title": "Epic 喜加一:《岛屿生存者》游戏免费领取,限时 24 小时",
+      "url": "https://www.ithome.com/1/049/438.htm",
+      "published": "2026-12-29T16:05:36+00:00",
+      "expires": "2026-12-30T15:59:59+00:00",
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "Epic喜加一",
+        "岛屿生存者",
+        "限时免费游戏"
+      ],
+      "titleKey": "岛屿生存者",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2135,6 +2182,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "52f6fe1a3a4bb49c8ecd9bf1d8332a4474476320f99a52264bfecae48ade8140",
+      "source": "rss-smzdm",
+      "title": "北海湾 厄瓜多尔白虾 3斤(净重) 15-17cm 单只冻 56.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188611519",
+      "published": "2026-12-29T04:20:13+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "北海湾白虾",
+        "冻虾3斤",
+        "需用券特价"
+      ],
+      "titleKey": "北海湾厄瓜多尔白虾3斤15 17cm单只冻56 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c8150c5a48cfc669473c7dfcb44f982dd1e7febd8a881b9bfb383d7dfcd45098",
       "source": "hn-offers",
       "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
@@ -2593,6 +2664,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "80a470cd55561b4028ee01be01ae3d8f15486f6a38541b33875ec1db665cd136",
+      "source": "rss-smzdm",
+      "title": "布鲁可积木 积木人 大颗粒拼装积木交通工具 鲁鲁遥控导弹车 129元",
+      "url": "https://www.smzdm.com/p/188595103",
+      "published": "2026-12-29T00:28:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "布鲁可积木",
+        "鲁鲁遥控导弹车",
+        "积木人玩具"
+      ],
+      "titleKey": "布鲁可积木积木人大颗粒拼装积木交通工具鲁鲁遥控导弹车129元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "3ecf5d9155237e113ead981da3a1a7f9a548e6f95596bba722caa111a5e2f36f",
       "source": "rss-smzdm",
       "title": "大有 电动螺丝刀工具套装 5617 55.9元(需用券)",
@@ -2613,6 +2708,30 @@
         "优惠券"
       ],
       "titleKey": "大有电动螺丝刀工具套装5617 55 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "7cc748f9e40f89f4a6fc6eed5967725ef9f9400efe2942c61ae1092a7bf7bdf1",
+      "source": "rss-smzdm",
+      "title": "2027新版 课堂笔记 寒假衔接预备小学生 年级科目可选 6.6元",
+      "url": "https://www.smzdm.com/p/188592491",
+      "published": "2026-12-29T00:07:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "课堂笔记寒假衔接",
+        "小学生教辅",
+        "2027新版"
+      ],
+      "titleKey": "2027新版课堂笔记寒假衔接预备小学生年级科目可选6 6元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5128,6 +5247,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "3a093839c9c1b01c14692e4f90b4fda36b388c9e97d2aeef334366c824418d9b",
+      "source": "rss-smzdm",
+      "title": "2027寒假作业寒假衔接一本通 1-6年级 4.8元(需用券)",
+      "url": "https://www.smzdm.com/p/188565720",
+      "published": "2026-12-28T07:09:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "寒假作业一本通",
+        "1-6年级教辅",
+        "需用券特价"
+      ],
+      "titleKey": "2027寒假作业寒假衔接一本通1 6年级4 8元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "4aae3cce3c9ef7b1ca3a9d2733b319a755cc655f6f4916056b3d5c5d0e2b502d",
       "source": "rss-meta-appinn",
       "title": "【开发者自荐】MyVNC:纯 Go + MyGo 开源原生远程桌面客户端,单窗口支持 VNC / ARD / RDP / 120 Hz 控 Mac [Win/macOS]",
@@ -5414,6 +5557,30 @@
         "linuxdo福利"
       ],
       "titleKey": "大肥鱼1214和glm5 3超高速200t s寻找工作怎么搞",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "d9fbf742e98fb05ceb3f363fd6954f930ab57a2241583829f7bc4ef19e2a2033",
+      "source": "rss-smzdm",
+      "title": "babycare 1-3岁男女宝宝挖掘机滑行学步玩具车 五合一工程车套装 100.91元(需用券)",
+      "url": "https://www.smzdm.com/p/188558014",
+      "published": "2026-12-28T05:10:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "babycare",
+        "学步玩具车",
+        "工程车套装"
+      ],
+      "titleKey": "babycare 1 3岁男女宝宝挖掘机滑行学步玩具车五合一工程车套装100 91元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5950,6 +6117,30 @@
         "游戏限免"
       ],
       "titleKey": "纪念碑谷3",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b057a2e371ea1ae606fa51d3bcfbff5dca84e824344372817e0f50501f10e671",
+      "source": "rss-smzdm",
+      "title": "洁丽雅 五行毛巾2.0 100%纯棉抗菌面巾 润润水 14.95元",
+      "url": "https://www.smzdm.com/p/188536294",
+      "published": "2026-12-28T00:00:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-29T21:30:10+00:00",
+      "tags": [
+        "洁丽雅",
+        "纯棉毛巾",
+        "抗菌面巾"
+      ],
+      "titleKey": "洁丽雅五行毛巾2 0 100纯棉抗菌面巾润润水14 95元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21572,199 +21763,6 @@
       "titleKey": "2 7拿下27steam余额",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e7b1893e0fe43f8cb1b6132ce47c41fff8603176b32b31ac6941cf3a8e07eb85",
-      "source": "linuxdo-welfare",
-      "title": "发现一个Google Pro的低价羊毛",
-      "url": "https://linux.do/t/topic/3419139",
-      "published": "2026-12-24T02:17:30+00:00",
-      "expires": null,
-      "price": 35.93,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "会员活动，资格和续费条件需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:30:42+00:00",
-      "tags": [
-        "Google One AI Pr",
-        "Google Play优惠",
-        "AI会员订阅"
-      ],
-      "titleKey": "发现一个google pro低价羊毛",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "6429bafdc41533cbc640e9d42d113cd786719322de3ec6f2db8ad6f974e71228",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】NOVIP:约100个免费在线工具,免登录、无水印,文件在浏览器本地处理",
-      "url": "https://meta.appinn.net/t/topic/99790",
-      "published": "2026-12-24T02:16:31+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:30:42+00:00",
-      "tags": [
-        "NOVIP",
-        "在线工具",
-        "开源工具箱"
-      ],
-      "titleKey": "novip约100个在线工具免登录无水印文件在浏览器本地处理",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a1e0163d1f5a8aa938ed6b07470ab3346a0ed82a1f31587b117d3f4767649723",
-      "source": "rss-keylol",
-      "title": "[Steam 游戏] Suicide Guy: The Lost Dreams",
-      "url": "https://keylol.com/t1058965-1-1",
-      "published": "2026-12-24T02:16:22+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T07:16:16+00:00",
-      "tags": [
-        "Steam",
-        "Suicide Guy",
-        "免费游戏"
-      ],
-      "titleKey": "suicide guy: lost dreams",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "53fdd4cb69f3c2d65dcf4b839be67e9d997c3ac42ddf02294dbe2d0d47c31c7e",
-      "source": "linuxdo-welfare",
-      "title": "QQ音乐绿钻体验(五张3天)",
-      "url": "https://linux.do/t/topic/3419122",
-      "published": "2026-12-24T02:15:20+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "media",
-      "quality": 4,
-      "reason": "会员活动，资格和续费条件需核实",
-      "offerType": "product",
-      "obtain": "trial",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:30:42+00:00",
-      "tags": [
-        "QQ音乐",
-        "绿钻会员",
-        "3天体验卡"
-      ],
-      "titleKey": "qq音乐绿钻体验",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "5ed1fd5f819887182da1e3fdc1184a86bff47d3ffc679546df1d4fded4259b38",
-      "source": "rss-meta-appinn",
-      "title": "王牌空袭(Sky Ace)-- 免费无广告的纯前端竖屏街机飞机射击,支持手机单手与每日同局挑战",
-      "url": "https://meta.appinn.net/t/topic/99789",
-      "published": "2026-12-24T02:14:37+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "media",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:30:42+00:00",
-      "tags": [
-        "王牌空袭",
-        "Sky Ace",
-        "免费网页游戏"
-      ],
-      "titleKey": "王牌空袭无广告纯前端竖屏街机飞机射击支持手机单手与每日同局挑战",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "f31ee6e30b28d3868fb276b70a06af3a798946a06d6cf609d97105ae33b4ad6f",
-      "source": "rss-keylol",
-      "title": "《遗迹2》终极版大包 好价27.78元",
-      "url": "https://keylol.com/t1058963-1-1",
-      "published": "2026-12-24T02:01:04+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T07:16:16+00:00",
-      "tags": [
-        "遗迹2",
-        "Steam游戏",
-        "优惠码"
-      ],
-      "titleKey": "遗迹2",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "1125215e31f767f07957f00fca3dc5299d81bf50a0af45d1857e7f69290521c7",
-      "source": "rss-smzdm",
-      "title": "JEEP SPIRIT 男士运动冲锋裤 黑色 34.5元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/188342573",
-      "published": "2026-12-24T01:50:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T07:16:16+00:00",
-      "tags": [
-        "JEEP SPIRIT",
-        "男士冲锋裤",
-        "什么值得买"
-      ],
-      "titleKey": "jeep spirit男士运动冲锋裤黑色34 5元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "3c63f2b04aa13f7bd7b8a87514d012bb85029c59115a0817c0e97bcc3b7ef53a",
-      "source": "rss-keylol",
-      "title": "Tokens of Winterland Event 2026 (欧卡2&美卡各涂装1+驾驶舱组件5)",
-      "url": "https://keylol.com/t1058962-1-1",
-      "published": "2026-12-24T01:45:18+00:00",
-      "expires": "2027-12-15T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T07:16:16+00:00",
-      "tags": [
-        "Steam冬季活动",
-        "欧卡2涂装",
-        "美卡驾驶舱",
-        "免费游戏道具"
-      ],
-      "titleKey": "tokens of winterland event 2026",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -26232,7 +26230,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-29T20:17:52+00:00",
+      "verifiedAt": "2026-12-29T21:30:08+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
