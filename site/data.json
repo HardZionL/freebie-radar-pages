@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:51:56+00:00",
+  "updatedAt": "2026-12-30T21:42:40+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -655,6 +655,30 @@
         "用券好价"
       ],
       "titleKey": "driscoll s云南蓝莓jumbo大果18mm 12盒125g盒礼盒90 01元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ca28f38928aef3b1cb25300762df86766f95565de0629129b29c8dfe78c18725",
+      "source": "rss-smzdm",
+      "title": "百草味 时来运转坚果礼盒 1503g×3箱 1元",
+      "url": "https://www.smzdm.com/p/188685464",
+      "published": "2026-12-30T13:59:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "promo",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "百草味",
+        "坚果礼盒",
+        "1元特价"
+      ],
+      "titleKey": "百草味时来运转坚果礼盒1503g 3箱1元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1335,6 +1359,30 @@
         "冬款保暖鞋"
       ],
       "titleKey": "基诺浦儿童冬款加厚保暖学步鞋18个月5岁gw1806 163 6元包邮",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9ca0fe02207d6f850b7dd097bd33e86834602157acd419fe2299862f87c742c4",
+      "source": "rss-smzdm",
+      "title": "特步 男款秋冬束脚直筒防风针织跑步训练长裤 51元(需用券)",
+      "url": "https://www.smzdm.com/p/188677609",
+      "published": "2026-12-30T09:24:30+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "特步",
+        "跑步长裤",
+        "需用券"
+      ],
+      "titleKey": "特步男款秋冬束脚直筒防风针织跑步训练长裤51元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2522,6 +2570,30 @@
         "酒店满减券"
       ],
       "titleKey": "滴滴酒店最高减200元0 99元购酒店优惠券代驾百元券包酒局平安回家",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "0ca4622230a6d0684f37faf6ab6b96e23a5b72b609a0eec5c649fe14312ff6e2",
+      "source": "rss-smzdm",
+      "title": "ABCKIDS 男女童黑色加绒直筒牛仔裤 49.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188647783",
+      "published": "2026-12-30T00:34:23+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "ABCKIDS",
+        "童牛仔裤",
+        "需用券"
+      ],
+      "titleKey": "abckids男女童黑色加绒直筒牛仔裤49 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -4265,6 +4337,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "29f546f75e1caf36e0d7f77ceb4aedf836efcb3357d918da0b3f5e941bacce4c",
+      "source": "rss-smzdm",
+      "title": "九阳 焱烤 VA-PR1150 空气炸锅 15L 186.55元",
+      "url": "https://www.smzdm.com/p/188630098",
+      "published": "2026-12-29T10:57:09+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "九阳",
+        "空气炸锅",
+        "smzdm"
+      ],
+      "titleKey": "九阳焱烤va pr1150空气炸锅15l 186 55元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "7a190aec2d8fb9d7a5f0465a9a73247e93f0e71e8b01e7ea1f9585f54d46b07a",
       "source": "hn-offers",
       "title": "Show HN: NeuroLens – A hook-free mechanistic interpretability toolkit",
@@ -4896,6 +4992,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "10befdbc1226b43fc6800e19cbfaee30b2c7ba81d185f3ac45085e6ee192217e",
+      "source": "rss-smzdm",
+      "title": "PLUS会员:松下 挪威海 NR-60FTGE1-W 法式多门冰箱 600L 12999.87元(需用券)",
+      "url": "https://www.smzdm.com/p/188616897",
+      "published": "2026-12-29T06:43:01+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "PLUS会员",
+        "松下冰箱",
+        "需用券"
+      ],
+      "titleKey": "plus会员松下挪威海nr 60ftge1 w法式多门冰箱600l 12999 87元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "2344091a6552c7f9edcac9c3e50eaf358b174c9219d8dd541882ccb9f9dea7a0",
       "source": "rss-smzdm",
       "title": "CAOLLO 洪都拉斯阿拉比卡手冲咖啡豆 19元(需用券)",
@@ -4988,6 +5108,30 @@
         "双瓶装"
       ],
       "titleKey": "五粮春二代52度500ml 2瓶装279元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "fca9a5b4122b6943d5a673e74415476c9d044ae44ff9834ad93e533884f48c91",
+      "source": "rss-smzdm",
+      "title": "PLUS会员:TCL 鹏7 27款 65英寸 一级能效 QD-Mini LED 64G大内存 液晶平板电视机 65S78B-A 2361.13元(需用券)",
+      "url": "https://www.smzdm.com/p/188615283",
+      "published": "2026-12-29T06:03:48+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "media",
+      "quality": 3,
+      "reason": "会员活动，资格和续费条件需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "PLUS会员",
+        "TCL电视",
+        "需用券"
+      ],
+      "titleKey": "plus会员tcl鹏7 27款65英寸一级能效qd mini led 64g大内存液晶平板电视机65s78b a 236",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5404,6 +5548,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "24887454f6737e339985de63b71d50b7e9b7bbc8e59001d5329f6882fd6cb080",
+      "source": "rss-smzdm",
+      "title": "九阳 纯钛0涂层不粘电饼铛 D60 324.25元(需用券)",
+      "url": "https://www.smzdm.com/p/188605884",
+      "published": "2026-12-29T02:39:33+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "九阳",
+        "电饼铛",
+        "用券"
+      ],
+      "titleKey": "九阳纯钛0涂层不粘电饼铛d60 324 25元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "8be229afbee01a0c140b636af84f41a0cee90039a4d07868945bf1099b291779",
       "source": "linuxdo-welfare",
       "title": "solare免费云服务器有新的余量,新加坡的刚开的,可以抢了",
@@ -5616,6 +5784,30 @@
         "优惠券"
       ],
       "titleKey": "欧孕加厚折叠ixpe婴儿童爬行垫118元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "548068ba1e46050d4792f562fe312bd731bc2a156b548a12a05da90d66f98b55",
+      "source": "rss-smzdm",
+      "title": "无印良品 牛奶绒珊瑚绒加绒加厚被套 冬季 单件 三四件套 49元",
+      "url": "https://www.smzdm.com/p/188596675",
+      "published": "2026-12-29T00:42:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T21:42:40+00:00",
+      "tags": [
+        "无印良品",
+        "被套",
+        "床上用品"
+      ],
+      "titleKey": "无印良品牛奶绒珊瑚绒加绒加厚被套冬季单件三四件套49元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21570,200 +21762,6 @@
         "2件装"
       ],
       "titleKey": "三枪重磅231g 100新疆纯棉抗静电保暖内衣2件装59 5元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "5bebf55ae038db629e6793612810ffcc615bf4300c0758df4f208b3a3d8e013a",
-      "source": "rss-smzdm",
-      "title": "雅鹿 加厚90鸭绒羽绒裤 藏青色 64元(需用券)",
-      "url": "https://www.smzdm.com/p/188383905",
-      "published": "2026-12-24T17:20:11+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T21:13:56+00:00",
-      "tags": [
-        "雅鹿羽绒裤",
-        "什么值得买",
-        "加厚鸭绒裤"
-      ],
-      "titleKey": "雅鹿加厚90鸭绒羽绒裤藏青色64元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "248c7178813296ee4da6796a3538e352f498831ff6147134b4e05f98bee28371",
-      "source": "rss-smzdm",
-      "title": "米良品 国风如意大圣金箍棒摆件 16.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188383903",
-      "published": "2026-12-24T17:20:09+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T21:13:56+00:00",
-      "tags": [
-        "米良品摆件",
-        "什么值得买",
-        "金箍棒摆件"
-      ],
-      "titleKey": "米良品国风如意大圣金箍棒摆件16 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "532f94dc3045c628274ae9ceebd543fa2d2068989ceb44d434623ad4dbf8642e",
-      "source": "rss-smzdm",
-      "title": "天友 百特纯牛奶 200ml×10盒(礼盒装) 14.5元(需买2件,需用券)",
-      "url": "https://www.smzdm.com/p/188383881",
-      "published": "2026-12-24T17:19:16+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "天友",
-        "百特纯牛奶",
-        "礼盒装",
-        "用券"
-      ],
-      "titleKey": "天友百特纯牛奶200ml 10盒14 5元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c31766ff53d1e43b4c9b1f0a87f56d93212d88bc5d0982aa53154ee97c70c1a1",
-      "source": "rss-smzdm",
-      "title": "米良品 财库招财桌面摆件 相框+钥匙+200颗元宝 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188383813",
-      "published": "2026-12-24T17:15:13+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T21:13:56+00:00",
-      "tags": [
-        "米良品",
-        "桌面摆件",
-        "什么值得买"
-      ],
-      "titleKey": "米良品财库招财桌面摆件相框钥匙200颗元宝19 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8934fa068a3cd2c95288eafd1e6d53669998ade404894ecbfcf6fbd1710444dd",
-      "source": "rss-smzdm",
-      "title": "米良品 家用便携可折叠拖轮购物车 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188383811",
-      "published": "2026-12-24T17:15:09+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:13:21+00:00",
-      "tags": [
-        "折叠购物车",
-        "家用拖轮车",
-        "什么值得买"
-      ],
-      "titleKey": "米良品家用便携可折叠拖轮购物车19 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "fa778d8648b2ece308ec2d68c1d1c4d0eef152a2f3784df5481cec773cf640f4",
-      "source": "rss-smzdm",
-      "title": "米良品 仿玉白菜招财如意摆件 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188383814",
-      "published": "2026-12-24T17:15:09+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T21:13:56+00:00",
-      "tags": [
-        "米良品",
-        "仿玉白菜摆件",
-        "什么值得买"
-      ],
-      "titleKey": "米良品仿玉白菜招财如意摆件19 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "b10f7f2d3a428ab30330f19a31603e8d16c77a9db2dac551eb7d00261750fe2f",
-      "source": "rss-smzdm",
-      "title": "米良品 多巴胺磁吸机械计时器 19.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188383763",
-      "published": "2026-12-24T17:12:10+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "promo",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T21:13:56+00:00",
-      "tags": [
-        "米良品",
-        "磁吸计时器",
-        "什么值得买",
-        "优惠券"
-      ],
-      "titleKey": "米良品多巴胺磁吸机械计时器19 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7a79727c091798971d6841999ffd0378436e316dcf22eb60f63bd66bf364053e",
-      "source": "rss-isthereanydeal",
-      "title": "Sea of Stars: Sunset Edition on Epic Game Store",
-      "url": "https://isthereanydeal.com/giveaways/17015",
-      "published": "2026-12-24T17:11:14+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "media",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "Epic Games",
-        "Sea of Stars",
-        "限免领取"
-      ],
-      "titleKey": "sea stars: sunset",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
