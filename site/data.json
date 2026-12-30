@@ -1,7 +1,127 @@
 {
-  "updatedAt": "2026-12-30T15:39:05+00:00",
+  "updatedAt": "2026-12-30T17:58:17+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "a7e07a10447edcbd61c02c5b5a0df23589a679d0a5617f74d33a855ce4671a3a",
+      "source": "linuxdo-welfare",
+      "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】",
+      "url": "https://linux.do/t/topic/3457581",
+      "published": "2026-12-30T17:13:16+00:00",
+      "expires": "2027-01-01T15:59:59+00:00",
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "EPIC免费领游戏",
+        "蟹蟹寻宝奇遇",
+        "假日特卖免费"
+      ],
+      "titleKey": "蟹蟹寻宝奇遇",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "bd2007715b4f35731ff4f88a68ed02aaf58c9e5114e4fa4ac2601ea11b2e9842",
+      "source": "rss-smzdm",
+      "title": "荣耀 X5i 智能手表 OLED窄边大屏 21天续航 全天候健康监测 蓝牙通话 星光白 160.65元",
+      "url": "https://www.smzdm.com/p/188690504",
+      "published": "2026-12-30T16:46:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "荣耀X5i智能手表",
+        "OLED大屏手表",
+        "21天续航手表"
+      ],
+      "titleKey": "荣耀x5i智能手表oled窄边大屏21天续航全天候健康监测蓝牙通话星光白160 65元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "fa2ce025aaf9f61f839e1e397d73dabdf858ce6c44f15498aab881028c06c612",
+      "source": "linuxdo-welfare",
+      "title": "(12月31号)epic游戏囍+1 《蟹蟹寻宝奇遇》,又是类魂",
+      "url": "https://linux.do/t/topic/3457527",
+      "published": "2026-12-30T16:41:09+00:00",
+      "expires": "2026-12-31T16:00:00+00:00",
+      "price": null,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "Epic限免游戏",
+        "蟹蟹寻宝奇遇"
+      ],
+      "titleKey": "蟹蟹寻宝奇遇",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "13f3f7555a7cafce7176cf483102177e9b1796b9f0ba16a95f2bc23090c96e06",
+      "source": "rss-smzdm",
+      "title": "三元 小方白 低脂高钙牛奶 200ml×24盒 26.75元(需用券)",
+      "url": "https://www.smzdm.com/p/188690366",
+      "published": "2026-12-30T16:40:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "三元小方白牛奶",
+        "低脂高钙牛奶24盒",
+        "券后牛奶"
+      ],
+      "titleKey": "三元小方白低脂高钙牛奶200ml 24盒26 75元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "9e0fed1239140560bbc39f71f33da76e41120f687125333b5203ec777c75ce8c",
+      "source": "rss-smzdm",
+      "title": "好奇号杂志 2027年1月-2027年12月 全年12期(送小创客12期/双饮保温杯) 152.99元(需用券)",
+      "url": "https://www.smzdm.com/p/188690052",
+      "published": "2026-12-30T16:26:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "好奇号杂志",
+        "2027年订阅",
+        "全年12期",
+        "赠品保温杯"
+      ],
+      "titleKey": "好奇号杂志2027年1月2027年12月全年12期152 99元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "242c35490e89ea5cab4dbb14caff0289ea972a314ea9ab882c49581191381546",
       "source": "rss-smzdm",
@@ -98,6 +218,30 @@
         "用券好价"
       ],
       "titleKey": "driscoll s云南蓝莓jumbo大果18mm 12盒125g盒礼盒90 01元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "088efc517275b272d2f4bd07a5562a390e53310e1317f276dbcf29430378ac5b",
+      "source": "rss-meta-appinn",
+      "title": "AutoSOP - 网页点击自动生成图文操作手册,支持自动打码和导出 Word/PDF(开源免费 / 100% 本地)[Chrome/Edge]",
+      "url": "https://meta.appinn.net/t/topic/100647",
+      "published": "2026-12-30T13:56:36+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "other",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T17:58:17+00:00",
+      "tags": [
+        "AutoSOP",
+        "开源浏览器扩展",
+        "操作手册生成"
+      ],
+      "titleKey": "autosop网页点击自动生成图文操作手册支持自动打码和导出word pdf",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -613,54 +757,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "19868806f58c3bda924863232568ce09ab4d4a67a04dfa864c588d9396b197bd",
-      "source": "rss-smzdm",
-      "title": "德力西 新国标防过载插排 分控三位五孔 1m 13.63元返10积分后",
-      "url": "https://www.smzdm.com/p/188247087",
-      "published": "2026-12-30T09:47:22+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": 13.63,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-30T09:49:37+00:00",
-      "tags": [
-        "德力西插排",
-        "分控三位五孔",
-        "返积分补贴"
-      ],
-      "titleKey": "德力西新国标防过载插排分控三位五孔1m 13 63元返10积分后",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7111b0da94f363c214aee47006ba20f7b7ec4eed954d704e1576602e32d7385d",
-      "source": "rss-smzdm",
-      "title": "四季沐歌 H3Ultra顶配 全智能马桶 云感泡沫盾+灵动环+UV杀菌 1151.9元返150积分后",
-      "url": "https://www.smzdm.com/p/188604911",
-      "published": "2026-12-30T09:46:15+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": 1151.9,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-30T09:49:37+00:00",
-      "tags": [
-        "四季沐歌智能马桶",
-        "H3Ultra",
-        "返积分补贴"
-      ],
-      "titleKey": "四季沐歌h3ultra顶配全智能马桶云感泡沫盾灵动环uv杀菌1151 9元返150积分后",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "f2770f64fb1828243ba34a7aeea4b036c8c5b856d1e66ef8f1508382ea34c290",
       "source": "rss-smzdm",
       "title": "京东京造 五拼冻干狗粮7kg 高鲜肉鸡兔鸽鹌鹑四肉源 139.71元返50积分后",
@@ -681,30 +777,6 @@
         "PLUS会员折扣"
       ],
       "titleKey": "京东京造五拼冻干狗粮7kg高鲜肉鸡兔鸽鹌鹑四肉源139 71元返50积分后",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "84acd1db61eb2612f96f03025e13d17f1238b26bfc9a2eec58f9fcda418741b1",
-      "source": "linuxdo-welfare",
-      "title": "限时 免费获取 Epic 游戏 The Survivalists 岛屿生存者[Windows]",
-      "url": "https://linux.do/t/topic/3455864",
-      "published": "2026-12-30T09:36:40+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": 0,
-      "bucket": "other",
-      "quality": 5,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-30T09:49:37+00:00",
-      "tags": [
-        "Epic限免",
-        "岛屿生存者",
-        "Windows游戏"
-      ],
-      "titleKey": "限时获取the survivalists岛屿生存者",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -2372,30 +2444,6 @@
         "游戏免费领"
       ],
       "titleKey": "截止于2026 12 31 0点",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "072d5b5ade9a0823960d42c525e623172c02b25d1e474e2eb16ac3c8d520bd44",
-      "source": "rss-ithome",
-      "title": "Epic 喜加一:《岛屿生存者》游戏免费领取,限时 24 小时",
-      "url": "https://www.ithome.com/1/049/438.htm",
-      "published": "2026-12-29T16:05:36+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-29T21:30:10+00:00",
-      "tags": [
-        "Epic喜加一",
-        "岛屿生存者",
-        "限时免费游戏"
-      ],
-      "titleKey": "岛屿生存者",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -4314,31 +4362,6 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
-      "id": "c3b889956fe92df1a7f6f983ba764b3d53b509a5d7a9d25f1580d50d31324d8f",
-      "source": "linuxdo-welfare",
-      "title": "【富可敌国】SAIL API|L 站注册送 3 元,回帖再送 3 元,合计 6 元站内额度|元旦充值送 5%|GPT-6.3 Astra 三档实测免登录可查",
-      "url": "https://linux.do/t/topic/3448556",
-      "published": "2026-12-29T05:19:44+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": 21.6,
-      "bucket": "ai",
-      "quality": 4,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-29T08:03:07+00:00",
-      "tags": [
-        "SAIL API",
-        "注册送额度",
-        "元旦充值送5%",
-        "L站回帖赠额"
-      ],
-      "titleKey": "sail api l站注册送3元回帖再送3元合计6元站内额度元旦充值送5 gpt 6 3 astra三档实测免登录可查",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
       "id": "318a8300cb8fe604dbfc07ec6848a86045b9f37e6c70b02d2f09d379d9f92f2a",
       "source": "rss-smzdm",
       "title": "喜临门 光年护脊3.0 抑菌防螨黄麻独袋弹簧偏硬床垫 1.8x2米 1198.54元(需用券)",
@@ -5518,29 +5541,6 @@
         "免费试用"
       ],
       "titleKey": "德国沃达丰手机号领取2个月google ai pro youtube premium",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e9b8dcf872dffa628710abdeb48ffe608db7b5f13bcc62c865946a7645627e4f",
-      "source": "linuxdo-welfare",
-      "title": "12月29号,epic囍+1 异形:隔离 (Alien: Isolation)",
-      "url": "https://linux.do/t/topic/3446081",
-      "published": "2026-12-28T17:00:37+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-28T20:12:01+00:00",
-      "tags": [
-        "Epic免费游戏",
-        "异形隔离"
-      ],
-      "titleKey": "12月29号囍1异形隔离",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -7375,31 +7375,6 @@
         "券后价"
       ],
       "titleKey": "高斯98tpro三模静音结构键盘显屏旋钮款75 65元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "c8a0269668f87acbf23eaf0c822ab5c643c5075269a8bf9c4e6c11bd4e1e927f",
-      "source": "linuxdo-welfare",
-      "title": "移动话费领取",
-      "url": "https://linux.do/t/topic/3443431",
-      "published": "2026-12-28T07:48:00+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-28T08:54:19+00:00",
-      "tags": [
-        "中国移动",
-        "10元话费",
-        "深圳",
-        "短信领取"
-      ],
-      "titleKey": "移动话费领取",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -13056,30 +13031,6 @@
         "49.9包邮"
       ],
       "titleKey": "尔选黄铜非洲三宝桌面摆件3件一套49 9元包邮",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ccaf9ac25fe661e8a214c68af411c87fab7e6ce10f2bfbdf20f1ccd1449e27d9",
-      "source": "linuxdo-welfare",
-      "title": "Epic游戏再加一",
-      "url": "https://linux.do/t/topic/3435023",
-      "published": "2026-12-26T12:59:44+00:00",
-      "expires": "2026-12-30T15:59:59+00:00",
-      "price": null,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T15:46:47+00:00",
-      "tags": [
-        "Epic游戏商城",
-        "限时免费领",
-        "心理恐怖游戏"
-      ],
-      "titleKey": "再加一",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -25911,307 +25862,6 @@
           "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
         }
       ]
-    },
-    {
-      "date": "2026-12-16",
-      "items": [
-        {
-          "id": "8fc5213dad83ea4bc294628f6d8680950375c9cb031354aaa649a96117d8b7a9",
-          "source": "rss-meta-appinn",
-          "title": "【开发者自荐】电子书翻译:用 AI 整本翻译 EPUB / PDF,保留排版和目录脚注,可出双语对照 [Web]",
-          "url": "https://meta.appinn.net/t/topic/98859",
-          "published": "2026-12-15T23:48:54+00:00",
-          "expires": null,
-          "price": 0.09,
-          "bucket": "ai",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T01:38:29+00:00",
-          "tags": [
-            "电子书翻译",
-            "EPUB PDF翻译",
-            "Web工具"
-          ],
-          "titleKey": "电子书翻译用ai整本翻译epub pdf保留排版和目录脚注可出双语对照",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "12320ad497cdb02b8e747c33fbbb21bf180d2d3bbce52003b2c5ea235b917b4f",
-          "source": "openrouter-free",
-          "title": "OpenRouter 新免费模型:ScaleDown: Toolcall Fast (free)",
-          "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
-          "published": "2026-12-15T17:48:18+00:00",
-          "expires": null,
-          "price": 0,
-          "bucket": "ai",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T01:38:29+00:00",
-          "tags": [
-            "OpenRouter",
-            "Toolcall Fast",
-            "免费模型"
-          ],
-          "titleKey": "openrouter scaledown: toolcall fast",
-          "officialEvidence": "https://openrouter.ai/scaledown/toolcall-fast:free",
-          "evidenceStatus": "issuer_feed",
-          "verifiedAt": "2026-12-16T01:38:29+00:00"
-        },
-        {
-          "id": "a7878cfc7c9cefaf8f4be8ffa616027079ce6d492f7cd05823d93417741ebef3",
-          "source": "rss-meta-appinn",
-          "title": "【开发者自荐】MyBooks: 私有化部署的 Calibre 个人书库,内置 AI 藏书助手,支持多设备访问与多人共享共读",
-          "url": "https://meta.appinn.net/t/topic/98825",
-          "published": "2026-12-15T11:21:56+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "ai",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T01:38:29+00:00",
-          "tags": [
-            "MyBooks",
-            "Calibre",
-            "电子书库",
-            "私有化部署"
-          ],
-          "titleKey": "mybooks私有化部署calibre个人书库内置ai藏书助手支持多设备访问与多人共享共读",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "bf6f6380d7c726565b5c7802708f3163c2747b71fad429f18dc7c5b1ea3333db",
-          "source": "rss-meta-appinn",
-          "title": "【开发者自荐】Playlog,自部署的跨平台 3D 游影音日志",
-          "url": "https://meta.appinn.net/t/topic/98723",
-          "published": "2026-12-14T13:05:57+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "ai",
-          "quality": 4,
-          "reason": "有明确开发者福利信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-15T05:23:20+00:00",
-          "tags": [
-            "Playlog游戏日志",
-            "开源自部署应用",
-            "GitHub源码",
-            "跨平台游玩记录"
-          ],
-          "titleKey": "playlog自部署跨平台3d游影音日志",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "eec056ab1a83293e3e5a890748afc5bbb0de0ad1f390c47ef4c47ac657f911e2",
-          "source": "rss-smzdm",
-          "title": "孩视宝 非凡护眼大路灯全光谱学生学习客厅书房卧室落地台灯N5-180W-A-1 3308.75元",
-          "url": "https://www.smzdm.com/p/187925532",
-          "published": "2026-12-16T05:49:26+00:00",
-          "expires": null,
-          "price": 583.9,
-          "bucket": "shopping",
-          "quality": 4,
-          "reason": "有明确优惠信息，实际价格及领取资格需核实",
-          "offerType": "product",
-          "obtain": "conditional",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T05:50:49+00:00",
-          "tags": [
-            "京东",
-            "护眼台灯",
-            "孩视宝",
-            "满减补贴"
-          ],
-          "titleKey": "孩视宝非凡护眼大路灯全光谱学生学习客厅书房卧室落地台灯n5 180w a 1 3308 75元",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "d58ebedbf70074bba9c68af369bcb98fe9753db13408497b355e4fd72e1009e5",
-          "source": "rss-smzdm",
-          "title": "京东京造 长颈鹿lite2S 大路灯护眼灯学习灯普瑞双芯灯珠 已接入米家app 699元",
-          "url": "https://www.smzdm.com/p/187925501",
-          "published": "2026-12-16T05:49:01+00:00",
-          "expires": null,
-          "price": 174.75,
-          "bucket": "shopping",
-          "quality": 4,
-          "reason": "有明确优惠信息，实际价格及领取资格需核实",
-          "offerType": "product",
-          "obtain": "paid",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T05:50:49+00:00",
-          "tags": [
-            "京东京造",
-            "护眼大路灯",
-            "普瑞双芯",
-            "米家app"
-          ],
-          "titleKey": "京东京造长颈鹿lite2s大路灯护眼灯学习灯普瑞双芯灯珠已接入米家app 699元",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "d0ad450b90095e55a3a53a5f2278ddb6be204aadc230715565f11d96ecc90aa9",
-          "source": "rss-smzdm",
-          "title": "大象 幻久湿巾 4盒共12片 24元(需买2件,共48元)",
-          "url": "https://www.smzdm.com/p/187921699",
-          "published": "2026-12-16T05:48:37+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "shopping",
-          "quality": 4,
-          "reason": "有明确优惠信息，实际价格及领取资格需核实",
-          "offerType": "product",
-          "obtain": "paid",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T05:50:49+00:00",
-          "tags": [
-            "京东促销",
-            "湿巾",
-            "买2件优惠"
-          ],
-          "titleKey": "大象幻久湿巾4盒共12片24元",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "57183a587891cda69dd1cf27e7bc135c3558cec7ef176814c7f40a37fa0f11d4",
-          "source": "rss-isthereanydeal",
-          "title": "Courier of the Dead on Epic Game Store",
-          "url": "https://isthereanydeal.com/giveaways/16934",
-          "published": "2026-12-16T00:20:51+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "media",
-          "quality": 5,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T05:50:49+00:00",
-          "tags": [
-            "Epic Games Store",
-            "Courier of the D",
-            "免费领取"
-          ],
-          "titleKey": "courier dead",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "a1b8d2292dcb6e034c82907686ab42f30f3693f16bf7c3e6a49d748c07f22763",
-          "source": "rss-isthereanydeal",
-          "title": "Dying Light - Hellraid on Steam",
-          "url": "https://isthereanydeal.com/giveaways/16907",
-          "published": "2026-12-12T03:48:36+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "media",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-12T06:04:43+00:00",
-          "tags": [
-            "Dying Light",
-            "Hellraid",
-            "Steam限免",
-            "限時免費"
-          ],
-          "titleKey": "dying light hellraid",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "5c37418de8ff3978830a060eaa06c283e8cf8f481a9f7153bd62d3923c55fca6",
-          "source": "rss-isthereanydeal",
-          "title": "HORN free on MOBILE from EGS on Epic Game Store",
-          "url": "https://isthereanydeal.com/giveaways/16901",
-          "published": "2026-12-11T20:24:10+00:00",
-          "expires": null,
-          "price": 0,
-          "bucket": "media",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-12T02:21:56+00:00",
-          "tags": [
-            "Epic Game Store",
-            "HORN",
-            "限时免费"
-          ],
-          "titleKey": "horn",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "c81e7f6a4af94179705a074b65e2b68ba40066a1d0fda775a26a5be7ea2cfaa6",
-          "source": "rss-nodeloc",
-          "title": "5分钟内就在我的Mac上替换掉了Docker Desktop!快来试试吧——无需注册账号。",
-          "url": "https://www.nodeloc.com/t/122498",
-          "published": "2026-12-16T02:20:40+00:00",
-          "expires": null,
-          "price": null,
-          "bucket": "other",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T06:06:51+00:00",
-          "tags": [
-            "Colima Desk",
-            "Mac Docker",
-            "开源工具",
-            "GitHub"
-          ],
-          "titleKey": "5分钟内就在我mac上替换掉了docker desktop快来试试吧无需注册账号",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        },
-        {
-          "id": "09ec04d9ace4b75c7bfecc96b3ebafdde02d6d8dd521115be5ca129b59c9870f",
-          "source": "rss-meta-appinn",
-          "title": "墨卡离线效率工具集 Moka Toolbox - 3 款零上传纯本地单文件 HTML 工具(证件防盗水印去EXIF、300DPI证件照/水晶标拼版、CSV修GBK乱码脱敏)[Web/跨平台]",
-          "url": "https://meta.appinn.net/t/topic/98847",
-          "published": "2026-12-15T14:24:59+00:00",
-          "expires": null,
-          "price": 2.9,
-          "bucket": "other",
-          "quality": 4,
-          "reason": "有明确免费领取或使用信息",
-          "offerType": "product",
-          "obtain": "free",
-          "reviewStatus": "ai-screened",
-          "firstSeen": "2026-12-16T01:38:29+00:00",
-          "tags": [
-            "Moka Toolbox",
-            "离线工具",
-            "单文件HTML",
-            "证件照拼版"
-          ],
-          "titleKey": "墨卡离线效率工具集moka toolbox 3款零上传纯本地单文件html工具",
-          "evidenceStatus": "community_source",
-          "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-        }
-      ]
     }
   ],
   "shoppingLeads": [],
@@ -26227,7 +25877,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-30T11:43:40+00:00",
+      "verifiedAt": "2026-12-30T17:58:15+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
