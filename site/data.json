@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-29T22:39:47+00:00",
+  "updatedAt": "2026-12-30T00:51:05+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "0531d067ba9b709b697535532e402e7a39ae286107a76fd85e8761aabc719d6c",
+      "source": "rss-smzdm",
+      "title": "滴滴酒店最高减200元、0.99元购酒店优惠券,代驾百元券包、酒局平安回家!",
+      "url": "https://www.smzdm.com/p/187045345",
+      "published": "2026-12-30T00:39:00+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "coupon",
+      "obtain": "promo",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T00:51:05+00:00",
+      "tags": [
+        "滴滴酒店券",
+        "代驾优惠券",
+        "滴滴出行",
+        "酒店满减券"
+      ],
+      "titleKey": "滴滴酒店最高减200元0 99元购酒店优惠券代驾百元券包酒局平安回家",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1a0b66bc6f8494ef38724947073d37de572e65936f37a3167c70a759ab5eacb6",
+      "source": "linuxdo-welfare",
+      "title": "速维云 100M 三网CN2 9929 CMI免费",
+      "url": "https://linux.do/t/topic/3452499",
+      "published": "2026-12-30T00:31:02+00:00",
+      "expires": null,
+      "price": 0,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T00:51:05+00:00",
+      "tags": [
+        "速维云",
+        "VPS免费",
+        "CN2服务器",
+        "美国VPS"
+      ],
+      "titleKey": "速维云100m三网cn2 9929 cmi",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "ce448789500b4910f06aca67100aca3721da34ab2d0e273cc52a869443bdd04c",
       "source": "rss-llm-intel",
@@ -21707,55 +21757,6 @@
         "运动鞋好价"
       ],
       "titleKey": "李宁天迹lite男款运动板鞋96 66元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "7c8c277fd842c3700c3d32f77bbcbab8ecbc555a6fe42134be7242bf64941837",
-      "source": "rss-smzdm",
-      "title": "苹果 AI iPhone Duo 512GB 星光白色 折叠屏手机 仅支持eSIM 支持Apple智能 17909.01元",
-      "url": "https://www.smzdm.com/p/188353451",
-      "published": "2026-12-24T03:35:47+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "京东PLUS立减",
-        "苹果折叠屏",
-        "iPhone 512GB"
-      ],
-      "titleKey": "苹果ai iphone duo 512gb星光白色折叠屏手机仅支持esim支持apple智能17909 01元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "07a2b75f54c2f91ddd47d69b9c31eda190b4118a282752f1c53878a595c9c9fb",
-      "source": "linuxdo-welfare",
-      "title": "grok for builders",
-      "url": "https://linux.do/t/topic/3419714",
-      "published": "2026-12-24T03:31:13+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "conditional",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "grok builders",
-        "免费订阅",
-        "AI额度",
-        "作品申请"
-      ],
-      "titleKey": "grok builders",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
