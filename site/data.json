@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:51:05+00:00",
+  "updatedAt": "2026-12-30T02:11:08+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -73,6 +73,30 @@
         "批量推理8折"
       ],
       "titleKey": "额度变化deepinfra qwen4 35b a3b官方定价页显示未注明期限8折优惠每百万输入缓存输入输出token分",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "66cc9f2333fb4ea093660bc1fb19f06af186bc07e2e8d93c776a23c363d41a4c",
+      "source": "rss-smzdm",
+      "title": "红狗 猫咪专用化毛膏 120g×3支 105.5元",
+      "url": "https://www.smzdm.com/p/188645317",
+      "published": "2026-12-29T23:56:11+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "红狗",
+        "化毛膏",
+        "猫咪用品"
+      ],
+      "titleKey": "红狗猫咪专用化毛膏120g 3支105 5元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -653,6 +677,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "a8957f3ad4e84f7c5d896d653687c7654bb2dd6340f77981626457761f1980f1",
+      "source": "rss-smzdm",
+      "title": "顽皮 小金盾鲜肉全价中大型成犬冻干狗粮 金毛拉布拉多 姜黄鸭 100g 1元",
+      "url": "https://www.smzdm.com/p/188639564",
+      "published": "2026-12-29T16:05:22+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "顽皮狗粮",
+        "1元试吃",
+        "冻干狗粮"
+      ],
+      "titleKey": "顽皮小金盾鲜肉全价中大型成犬冻干狗粮金毛拉布拉多姜黄鸭100g 1元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "248f81f6509a14caf16201552cd0dd47ac82790c757e6901807c23a936a7fb5d",
       "source": "rss-isthereanydeal",
       "title": "The Survivalists - FREE on Epic Games on Epic Game Store",
@@ -1131,6 +1179,30 @@
         "龙凤摆件"
       ],
       "titleKey": "榕力中式浮雕龙凤旋转把把壶29 9元包邮",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1fb0226c2ab598a68b43f3e7ff50df5c92b422b22702849a93567d556056d746",
+      "source": "rss-smzdm",
+      "title": "红狗 猫咪专用 猫草片 200片 20袋×10片 18.06元",
+      "url": "https://www.smzdm.com/p/188635087",
+      "published": "2026-12-29T13:31:19+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "红狗",
+        "猫草片",
+        "猫咪用品"
+      ],
+      "titleKey": "红狗猫咪专用猫草片200片20袋10片18 06元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -5439,6 +5511,30 @@
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
     {
+      "id": "414167475456d9c40e25aa9555abd3f3e611d5aaa2da59ef0c99d0b96daf8db9",
+      "source": "rss-smzdm",
+      "title": "佳帮手 胶棉拖把桶 45.5cm 9.5L 14.8元(需用券)",
+      "url": "https://www.smzdm.com/p/188568464",
+      "published": "2026-12-28T08:04:31+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "佳帮手",
+        "胶棉拖把桶",
+        "用券优惠"
+      ],
+      "titleKey": "佳帮手胶棉拖把桶45 5cm 9 5l 14 8元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
       "id": "c08de6f2b4286d7b77ece4d9f439595f6ca2225adb4aabc7e12f50b616a95508",
       "source": "rss-giveawayoftheday",
       "title": "iDealshare VideoGo (Win&Mac) 6.8.2",
@@ -5773,6 +5869,31 @@
         "LeRobot数据集",
         "开源工具"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "b7fb994f02a9ddf9f159fdcd1835cac3e30239fe61feec8f12fcd008c2276cd5",
+      "source": "rss-smzdm",
+      "title": "奥妙 洗衣凝珠 桉树香 189g×3盒 39元(淘金币可抵3.87元起)",
+      "url": "https://www.smzdm.com/p/188561479",
+      "published": "2026-12-28T06:20:15+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "天猫超市",
+        "奥妙洗衣凝珠",
+        "淘金币抵扣",
+        "满减优惠券"
+      ],
+      "titleKey": "奥妙洗衣凝珠桉树香189g 3盒39元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -6575,6 +6696,31 @@
         "API额度"
       ],
       "titleKey": "额度变化morph labs现行公开定价明确首充赠额但已不能确认原每月200次适用资格不推断取消",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "1270ab4bd30765bac602dada93668bf710ef6f117c7bf2417f39919d566c0373",
+      "source": "rss-smzdm",
+      "title": "巨奇 马桶泡沫盾补充液 500ml 30.9元",
+      "url": "https://www.smzdm.com/p/188536136",
+      "published": "2026-12-27T23:44:08+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-30T02:11:08+00:00",
+      "tags": [
+        "京东",
+        "马桶泡沫盾补充液",
+        "满减优惠券",
+        "日用品促销"
+      ],
+      "titleKey": "巨奇马桶泡沫盾补充液500ml 30 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21613,152 +21759,6 @@
       "titleKey": "opus 5 6 seedance 2 6已上线支持开发票调用清单对公合作回帖领最高元额度送cdk体验新模型",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "4b8a2029c4e295407e7081ec6b4112db5301fc585976db1752a3bb56bf1bb753",
-      "source": "rss-smzdm",
-      "title": "20点开始:爱仕达 304不锈钢三层加高蒸锅 26cm 66.5元返30积分后",
-      "url": "https://www.smzdm.com/p/188353515",
-      "published": "2026-12-24T03:38:20+00:00",
-      "expires": null,
-      "price": 66.5,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "爱仕达",
-        "蒸锅",
-        "不锈钢",
-        "值得买"
-      ],
-      "titleKey": "20点开始爱仕达304不锈钢三层加高蒸锅26cm 66 5元返30积分后",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "a61d25369f73e651c969e92ecb64b8e8251ba563131573047030aa8f64ec7a40",
-      "source": "rss-smzdm",
-      "title": "国家补贴:一加 15 16GB+512GB 绝对黑 oppo 第五代骁龙 8 至尊版 165Hz超高刷 旗舰游戏电竞5G智能手机 4469.01元",
-      "url": "https://www.smzdm.com/p/188353532",
-      "published": "2026-12-24T03:38:10+00:00",
-      "expires": null,
-      "price": 500,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "一加15",
-        "京东",
-        "国家补贴",
-        "云闪付"
-      ],
-      "titleKey": "国家补贴一加15 16gb 512gb绝对黑oppo第五代骁龙8至尊版165hz超高刷旗舰电竞5g智能手机4469 01",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "bd920e1721d578363625497486efa3ec3352a7addd48806c276d4df89794f6b2",
-      "source": "rss-smzdm",
-      "title": "李宁 月白 Retro 女款运动板鞋 98.58元",
-      "url": "https://www.smzdm.com/p/188353493",
-      "published": "2026-12-24T03:38:07+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "李宁板鞋",
-        "京东满50打折",
-        "运动鞋优惠"
-      ],
-      "titleKey": "李宁月白retro女款运动板鞋98 58元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "20c900fb782440f9106ffee57ceab135668f4fba78e8b100cd78893b8d033ad0",
-      "source": "rss-smzdm",
-      "title": "国家补贴:华为 Mate 80 麒麟9020 12GB+512GB曜石黑 第二代红枫影像 鸿蒙AI 超可靠玄武架构 鸿蒙系统华为手机 4071.51元",
-      "url": "https://www.smzdm.com/p/188353486",
-      "published": "2026-12-24T03:37:00+00:00",
-      "expires": null,
-      "price": 500,
-      "bucket": "shopping",
-      "quality": 5,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "华为Mate80",
-        "国家补贴云闪付",
-        "京东PLUS满减"
-      ],
-      "titleKey": "国家补贴华为mate 80麒麟9020 12gb 512gb曜石黑第二代红枫影像鸿蒙ai超可靠玄武架构鸿蒙系统华为手机4",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "ab6bcd9365fc51523e8e734ecd0495231677dc9b11fd22e60ae1af18a7e06513",
-      "source": "rss-smzdm",
-      "title": "20点开始:爱仕达 云朵猫系列不粘炒锅 28cm 47.5元返20积分后",
-      "url": "https://www.smzdm.com/p/188353395",
-      "published": "2026-12-24T03:36:48+00:00",
-      "expires": null,
-      "price": 47.5,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "爱仕达",
-        "不粘炒锅",
-        "云朵猫"
-      ],
-      "titleKey": "20点开始爱仕达云朵猫系列不粘炒锅28cm 47 5元返20积分后",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "b984392d8eac6162005b836cbffec11d5a8b2def64216e75f0c369ca8e3dbbee",
-      "source": "rss-smzdm",
-      "title": "李宁 天迹 LITE 男款运动板鞋 96.66元",
-      "url": "https://www.smzdm.com/p/188353455",
-      "published": "2026-12-24T03:36:17+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T03:40:55+00:00",
-      "tags": [
-        "李宁板鞋",
-        "京东满减券",
-        "运动鞋好价"
-      ],
-      "titleKey": "李宁天迹lite男款运动板鞋96 66元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -26226,7 +26226,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2026-12-29T22:39:45+00:00",
+      "verifiedAt": "2026-12-30T02:11:05+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
