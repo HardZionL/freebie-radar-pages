@@ -1,7 +1,80 @@
 {
-  "updatedAt": "2026-12-31T00:58:24+00:00",
+  "updatedAt": "2026-12-31T01:59:55+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "37bc1d82321404218a8ed683811b8bc5fd5fe68d7214f8d1bce8941b4f450e5d",
+      "source": "linuxdo-welfare",
+      "title": "[公益生图]image2.5/2.6生图站 元旦福利200个邀请码",
+      "url": "https://linux.do/t/topic/3458205",
+      "published": "2026-12-31T01:55:38+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "conditional",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-31T01:59:55+00:00",
+      "tags": [
+        "image2.5生图站",
+        "元旦邀请码",
+        "linuxdo CDK"
+      ],
+      "titleKey": "image2 5 2 6生图站元旦福利200个邀请码",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "788547c0b980f93f0a5afc02a6dbc7b97812dbb91855c823a39b809517903cc0",
+      "source": "rss-meta-appinn",
+      "title": "GOG 免费领取 Anna's Quest",
+      "url": "https://meta.appinn.net/t/topic/100687",
+      "published": "2026-12-31T01:55:21+00:00",
+      "expires": "2027-01-02T14:00:00+00:00",
+      "price": 0,
+      "bucket": "other",
+      "quality": 5,
+      "reason": "有明确免费领取或使用信息",
+      "offerType": "product",
+      "obtain": "free",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-31T01:59:55+00:00",
+      "tags": [
+        "GOG",
+        "Anna's Quest",
+        "免费领游戏",
+        "限时限领"
+      ],
+      "titleKey": "anna s quest",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "ee9ed0db8af5f1bed5add6888b5c7c70c861cf90f9747857a09d0812eefaf81e",
+      "source": "rss-smzdm",
+      "title": "每日必抢:万新 高清耐磨非球面近视镜片 1.67折射率×2 现片+超轻钛框 109元",
+      "url": "https://www.smzdm.com/p/188702511",
+      "published": "2026-12-31T01:28:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-31T01:59:55+00:00",
+      "tags": [
+        "万新镜片",
+        "什么值得买",
+        "近视镜片"
+      ],
+      "titleKey": "每日必抢万新高清耐磨非球面近视镜片1 67折射率2现片超轻钛框109元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "37a38e42daba002cba3543f876205d2cda7d313874a12eedeb8214ee0a5c5365",
       "source": "linuxdo-welfare",
@@ -4672,6 +4745,30 @@
         "限时免费"
       ],
       "titleKey": "kabe按号码开头拦截骚扰电话",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "08c5c6682a495e351ae62ad8eb65d76118ff196a71bffa2096a2b2ee64911ca6",
+      "source": "rss-smzdm",
+      "title": "亮碟 洗碗机洗涤块 1kg×3 189.75元(需用券)",
+      "url": "https://www.smzdm.com/p/188633192",
+      "published": "2026-12-29T12:10:26+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-31T01:59:55+00:00",
+      "tags": [
+        "亮碟",
+        "洗碗机洗涤块",
+        "满减券"
+      ],
+      "titleKey": "亮碟洗碗机洗涤块1kg 3 189 75元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -9456,6 +9553,30 @@
         "免绑卡邮箱注册"
       ],
       "titleKey": "devsky 4核8g vps实测要排队",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "bf60c07f2150f4e388c8b0eb26c4b52408190f535c14798592dc2ee010580068",
+      "source": "rss-smzdm",
+      "title": "京东京造 羽柔无芯卷纸 5层 140g×12卷 13.99元",
+      "url": "https://www.smzdm.com/p/188553240",
+      "published": "2026-12-28T03:35:36+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2026-12-31T01:59:55+00:00",
+      "tags": [
+        "京东京造",
+        "卷纸",
+        "日用纸品"
+      ],
+      "titleKey": "京东京造羽柔无芯卷纸5层140g 12卷13 99元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21642,126 +21763,6 @@
         "Claude GPT免费"
       ],
       "titleKey": "桃野api公益池体验claude fable 5 2 opus 5 5 gpt 6 3 astra可选绑定送1000公益",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "da4933a57e9b4d7351d1b6ec2a3b8cd4cfdfe9e99fe4ec1096ed6cc05a158b71",
-      "source": "linuxdo-welfare",
-      "title": "Grok Bot免费试用",
-      "url": "https://linux.do/t/topic/3425190",
-      "published": "2026-12-24T18:39:33+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "trial",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "Grok",
-        "免费试用",
-        "AI"
-      ],
-      "titleKey": "grok bot试用",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8c8af0bf46c9122088b127e19a2bc6ddcf25baae5f8c03a490515e3edf535ba2",
-      "source": "rss-meta-appinn",
-      "title": "Epic 限时免费 截止于2026/12/26 00:00",
-      "url": "https://meta.appinn.net/t/topic/99907",
-      "published": "2026-12-24T18:32:37+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "other",
-      "quality": 4,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "Epic",
-        "限时免费",
-        "Sea of Stars"
-      ],
-      "titleKey": "截止于2026 12 26 00 00",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "d39de8dd1a1cd6bd27de6511e47c6ae10485f15fa2e76e81bbae9381147e4440",
-      "source": "rss-nodeloc",
-      "title": "【车找人】美区 Google AI Ultra 20x 家庭组 3人精品车(招2人|50U/月|含反重力)",
-      "url": "https://www.nodeloc.com/t/124105",
-      "published": "2026-12-24T18:18:57+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "会员活动，资格和续费条件需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-27T18:14:42+00:00",
-      "tags": [
-        "Google AI Ultra",
-        "家庭组",
-        "Gemini Ultra"
-      ],
-      "titleKey": "美区google ai ultra 20x家庭组3人精品车",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "9a053291c8eb72a47e5dcd9269716541e67a7acbdcc6300560b3af2c7c63bc91",
-      "source": "rss-keylol",
-      "title": "《雷电战机》三部曲《RAIDEN FIGHTERS REMIX COLLECTION》已发售:-20% / ¥ 190.40",
-      "url": "https://keylol.com/t1059041-1-1",
-      "published": "2026-12-24T18:14:53+00:00",
-      "expires": null,
-      "price": 70.4,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "雷电战机",
-        "Steam",
-        "游戏折扣"
-      ],
-      "titleKey": "雷电战机三部曲raiden fighters remix collection已发售20 190 40",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "3b98437bd976b92b9ef434479b37b211124968dedaa6f003ce352ec748a583cc",
-      "source": "rss-meta-appinn",
-      "title": "Epic 手机喜加一 《Calico》双端限免,截止 2027-01-01",
-      "url": "https://meta.appinn.net/t/topic/99906",
-      "published": "2026-12-24T18:12:32+00:00",
-      "expires": "2027-01-01T16:00:00+00:00",
-      "price": 0,
-      "bucket": "shopping",
-      "quality": 5,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-24T19:07:35+00:00",
-      "tags": [
-        "Epic限免",
-        "Calico",
-        "手机游戏"
-      ],
-      "titleKey": "calico",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
