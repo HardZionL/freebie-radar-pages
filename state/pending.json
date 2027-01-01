@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "source_id": "rss-smzdm",
+    "title": "薛记炒货 青柠味香芋片 4元",
+    "url": "https://www.smzdm.com/p/188781565",
+    "summary": "Welcome盆友",
+    "published_at": "2027-01-01T11:25:18+00:00",
+    "expires_at": null,
+    "category": "other",
+    "kind": "deal",
+    "obtain": "free",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2027-01-01T12:31:16+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "no_official_link",
+    "title_key": "薛记炒货青柠味香芋片4元"
+  }
+]
