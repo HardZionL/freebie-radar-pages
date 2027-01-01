@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2027-01-01T20:18:30+00:00",
+  "updatedAt": "2027-01-01T20:25:37+00:00",
   "communityRecoveryVersion": 1,
   "items": [
+    {
+      "id": "c2f027814b6274abc8f159ca3616c2584641f5d551414538f836854167e1d8c5",
+      "source": "rss-nodeseek",
+      "title": "Servitro 德国法兰克福 KVM VPS 新年促销 → $12/年起",
+      "url": "https://www.nodeseek.com/post-1174506-1",
+      "published": "2027-01-01T20:23:00+00:00",
+      "expires": null,
+      "price": 7.2,
+      "bucket": "ai",
+      "quality": 4,
+      "reason": "有明确开发者福利信息",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-01T20:25:37+00:00",
+      "tags": [
+        "Servitro VPS",
+        "法兰克福KVM",
+        "EPYC服务器",
+        "年付促销"
+      ],
+      "titleKey": "servitro德国法兰克福kvm vps新年促销12年起",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
     {
       "id": "31d3c5d67eeaf29e8dec45f4429068b539d5bfcff948b208d80fa5541b47f90d",
       "source": "rss-smzdm-delivery",
@@ -47,6 +72,31 @@
         "开源工具",
         "Go"
       ],
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "faa1d53ddf0ca3860ed6995c21b691d59e2b43daa920e0201a94b7a5ff3b3792",
+      "source": "rss-smzdm",
+      "title": "美的 HGS282813 分体电火锅鸳鸯锅多功能锅 5.5L 154.89元(需用券)",
+      "url": "https://www.smzdm.com/p/188796673",
+      "published": "2027-01-01T19:16:16+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 4,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "promo",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-01T20:25:37+00:00",
+      "tags": [
+        "美的电火锅",
+        "分体鸳鸯锅",
+        "5.5L多功能锅",
+        "需用券"
+      ],
+      "titleKey": "美hgs282813分体电火锅鸳鸯锅多功能锅5 5l 154 89元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -190,6 +240,56 @@
         "空气炸烤箱"
       ],
       "titleKey": "追觅蒸烤一体机f60空气炸烤箱7l 539 38元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "f7f9893cc942e97a336132ed8ebe754e13fb5445a84e3e71ad731eed08b08da6",
+      "source": "rss-smzdm",
+      "title": "米良品 复古实木文玩掌中按摩球 一对装 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188793572",
+      "published": "2027-01-01T17:16:10+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "promo",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-01T20:25:37+00:00",
+      "tags": [
+        "米良品按摩球",
+        "文玩掌中球",
+        "实木复古",
+        "需用券"
+      ],
+      "titleKey": "米良品复古实木文玩掌中按摩球一对装19 9元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "248a8fdc596b24636f389480c692a2e53c5c1d20c9b67510a030aceac488a22e",
+      "source": "rss-smzdm",
+      "title": "米良品 复古黄铜旋转陀螺摆件 19.9元(需用券)",
+      "url": "https://www.smzdm.com/p/188793549",
+      "published": "2027-01-01T17:15:18+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "promo",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-01T20:25:37+00:00",
+      "tags": [
+        "米良品陀螺",
+        "黄铜旋转摆件",
+        "复古摆件",
+        "需用券"
+      ],
+      "titleKey": "米良品复古黄铜旋转陀螺摆件19 9元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21678,104 +21778,6 @@
       "titleKey": "flaretune基于cloudflare开源私人音乐流媒体服务",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "4571e8ac53ab052892dcbfc9f91dbdae79eaec749e4c3208da47f3bb205ef412",
-      "source": "linuxdo-welfare",
-      "title": "Grok 免费试用 14 天",
-      "url": "https://linux.do/t/topic/3433292",
-      "published": "2026-12-26T06:00:40+00:00",
-      "expires": null,
-      "price": 0,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确免费领取或使用信息",
-      "offerType": "product",
-      "obtain": "trial",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:00:01+00:00",
-      "tags": [
-        "Grok",
-        "iOS免费试用",
-        "Premium试用"
-      ],
-      "titleKey": "grok试用14天",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "50748c015961c69839ea7a4fc6b46a12c40adcf60184ba5ea459a1c09513123c",
-      "source": "rss-smzdm",
-      "title": "国家补贴:iQOO 15 Ultra 电竞手机 16GB+512GB 2K三星珠峰屏 冰穹散热风扇 2077(黑色) 4969.01元(需用券)",
-      "url": "https://www.smzdm.com/p/188466148",
-      "published": "2026-12-26T05:20:24+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:09:25+00:00",
-      "tags": [
-        "iQOO 15 Ultra",
-        "国家补贴",
-        "电竞手机"
-      ],
-      "titleKey": "国家补贴iqoo 15 ultra电竞手机16gb 512gb 2k三星珠峰屏冰穹散热风扇2077 4969 01元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "9f444c0a7f474f6ea1fed864c671c04860da274db07211323684a84a78931c01",
-      "source": "rss-smzdm",
-      "title": "超亚医药 森氧系列 EDI纯水湿巾 80抽×5包 23.26元(需用券)",
-      "url": "https://www.smzdm.com/p/188466065",
-      "published": "2026-12-26T05:13:23+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:09:25+00:00",
-      "tags": [
-        "超亚医药",
-        "湿巾",
-        "EDI纯水",
-        "什么值得买"
-      ],
-      "titleKey": "超亚医药森氧系列edi纯水湿巾80抽5包23 26元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e2b1228a6da95be9a900716129063c7c12fa16c52bef5dec5a83f147dd290a25",
-      "source": "rss-smzdm",
-      "title": "博皓 5025 便携式电动脉冲正畸冲牙器 90元",
-      "url": "https://www.smzdm.com/p/188465296",
-      "published": "2026-12-26T04:40:16+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:09:25+00:00",
-      "tags": [
-        "博皓冲牙器",
-        "正畸冲牙器",
-        "便携电动冲牙器",
-        "什么值得买"
-      ],
-      "titleKey": "博皓5025便携式电动脉冲正畸冲牙器90元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -26242,7 +26244,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2027-01-01T20:15:38+00:00",
+      "verifiedAt": "2027-01-01T20:25:34+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
