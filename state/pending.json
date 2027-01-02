@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "source_id": "linuxdo-welfare",
+    "title": "乌龟卡活动分享",
+    "url": "https://linux.do/t/topic/3466992",
+    "summary": "今天进后台发现乌龟卡有两周年抽奖,随机填数字可以抽奖,进号码后台就可以看到 3 个帖子 - 3 位参与者 阅读完整话题",
+    "published_at": "2027-01-02T00:38:18+00:00",
+    "expires_at": null,
+    "category": "lottery",
+    "kind": "freebie",
+    "obtain": "lottery",
+    "price": null,
+    "policyCity": null,
+    "policyType": null,
+    "official_verified": false,
+    "queued_at": "2027-01-02T01:35:37+00:00",
+    "issuer_observed_at": null,
+    "verify_after": null,
+    "verify_status": "source_unreachable",
+    "title_key": "乌龟卡分享"
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:21:20+00:00",
+  "updatedAt": "2027-01-02T01:35:37+00:00",
   "communityRecoveryVersion": 1,
   "items": [
     {
@@ -23,6 +23,30 @@
         "App网页领取"
       ],
       "titleKey": "115又能空间",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "374ee3c9432a9c48c8b17ae27ae4f62802ed3927f07289904179ffed7028f585",
+      "source": "rss-smzdm",
+      "title": "崂山矿泉 接骨木莓风味草本气泡水 330ml×12瓶 32.04元(需用券)",
+      "url": "https://www.smzdm.com/p/188802279",
+      "published": "2027-01-02T00:48:48+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-02T01:35:37+00:00",
+      "tags": [
+        "崂山矿泉",
+        "气泡水",
+        "优惠券"
+      ],
+      "titleKey": "崂山矿泉接骨木莓风味草本气泡水330ml 12瓶32 04元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -95,6 +119,30 @@
         "每日100万tokens"
       ],
       "titleKey": "额度变化munito ai官方free档限额文档新增ocr页数规则两个ocr模型分别按组织限速无每日页数上限",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "c8496ea1ceeff26091e4133ec599eb466aa27803d418561832853733a54ee0f6",
+      "source": "rss-smzdm",
+      "title": "泉阳泉 长白山天然矿泉水 盗墓笔记 600ml×24瓶 25.68元(需买5件,需用券)",
+      "url": "https://www.smzdm.com/p/188798383",
+      "published": "2027-01-01T23:45:17+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-02T01:35:37+00:00",
+      "tags": [
+        "泉阳泉",
+        "矿泉水",
+        "优惠券"
+      ],
+      "titleKey": "泉阳泉长白山天然矿泉水盗墓笔记600ml 24瓶25 68元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -676,6 +724,30 @@
         "纸巾好价"
       ],
       "titleKey": "维达棉韧压花抽纸90抽24包19 53元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "970b46927c1a813f79f4bd924cf1aa0bf7e0c85424c3556b3d26a732251dc368",
+      "source": "rss-smzdm",
+      "title": "十月稻田 鹰嘴豆 2斤 19.12元",
+      "url": "https://www.smzdm.com/p/188786290",
+      "published": "2027-01-01T13:49:07+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-02T01:35:37+00:00",
+      "tags": [
+        "十月稻田鹰嘴豆",
+        "京东国家补贴",
+        "京东生鲜"
+      ],
+      "titleKey": "十月稻田鹰嘴豆2斤19 12元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -1283,6 +1355,30 @@
         "叠券优惠"
       ],
       "titleKey": "美加佳加拿大海藻头熟冻北极甜虾净重1 5kg规格90 120 61 42元",
+      "evidenceStatus": "community_source",
+      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
+    },
+    {
+      "id": "965b0590814d1cedebe2b652c07df57c9e8822065f5283177ee07925faf78ef8",
+      "source": "rss-smzdm",
+      "title": "西凤酒 12年 红韵双禧纯酿白酒 52度 500ml×2瓶 礼盒装 275元淘金币到手222.75元",
+      "url": "https://www.smzdm.com/p/188780071",
+      "published": "2027-01-01T10:19:24+00:00",
+      "expires": null,
+      "price": null,
+      "bucket": "shopping",
+      "quality": 3,
+      "reason": "有明确优惠信息，实际价格及领取资格需核实",
+      "offerType": "product",
+      "obtain": "paid",
+      "reviewStatus": "ai-screened",
+      "firstSeen": "2027-01-02T01:35:37+00:00",
+      "tags": [
+        "西凤酒红韵双禧",
+        "淘金币抵扣",
+        "白酒礼盒装"
+      ],
+      "titleKey": "西凤酒12年红韵双禧纯酿白酒52度500ml 2瓶礼盒装275元淘金币到手222 75元",
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     },
@@ -21681,102 +21777,6 @@
       ],
       "evidenceStatus": "community_source",
       "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "8af358f9bd4885a6d666fc16dea4b7cb2310ffaae1ae40cb80ec0a6427888d56",
-      "source": "rss-smzdm",
-      "title": "今鲜果 四川春见耙耙柑 净重8斤装/单果70mm+ 26.9元(需用券)",
-      "url": "https://www.smzdm.com/p/188471252",
-      "published": "2026-12-26T07:29:11+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 3,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T20:45:29+00:00",
-      "tags": [
-        "四川耙耙柑",
-        "春见柑橘",
-        "需用券"
-      ],
-      "titleKey": "今鲜果四川春见耙耙柑净重8斤装单果70mm 26 9元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "aed451685da20dcdee9eb0bbf0dd031b2a1749d42ad4d1f0e07c7f21b175ee6d",
-      "source": "rss-smzdm",
-      "title": "安踏 大地之壳4.0 男款加绒软壳裤 8509-3 173.99元(需用券)",
-      "url": "https://www.smzdm.com/p/188470812",
-      "published": "2026-12-26T07:18:26+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "shopping",
-      "quality": 4,
-      "reason": "有明确优惠信息，实际价格及领取资格需核实",
-      "offerType": "product",
-      "obtain": "paid",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T15:46:47+00:00",
-      "tags": [
-        "安踏软壳裤",
-        "京东满减券",
-        "安踏大地之壳"
-      ],
-      "titleKey": "安踏大地之壳4 0男款加绒软壳裤8509 3 173 99元",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "1e8abaae81a290a609068c23c72cd558ab0ba609d1589ac6a7fd48cc440d17eb",
-      "source": "rss-deepflood",
-      "title": "蚂蚁百灵开源多模态模型 Ling-3.3-flash,支持 1M Token 上下文",
-      "url": "https://www.deepflood.com/post-39659-1",
-      "published": "2026-12-26T07:15:08+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "ai",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:41:10+00:00",
-      "tags": [
-        "蚂蚁百灵",
-        "Ling-3.3-flash",
-        "开源多模态模型"
-      ],
-      "titleKey": "蚂蚁百灵开源多模态模型ling 3 3 flash支持1m token上下文",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
-    },
-    {
-      "id": "e95ad2704c2bbb496fda46fdf0ef5f3bc3d3cc9597b5fbc326198a8db43c6db4",
-      "source": "rss-meta-appinn",
-      "title": "【开发者自荐】Sweeply(轻扫)轻量级原生 Windows 11 应用卸载、深度残留清理与开机自启管理工具",
-      "url": "https://meta.appinn.net/t/topic/100067",
-      "published": "2026-12-26T07:13:09+00:00",
-      "expires": null,
-      "price": null,
-      "bucket": "other",
-      "quality": 3,
-      "reason": "有明确开发者福利信息",
-      "offerType": "product",
-      "obtain": "free",
-      "reviewStatus": "ai-screened",
-      "firstSeen": "2026-12-26T09:00:01+00:00",
-      "tags": [
-        "Sweeply清理工具",
-        "Windows开源工具",
-        "开发者自荐"
-      ],
-      "titleKey": "sweeply轻量级原生windows 11应用卸载深度残留清理与开机自启管理工具",
-      "evidenceStatus": "community_source",
-      "verificationNote": "已通过AI初筛，未独立核实商家官方条件；价格、库存、资格及时效以原文为准。"
     }
   ],
   "daily": [
@@ -26243,7 +26243,7 @@
       "quality": 0,
       "published": null,
       "firstSeen": "2026-11-23",
-      "verifiedAt": "2027-01-01T20:47:06+00:00",
+      "verifiedAt": "2027-01-02T01:35:34+00:00",
       "expires": null,
       "price": null,
       "offerType": "product"
